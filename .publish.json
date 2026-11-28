@@ -1,0 +1,25 @@
+{
+  "live": {
+    "source": "ddfaeb7d0e17e7127c55e3b70f4f2039452cfabe",
+    "source_repo": "pbchrist/jobs-positioning",
+    "files": {
+      "index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "agents/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "ai/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "books/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "brand/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "build/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "engineering/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "film/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "health/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "impact/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "narrative/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "nyandor/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "read/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "reader/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "screen/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "story/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
+      "studio/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb"
+    }
+  }
+}
