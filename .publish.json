@@ -21,5 +21,28 @@
       "story/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
       "studio/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb"
     }
+  },
+  "preview": {
+    "source": "ddfaeb7d0e17e7127c55e3b70f4f2039452cfabe",
+    "source_repo": "pbchrist/jobs-positioning",
+    "files": {
+      "preview/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/agents/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/ai/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/books/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/brand/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/build/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/engineering/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/film/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/health/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/impact/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/narrative/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/nyandor/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/read/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/reader/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/screen/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/story/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a",
+      "preview/studio/index.html": "3bca6efd3878324a721b7347a6a10a9c010bec9fa4b50836bdcbcace1ed86d1a"
+    }
   }
 }
