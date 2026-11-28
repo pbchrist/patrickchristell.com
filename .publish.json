@@ -1,25 +1,25 @@
 {
   "live": {
-    "source": "ddfaeb7d0e17e7127c55e3b70f4f2039452cfabe",
+    "source": "b54ab7692c061862250b8b98fe5617521fc240ca",
     "source_repo": "pbchrist/jobs-positioning",
     "files": {
-      "index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "agents/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "ai/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "books/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "brand/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "build/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "engineering/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "film/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "health/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "impact/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "narrative/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "nyandor/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "read/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "reader/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "screen/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "story/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb",
-      "studio/index.html": "749c33ddc5deb5d7d6ed67dce8c5499ec5763ac866e4ab55c6b25b335e9fb7eb"
+      "index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "agents/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "ai/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "books/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "brand/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "build/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "engineering/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "film/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "health/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "impact/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "narrative/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "nyandor/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "read/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "reader/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "screen/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "story/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82",
+      "studio/index.html": "fbf967c4629f33cef5d9cad1aba1dfac8cb0c1a13a410a65b4b9de7b45fbdd82"
     }
   },
   "preview": {
