@@ -594,6 +594,35 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   .cstage{position:relative;top:auto;height:clamp(320px,92vw,480px);min-height:0;border-radius:18px}
   .chint{font-size:.52rem}
 }
+/* The graph section: the hidden thread, then the ranked evidence. Headline first, "more" for anyone interested. */
+.thread-line{font-family:var(--display);font-style:italic;font-size:clamp(1.4rem,2.6vw,2.2rem);line-height:1.22;max-width:34ch;margin:14px 0 0;text-wrap:balance}
+.gbridge{margin-top:18px;color:var(--fg-2);font-size:var(--s0);max-width:60ch}
+.gbridge b{color:var(--fg);font-weight:500}
+.gitems{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:28px}
+.gitem{border:1px solid var(--line-2);border-radius:14px;background:var(--panel);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.gitem .k{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.gitem h3{font-size:1.15rem;line-height:1.25}
+.gitem p{margin:0;color:var(--fg-2)}
+.gitem details summary{cursor:pointer;list-style:none;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg);display:inline-flex;gap:6px;align-items:center;padding:6px 0;min-height:32px}
+.gitem details summary::-webkit-details-marker{display:none}
+.gitem details summary::after{content:'+';font-size:.9rem}
+.gitem details[open] summary::after{content:'–'}
+.gitem details p{margin-top:6px}
+.gitem .glinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.gitem .gthumb{display:block;border-radius:10px;overflow:hidden;border:0;padding:0;background:#000;cursor:pointer;position:relative;aspect-ratio:16/9}
+.gitem .gthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gitem .gthumb span{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.65);padding:4px 8px;border-radius:999px;color:#fff}
+.quadpop{position:fixed;right:16px;bottom:16px;z-index:60;width:min(320px,calc(100vw - 32px));border-radius:14px;overflow:hidden;border:1px solid var(--line-2);background:#000;box-shadow:0 20px 60px rgba(0,0,0,.55);transform:translateY(130%);opacity:0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.quadpop.on{transform:none;opacity:1}
+.quadpop video{display:block;width:100%;aspect-ratio:16/9;image-rendering:pixelated}
+.quadpop .qcap{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:#cfcac0;background:#0c0d11}
+.quadpop button{background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer;min-width:32px;min-height:32px}
+.gview{display:grid;gap:16px}
+.gview textarea,.gview input{width:100%;background:var(--panel-2);color:var(--fg);border:1px solid var(--line-2);border-radius:10px;padding:12px;font:inherit}
+.gview textarea{min-height:120px}
+.grow{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.grow b{font-weight:500}.grow small{color:var(--muted);grid-column:1/-1}
+.grow .sc{font-family:var(--mono);font-size:.7rem;color:var(--fg-2)}
 
 .pg{padding:42px 0 90px}
 .pg .hero{padding:28px 0 36px;border-bottom:1px solid var(--line)}
