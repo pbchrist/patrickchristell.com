@@ -1269,7 +1269,12 @@ const resolveLens=id=>{if(!id)return null;id=String(id).toLowerCase();if(lensByI
 let CUT_SRC='default';
 function detectCut(){
   let u;try{u=new URL(location.href)}catch(e){return 'default'}
-  const q=u.searchParams, tries=[
+  const q=u.searchParams;
+  if(/^\/preview(?:\/index\.html)?\/?$/.test(u.pathname)){
+    const explicit=resolveLens(q.get('for')||q.get('cut')||(u.hash.match(/^#for-([\w-]+)/)||[])[1]);
+    if(explicit){CUT_SRC='link';return explicit}return 'default';
+  }
+  const tries=[
     ['link',q.get('for')||q.get('cut')],
     ['link',(location.hash.match(/^#for-([\w-]+)/)||[])[1]],
     ['link',location.pathname.split('/').filter(x=>x&&!/\.html?$/.test(x)).pop()],
