@@ -1275,6 +1275,7 @@ function detectCut(){
     ['link',location.pathname.split('/').filter(x=>x&&!/\.html?$/.test(x)).pop()],
     ['campaign',q.get('utm_campaign')],['campaign',q.get('utm_content')],['campaign',q.get('utm_source')]];
   for(const[src,v]of tries){const c=resolveLens(v);if(c){CUT_SRC=src;return c}}
+  if(/^\/preview(?:\/index\.html)?\/?$/.test(u.pathname))return 'default';
   let host='';try{host=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):''}catch(e){}
   if(host&&!/patrickchristell\.com$/.test(host)){for(const[c,hosts]of D.story.referrers){if(hosts.some(x=>host===x||host.endsWith('.'+x)||(x.endsWith('.')&&host.includes(x)))){CUT_SRC='referrer';return c}}}
   const saved=ls.get('atlas-cut');if(saved&&lensById[saved]){CUT_SRC='return';return saved}
@@ -1299,7 +1300,7 @@ function renderLens(){
 }
 function setLens(id){
   const c=resolveLens(id);if(!c||c===LENS)return;
-  ls.set('atlas-cut',c);try{const u=new URL(location.href);if(u.searchParams.has('for')){u.searchParams.set('for',c);location.replace(u.toString());return}}catch(e){}location.reload();
+  ls.set('atlas-cut',c);try{const u=new URL(location.href);if(u.searchParams.has('for')||/^\/preview(?:\/index\.html)?\/?$/.test(u.pathname)){u.searchParams.set('for',c);location.replace(u.toString());return}}catch(e){}location.reload();
 }
 let scene=null;
 /* ---------- Engine support (the compounding knowledge graph on Capabilities) ---------- */
