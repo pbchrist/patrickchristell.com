@@ -564,23 +564,39 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.ctree{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:8px}
-.cstage{position:sticky;top:76px;height:min(80vh,780px);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#050507;touch-action:pan-y}
-.cstage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
-.cstage .cnogl{display:none;position:absolute;inset:auto 20px 20px;color:var(--muted);font-size:var(--s-1)}
-.cstage.nogl .cnogl{display:block}
-.ctl{position:absolute;inset:0;pointer-events:none}
-.ctl>div{position:absolute;left:0;top:0;opacity:0;transition:opacity .4s;will-change:transform;white-space:nowrap}
-.ctl-ax{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;translate:-50% -100%;text-align:center;text-shadow:0 0 12px #050507}
-.ctl-ax b{display:block;font-weight:500}.ctl-ax span{color:var(--fg-2)}
-.ctl-ax.hi b{text-shadow:0 0 14px currentColor}
-.ctl-beat{font-family:var(--display);font-style:italic;font-size:.85rem;color:var(--fg-2);translate:14px -50%;text-shadow:0 0 10px #050507}
-.ctl-beat i{font-style:normal;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--muted);margin-right:4px}
-.ctl-mark{pointer-events:auto!important;cursor:pointer;translate:-50% calc(-100% - 26px);padding:8px 12px;border-radius:12px;background:rgba(5,5,7,.72);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);font-size:.82rem;color:var(--fg);max-width:240px;white-space:normal!important;text-align:center}
-.ctl-mark span{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:#fff6e4;margin-bottom:3px}
-.ctl-tip{translate:-50% calc(-100% - 18px);font-size:.78rem;color:var(--fg);background:rgba(5,5,7,.8);padding:5px 9px;border-radius:8px;border:1px solid var(--line)}
-.chint{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);pointer-events:none}
-.ctree .console{gap:18px}
+/* The Spine: the throughline arrives, becomes the spine, and the disciplines grow out of it */
+.capsec{position:relative}
+.spine-run{position:relative}
+.spine-pin{position:sticky;top:var(--hh,60px);height:calc(100svh - var(--hh,60px));margin-bottom:calc(-1 * (100svh - var(--hh,60px)));z-index:0;overflow:hidden;background:var(--void);touch-action:pan-y;transition:clip-path .6s cubic-bezier(.2,.7,.2,1)}
+.spine-pin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.spine-pin::before{content:"";position:absolute;inset:0 0 auto;height:90px;background:linear-gradient(var(--void),transparent);z-index:1;pointer-events:none}
+.spine-pin .cnogl{display:none;position:absolute;inset:auto 20px 20px;color:var(--muted);font-size:var(--s-1)}
+.spine-pin.nogl .cnogl{display:block}
+.spine-pin.nogl{background:radial-gradient(ellipse 18% 60% at 62% 50%,color-mix(in srgb,var(--narrative) 26%,transparent),transparent 70%),var(--void)}
+.ctl{position:absolute;inset:0;pointer-events:none;z-index:2}
+.ctl>div{position:absolute;left:0;top:0;opacity:0;transition:opacity .45s;will-change:transform;white-space:nowrap}
+.ctl-strand{font-family:var(--display);font-style:italic;font-size:clamp(1rem,1.5vw,1.35rem);translate:-50% -50%;text-shadow:0 0 18px #050507,0 0 4px #050507;letter-spacing:.01em}
+.ctl-v{font-family:var(--display);font-style:italic;font-size:.82rem;color:var(--fg-2);translate:calc(-100% - 22px) -50%;text-shadow:0 0 10px #050507,0 0 3px #050507}
+.ctl-v.hot{color:#fff}
+.ctl-tip{translate:-50% calc(-100% - 16px);font-size:.8rem;color:var(--fg);background:rgba(5,5,7,.82);padding:6px 10px;border-radius:8px;border:1px solid var(--line-2);white-space:normal!important;max-width:240px;text-align:center}
+.ctl-tip span{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.spine-hud{position:absolute;z-index:3;right:clamp(16px,3vw,40px);top:clamp(16px,3vh,32px);display:flex;gap:22px;align-items:center;opacity:0;transform:translateY(-6px);transition:opacity .6s,transform .6s;pointer-events:none}
+.spine-hud.on{opacity:1;transform:none;pointer-events:auto}
+.spine-pin.cmode .spine-hud{right:auto;left:clamp(16px,3vw,40px)}
+.spine-hud .hs{display:grid;gap:4px}
+.spine-hud i{font-style:normal;font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.spine-hud b{font-family:var(--display);font-size:1.5rem;font-weight:400;font-variant-numeric:tabular-nums;line-height:1}
+.spine-hud #hudSpeed{background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent}
+.spine-steps{position:relative;z-index:1;pointer-events:none}
+.sstep{min-height:115svh;display:flex;align-items:center;padding:0 clamp(24px,6vw,104px)}
+.scard{max-width:470px;pointer-events:auto;opacity:.12;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.sstep.on .scard{opacity:1;transform:none}
+.scard h2{font-family:var(--display);font-weight:400;font-size:clamp(2.3rem,4.6vw,4.1rem);line-height:1.02;margin:.32em 0 .42em;text-wrap:balance;text-shadow:0 0 30px #050507}
+.scard p{color:var(--fg-2);font-size:clamp(1rem,1.15vw,1.1rem);line-height:1.62;max-width:40ch;margin:0;text-shadow:0 0 14px #050507,0 0 4px #050507}
+.ctree{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,440px);padding:4svh clamp(20px,4vw,64px) 14svh;pointer-events:none}
+.ctree .console{grid-column:2;pointer-events:auto;position:relative;top:auto;gap:18px;background:color-mix(in srgb,var(--panel) 84%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.chead h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.4vw,2.2rem);line-height:1.05;margin:8px 0 8px}
+.chead p{margin:0;color:var(--fg-2);font-size:var(--s0);line-height:1.55}
 .ctax{margin:40px 0 64px;border-top:1px solid var(--line);padding-top:18px}
 .ctax summary{cursor:pointer;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-2)}
 @media (max-width:640px) and (max-height:760px){
@@ -589,9 +605,20 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   .hero-cap .acts{margin-top:14px}
 }
 @media (max-width:900px){
-  .ctree{grid-template-columns:minmax(0,1fr);gap:14px}
-  .cstage{position:relative;top:auto;height:clamp(320px,92vw,480px);min-height:0;border-radius:18px}
-  .chint{font-size:.52rem}
+  .sstep{align-items:flex-end;min-height:110svh;padding:0 16px 10svh}
+  .scard{max-width:none;padding:18px 0 0}
+  .scard h2{font-size:clamp(2rem,9.4vw,2.7rem)}
+  .scard p{font-size:.98rem;max-width:none}
+  .spine-pin::after{content:"";position:absolute;inset:auto 0 0;height:52%;background:linear-gradient(transparent,color-mix(in srgb,var(--void) 88%,transparent) 55%);pointer-events:none;z-index:1;transition:opacity .5s}
+  .spine-pin.cmode::after{opacity:0}
+  .spine-pin.cmode{clip-path:inset(0 0 56% 0);z-index:2}
+  .spine-hud{left:16px;right:16px;top:12px;justify-content:space-between;gap:12px}
+  .spine-hud b{font-size:1.2rem}
+  .spine-pin.cmode .spine-hud{opacity:0;pointer-events:none}
+  .ctree{grid-template-columns:minmax(0,1fr);padding:calc(44svh - var(--hh,60px)) 12px 10svh}
+  .ctree .console{grid-column:1;background:var(--panel)}
+  .ctl-v{font-size:.74rem}
+}
 }
 /* The graph section: the hidden thread, then the ranked evidence. Headline first, "more" for anyone interested. */
 .thread-line{font-family:var(--display);font-style:italic;font-size:clamp(1.4rem,2.6vw,2.2rem);line-height:1.22;max-width:34ch;margin:14px 0 0;text-wrap:balance}
