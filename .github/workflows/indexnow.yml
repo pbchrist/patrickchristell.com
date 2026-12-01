@@ -1,0 +1,62 @@
+# Written by jobs-positioning tools/publish_site.py. Do not edit here; edit site/deploy/indexnow.yml there.
+# After each live publish, tell Bing and Yandex (and every IndexNow engine) which pages changed.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**/index.html', 'sitemap.xml', 'llms.txt', 'llms-full.txt']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Submit every page in the sitemap'
+        type: boolean
+        default: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to serve this commit
+        run: |
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          echo "KEY=$KEY" >> "$GITHUB_ENV"
+          WANT=$(sha256sum sitemap.xml | cut -d' ' -f1)
+          for i in $(seq 1 40); do
+            GOT=$(curl -fsSL "https://patrickchristell.com/sitemap.xml?cb=$RANDOM" | sha256sum | cut -d' ' -f1 || true)
+            [ "$GOT" = "$WANT" ] && curl -fsS "https://patrickchristell.com/$KEY.txt" >/dev/null && { echo "Live."; exit 0; }
+            sleep 15
+          done
+          echo "Pages did not update within 10 minutes; pinging anyway."
+      - name: Submit changed pages
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          origin = 'https://patrickchristell.com'
+          sitemap = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml').read())
+          if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' and os.environ.get('ALL', 'true') == 'true':
+              urls = sitemap
+          else:
+              changed = subprocess.run(['git', 'diff', '--name-only', 'HEAD~1', 'HEAD'], capture_output=True, text=True).stdout.split()
+              paths = {origin + '/' + (f[:-len('index.html')] if f.endswith('index.html') else f) for f in changed
+                       if not f.startswith('preview/')}
+              # Only main addresses (the sitemap); old names point their canonical there.
+              urls = [u for u in sitemap if u in paths]
+              if any(f in changed for f in ('llms.txt', 'llms-full.txt')):
+                  urls += [origin + '/llms.txt']
+          if not urls:
+              print('No public page changed.'); raise SystemExit
+          body = json.dumps({'host': 'patrickchristell.com', 'key': os.environ['KEY'],
+                             'keyLocation': f"{origin}/{os.environ['KEY']}.txt", 'urlList': urls}).encode()
+          for api in ('https://www.bing.com/indexnow', 'https://yandex.com/indexnow', 'https://api.indexnow.org/indexnow'):
+              req = urllib.request.Request(api, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(api, r.status, len(urls), 'URLs')
+              except urllib.error.HTTPError as e:
+                  print(api, e.code, e.read()[:200])
+          print('\n'.join(urls))
+          PY
+        env:
+          ALL: ${{ inputs.all }}

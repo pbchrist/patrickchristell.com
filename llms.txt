@@ -1,0 +1,42 @@
+# Patrick Christell
+
+> Screenwriter, novelist and AI builder. Seattle, WA. Contact: patrick@iconic.onl
+
+Patrick Christell is a Seattle screenwriter, novelist and AI builder. In fifteen years as a screenwriter he sold the screenplay Pitbull to Lionsgate and worked on adaptations of the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand). He wrote The Gate of Nyandor fantasy novels and wrote and directed Mountains of Hope, a documentary about Lesotho's fight against HIV/AIDS and tuberculosis. Through his consulting practice, ICONIC, he builds, tests and directs private AI systems: local models, agents and MCP servers. He also spent ten years in technical sourcing, finding hard-to-find engineers for teams such as Cruise's Simulation Group.
+
+His work rests on decades of story craft: structure, every genre, branching narrative. That craft is where his taste and judgment come from. AI makes him faster; it does not supply the judgment.
+
+## Key pages
+
+- [Home](https://patrickchristell.com/): Who Patrick is, the story of his work, and every discipline in one place.
+- [Story](https://patrickchristell.com/story/): Narrative strategy for brand and story teams.
+- [Film and studios](https://patrickchristell.com/studio/): Screenwriting credits and work for studios and producers.
+- [AI Creative Direction](https://patrickchristell.com/creative/): Directing AI-made creative work with a writer's standards.
+- [AI Building](https://patrickchristell.com/ai/): Private AI, local models, agents and MCP servers built through ICONIC.
+- [AI Evaluation](https://patrickchristell.com/evaluate/): How Patrick tests AI, with published results, including the ones that failed.
+- [AI evaluation method](https://patrickchristell.com/evaluate/method/): Evaluation rules and the creative-writing rubric.
+- [Research](https://patrickchristell.com/research/): Competitive intelligence and research agents.
+- [Strategy](https://patrickchristell.com/strategy/): Operations and strategy work.
+- [Sourcing](https://patrickchristell.com/sourcing/): Ten years of technical sourcing for hard-to-fill roles.
+- [Mission-driven work](https://patrickchristell.com/impact/): The Lesotho documentary and work for mission-driven organizations.
+- [Books](https://patrickchristell.com/books/): The Gate of Nyandor novels, for readers.
+- [Narrative sourcing demo](https://patrickchristell.com/narrative-sourcing/): A working demo that reads a career as a story, quoting every source word for word.
+
+## Books
+
+- [The Furbidden Voyd](https://www.amazon.com/dp/B0G5Z7HNQK): The Gate of Nyandor, Book 1 (2025, 375 pages)
+- [The Divergent Path](https://www.amazon.com/dp/B0GDM8QB5H): The Gate of Nyandor, Book 2 (2026, 393 pages)
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/becomeiconic/)
+- [GitHub](https://github.com/pbchrist)
+- [ICONIC, his AI consulting practice](https://iconic.onl/)
+- [Amazon author page](https://www.amazon.com/stores/Patrick-Christell/author/B0G792WD76)
+- [Goodreads author page](https://www.goodreads.com/author/show/58580922.Patrick_Christell)
+- [The Gate of Nyandor, the books site](https://www.thegateofnyandor.com/)
+- [Interactive fiction on itch.io](https://storychanging.itch.io/)
+
+## Optional
+
+- [Full text of the key pages](https://patrickchristell.com/llms-full.txt)
