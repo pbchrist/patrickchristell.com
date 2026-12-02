@@ -55,8 +55,8 @@ p{margin:0}
 
 /* Header */
 header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--void) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;gap:24px;height:60px}
-.mark{font-family:var(--display);font-size:1.25rem;white-space:nowrap;text-decoration:none}
+header.top .wrap{display:flex;align-items:center;gap:24px;height:76px}
+.mark{font-family:var(--display);font-size:2.5rem;line-height:1;white-space:nowrap;text-decoration:none}
 .mark i{font-style:italic;background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
 nav.views{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
 nav.views::-webkit-scrollbar{display:none}
@@ -77,7 +77,7 @@ main > section.on{display:block;animation:rise .5s ease both}
 /* Story: one spectral line from one feeling to another. Scroll draws it; each choice point is a chapter. */
 .tl{position:relative;height:640vh}
 .tl.fin{height:780vh}
-.tl-stick{position:sticky;top:60px;height:calc(100vh - 60px);height:calc(100svh - 60px);overflow:hidden;background:var(--void)}
+.tl-stick{position:sticky;top:var(--hh,76px);height:calc(100vh - var(--hh,76px));height:calc(100svh - var(--hh,76px));overflow:hidden;background:var(--void)}
 .tl-stick canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 /* one stage for the whole line: pinned behind the page from the first chapter to the end of the spine */
 .tl-stick{background:transparent}
@@ -296,11 +296,10 @@ body>.ctl.lfix{position:fixed;left:0;top:var(--tltop,60px);width:100%;height:cal
 /* Phones */
 @media (max-width:640px){
   header.top .wrap{flex-wrap:wrap;gap:2px 10px;height:auto;padding-block:8px 4px}
-  .mark{font-size:1.1rem;flex:1 0 100%}
+  .mark{font-size:2.2rem;flex:1 0 100%}
   .modechip{display:none}
   nav.views{flex:1 0 100%;justify-content:space-between;margin-inline:-9px}
   nav.views a{padding:7px 9px;font-size:.85rem}
-  .tl-stick{top:77px;height:calc(100vh - 77px);height:calc(100svh - 77px)}
   .tl{height:560vh}
   .tl.fin{height:700vh}
   .scap{left:16px;right:16px;bottom:max(18px,env(safe-area-inset-bottom));max-width:none;margin-left:0}
