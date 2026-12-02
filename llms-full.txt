@@ -312,6 +312,7 @@ Education and development
 Source: https://patrickchristell.com/story/
 
 Patrick Christell · Story strategist
+Patrick Christell
 Stories that change what people do.
 
 I develop narratives across film, publishing, interactive media and brand communication, informed by fifteen years of professional screenwriting.
@@ -497,6 +498,7 @@ Education and development
 Source: https://patrickchristell.com/studio/
 
 Patrick Christell · Screenwriter
+Patrick Christell
 Sixteen screenplays. Film, fiction and interactive narrative.
 
 Original features, literary adaptations of Elmore Leonard and John Irving, script revisions and branching narratives for NBCUniversal and independent games.
@@ -667,6 +669,7 @@ Education and development
 Source: https://patrickchristell.com/creative/
 
 Patrick Christell · AI creative direction
+Patrick Christell
 Creative direction for AI-assisted production.
 
 I design and refine production pipelines for pixel-art games, branching fiction and brand experiences, with explicit creative standards, automated tests and editorial review.
@@ -859,6 +862,7 @@ Education and development
 Source: https://patrickchristell.com/ai/
 
 Patrick Christell · Applied AI
+Patrick Christell
 I build AI that holds up.
 
 Through ICONIC, I implement private AI systems, build scheduled agents and develop tools that connect models to business data. I test the systems on hardware I control.
@@ -1313,6 +1317,7 @@ The Fourth Bell rubric judges AI-written interactive fiction on 40 categories, e
 Source: https://patrickchristell.com/research/
 
 Patrick Christell · Strategic intelligence
+Patrick Christell
 Research that informs decisions.
 
 Eight years as a partner at Hire4ce, researching unfamiliar industries and specialist talent. Today I develop competitive intelligence and research agents for businesses.
@@ -1507,6 +1512,7 @@ Education and development
 Source: https://patrickchristell.com/strategy/
 
 Patrick Christell · Strategy and delivery
+Patrick Christell
 Business strategy put into practice.
 
 I have launched a service line, led delivery teams, defined performance measures and developed AI workflows for business operations.
@@ -1689,6 +1695,7 @@ Education and development
 Source: https://patrickchristell.com/sourcing/
 
 Patrick Christell · Sourcing
+Patrick Christell
 I find the people a title search misses.
 
 Ten years of technical sourcing for hard-to-fill roles: Cruise's Simulation Group, MethaneSAT's mission control, AI/ML and engineering leadership. Now I build the AI agents that help me search.
@@ -1865,6 +1872,7 @@ Education and development
 Source: https://patrickchristell.com/impact/
 
 Patrick Christell · Filmmaker and AI builder
+Patrick Christell
 Storytelling in service of public health.
 
 I wrote and directed Mountains of Hope, a documentary about Lesotho’s fight against HIV/AIDS and tuberculosis. My subsequent work includes recruiting technical teams for mission-driven organizations and developing private AI systems.
@@ -2032,6 +2040,7 @@ Education and development
 Source: https://patrickchristell.com/books/
 
 Patrick Christell · Author of The Gate of Nyandor
+Patrick Christell
 Curiosity didn't kill the cat. It rewrote the Mewniverse.
 
 Two books, two timelines, one Voyd. Start with The Furbidden Voyd, or don't: The Divergent Path reads on its own.
