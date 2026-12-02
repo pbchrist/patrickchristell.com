@@ -118,6 +118,7 @@ main > section.on{display:block;animation:rise .5s ease both}
 .rail button span{opacity:0;transition:opacity .3s;white-space:nowrap}
 .rail:hover button span{opacity:1}
 .rail button i{width:18px;height:1px;background:var(--line-2);transition:width .3s,background .3s}
+.rail{transition:opacity .4s}.rail.away{opacity:0;pointer-events:none}
 .rail button[aria-current]{color:var(--fg)}
 .rail button[aria-current] i{width:36px;background:var(--spectrum)}
 .plabels{position:absolute;inset:0;z-index:2;pointer-events:none}
@@ -142,7 +143,8 @@ main > section.on{display:block;animation:rise .5s ease both}
 .capfilm button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
 .capfilm img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transition:opacity .3s}
 .capfilm button:hover img{opacity:1}
-.capfilm .play{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:10px;font-family:var(--body);font-weight:500;font-size:.95rem;color:#fff;text-shadow:0 1px 8px #000}
+.capfilm button::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.capfilm .play{z-index:1;position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:10px;font-family:var(--body);font-weight:500;font-size:.95rem;color:#fff;text-shadow:0 1px 8px #000}
 .capfilm .play i{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);position:relative;flex:none}
 .capfilm .play i::after{content:"";position:absolute;left:15px;top:11px;border-left:12px solid #111;border-top:8px solid transparent;border-bottom:8px solid transparent}
 .capfilm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
