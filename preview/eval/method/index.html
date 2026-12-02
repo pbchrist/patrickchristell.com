@@ -79,7 +79,12 @@ main > section.on{display:block;animation:rise .5s ease both}
 .tl.fin{height:780vh}
 .tl-stick{position:sticky;top:60px;height:calc(100vh - 60px);height:calc(100svh - 60px);overflow:hidden;background:var(--void)}
 .tl-stick canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.tl-stick::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,color-mix(in srgb,var(--void) 96%,transparent) 0,color-mix(in srgb,var(--void) 85%,transparent) 40%,transparent 72%),linear-gradient(0deg,color-mix(in srgb,var(--void) 70%,transparent),transparent 30%)}
+/* one stage for the whole line: pinned behind the page from the first chapter to the end of the spine */
+.tl-stick{background:transparent}
+body>.lcanvas{position:fixed;left:0;top:var(--tltop,60px);width:100%;height:calc(100vh - var(--tltop,60px));height:calc(100svh - var(--tltop,60px));display:block;z-index:0;touch-action:pan-y;will-change:transform}
+body>.ctl.lfix{position:fixed;left:0;top:var(--tltop,60px);width:100%;height:calc(100svh - var(--tltop,60px));z-index:0;pointer-events:none}
+.tl-stick::after{display:none}
+.lveil{position:fixed;left:0;right:0;top:var(--tltop,60px);height:calc(100svh - var(--tltop,60px));z-index:0;pointer-events:none;transition:opacity .4s;background:linear-gradient(90deg,color-mix(in srgb,var(--void) 96%,transparent) 0,color-mix(in srgb,var(--void) 85%,transparent) 40%,transparent 72%),linear-gradient(0deg,color-mix(in srgb,var(--void) 70%,transparent),transparent 30%)}
 .tl.nogl .tl-stick{background:radial-gradient(ellipse at 70% 50%,color-mix(in srgb,var(--intelligence) 16%,transparent),transparent 55%),var(--void)}
 .caps{position:absolute;inset:0;z-index:3;pointer-events:none}
 .scap{position:absolute;left:var(--gutter-l);right:var(--gutter-r);top:50%;transform:translateY(-50%);max-width:min(600px,100%);margin-left:max(0px,calc((100vw - 1320px)/2));opacity:0;visibility:hidden;transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1),visibility .45s}
@@ -274,7 +279,7 @@ main > section.on{display:block;animation:rise .5s ease both}
   .split,.books,.sov{grid-template-columns:minmax(0,1fr)}
   .method,.proof{grid-template-columns:1fr}
   .rail,.cue{display:none}
-  .tl-stick::after{background:linear-gradient(0deg,color-mix(in srgb,var(--void) 92%,transparent) 0,color-mix(in srgb,var(--void) 70%,transparent) 55%,transparent 85%)}
+  .lveil{background:linear-gradient(0deg,color-mix(in srgb,var(--void) 92%,transparent) 0,color-mix(in srgb,var(--void) 70%,transparent) 55%,transparent 85%)}
   .scap{top:auto;bottom:24px;transform:none}
   .scap.pre{transform:translateY(20px)}.scap.post{transform:translateY(-20px)}
   .scap .body{font-size:.9rem}
@@ -611,9 +616,9 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 /* The Spine: the throughline arrives, becomes the spine, and the disciplines grow out of it */
 .capsec{position:relative}
 .spine-run{position:relative}
-.spine-pin{position:sticky;top:var(--hh,60px);height:calc(100svh - var(--hh,60px));margin-bottom:calc(-1 * (100svh - var(--hh,60px)));z-index:0;overflow:hidden;background:var(--void);touch-action:pan-y;transition:clip-path .6s cubic-bezier(.2,.7,.2,1)}
+.spine-pin{position:sticky;top:var(--hh,60px);height:calc(100svh - var(--hh,60px));margin-bottom:calc(-1 * (100svh - var(--hh,60px)));z-index:0;overflow:hidden;background:transparent;pointer-events:none}
+.spine-pin #ct{display:none}
 .spine-pin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.spine-pin::before{content:"";position:absolute;inset:0 0 auto;height:90px;background:linear-gradient(var(--void),transparent);z-index:1;pointer-events:none}
 .spine-pin .cnogl{display:none;position:absolute;inset:auto 20px 20px;color:var(--muted);font-size:var(--s-1)}
 .spine-pin.nogl .cnogl{display:block}
 .spine-pin.nogl{background:radial-gradient(ellipse 18% 60% at 62% 50%,color-mix(in srgb,var(--narrative) 26%,transparent),transparent 70%),var(--void)}
@@ -655,9 +660,6 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
   .scard{max-width:none;padding:18px 0 0}
   .scard h2{font-size:clamp(2rem,9.4vw,2.7rem)}
   .scard p{font-size:.98rem;max-width:none}
-  .spine-pin::after{content:"";position:absolute;inset:auto 0 0;height:52%;background:linear-gradient(transparent,color-mix(in srgb,var(--void) 88%,transparent) 55%);pointer-events:none;z-index:1;transition:opacity .5s}
-  .spine-pin.cmode::after{opacity:0}
-  .spine-pin.cmode{clip-path:inset(0 0 56% 0);z-index:2}
   .spine-hud{left:16px;right:16px;top:12px;justify-content:space-between;gap:12px}
   .spine-hud b{font-size:1.2rem}
   .spine-pin.cmode .spine-hud{opacity:0;pointer-events:none}
