@@ -14,6 +14,7 @@ His work rests on decades of story craft: structure, every genre, branching narr
 - [AI Creative Direction](https://patrickchristell.com/creative/): Directing AI-made creative work with a writer's standards.
 - [AI Building](https://patrickchristell.com/ai/): Private AI, local models, agents and MCP servers built through ICONIC.
 - [AI Evaluation](https://patrickchristell.com/evaluate/): How Patrick tests AI, with published results, including the ones that failed.
+- [AI evaluation record](https://patrickchristell.com/evaluate/record/): How Patrick tests AI, with published results.
 - [AI evaluation method](https://patrickchristell.com/evaluate/method/): Evaluation rules and the creative-writing rubric.
 - [Research](https://patrickchristell.com/research/): Competitive intelligence and research agents.
 - [Strategy](https://patrickchristell.com/strategy/): Operations and strategy work.
