@@ -177,7 +177,7 @@ Story
 Projects that fit your mix, best first
 Narrative SourcingA generative pixel-art engine for a real campusDemand Engine and Site FactoryRecruiting intelligence and hiring signalsThe Fourth BellLaunching a sourcing serviceInteractive visualization of privately owned AICranbrook '94, a mystery RPG
 Storytelling · the spine
-An Introduction to Becoming IconicFifteen years as a screenwriterPagan Babies (from Elmore Leonard)The Fourth Hand (from John Irving)Mountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Furbidden VoydThe Divergent PathThe Gate of NyandorThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressCranbrook '94, a mystery RPG
+An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Furbidden VoydThe Divergent PathThe Gate of NyandorThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressCranbrook '94, a mystery RPG
 Browse all project entries
 
 Weights describe editorial emphasis, not measured competency scores.
@@ -211,16 +211,17 @@ The evidence
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
-Sixteen screenplays, including Pitbull, sold to Lionsgate, adaptations of work by the world-famous novelists Elmore Leonard and John Irving, and fourteen projects in development. I also revised heist scripts and wrote branching teleplays for NBCUniversal.
+Fifteen years and sixteen screenplays, in every genre. I sold Pitbull to Lionsgate, co-adapted the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand), and did studio-level rewrites, heist scripts among them.
 
 More
 Screenwriting portfolio
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
-I wrote and directed an award-winning documentary on HIV/AIDS, tuberculosis and the shortage of doctors in Lesotho. I also co-wrote grants that raised more than $30,000 to complete the film; it screened in the United States and Africa.
+In 2007 I flew to Lesotho to write and direct a documentary about a country losing its people to HIV/AIDS and drug-resistant tuberculosis while its own doctors worked abroad. The film follows Basotho physicians, health workers and patients, and the work of the Lesotho-Boston Health Alliance and Partners In Health.
 
 Mountains of Hope · film still
+More
 Watch the documentaryPublished project profile
 Result · 2021–2022
 The team behind Cruise's self-driving simulation
@@ -232,7 +233,7 @@ Talent sourcing portfolio
 Story world · 2024–now
 The Gate of Nyandor
 
-An adult epic fantasy series with an all-cat cast. In two novels, one choice splits reality in two. The series website, world map and story archive let readers explore the world between books.
+My adult epic fantasy series, with a cast made entirely of cats. Book One, The Furbidden Voyd, and Book Two, The Divergent Path, follow the same heroine down two timelines: in one she fails the exam that decides her life, in the other she passes.
 
 Faelspire · world map
 More
@@ -256,8 +257,9 @@ PaperbackSeries website and reader experience
 Practice · 2023–now
 ICONIC, my private AI practice
 
-ICONIC is my AI practice. I set up a private AI and agents on a computer in a client's own office, connected to their files, with no per-use fees. Its two MCP servers are listed in the official MCP Registry.
+ICONIC is my AI practice. It starts with a free 30-minute call where we fix one problem live. From there I teach AI to owners and teams, and build private AI and agents that run on a computer the client owns, with the files and the keys staying in their office.
 
+More
 iconic.onlServices
 Game · 2026–now
 Cranbrook '94, a mystery RPG
@@ -436,7 +438,7 @@ Selected projects for brand and narrative teams
 Writing
 An Introduction to Becoming Iconic
 
-My manifesto on storytelling: how communication moves an audience along an emotional trajectory toward a satisfying conclusion. This is the conceptual foundation for my narrative, brand and strategy work.
+My manifesto on storytelling. Its argument: every good story, pitch or brand moves an audience along an emotional path toward an ending that satisfies. My narrative, brand and strategy work is built on it.
 
 Read the original manifesto
 Screenplay · 2006–now
@@ -460,6 +462,7 @@ Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
+More
 Watch the documentaryPublished project profile
 Engine · 2026
 A generative pixel-art engine for a real campus
@@ -472,7 +475,7 @@ Play Cranbrook ’94
 Client work · 2026
 Website for an entertainment company
 
-A phone-first website with a 3D opening scene for an entertainment company, checked on every screen size from small phones to wide desktops.
+For Big Shack Entertainment, outreach that finds the bookers, writes a personal first note to each, handles follow-ups and adjusts to who responds. I also built the company a phone-first website with a 3D opening scene.
 
 Review copy
 Case study · 2026
@@ -613,12 +616,6 @@ Fifteen years as a screenwriter
 
 More
 Screenwriting portfolio
-Writing
-Revising heist scripts
-
-Professional screenplay revision work in the crime and caper genre, focused on narrative structure, character motivation and the mechanics of a heist.
-
-More
 Game · 2024
 The Ouroboros Express
 
@@ -633,10 +630,16 @@ Read the original manifesto
 Writing · 2011–2012
 Branching teleplays for NBCUniversal
 
-Interactive branching teleplays for NBCUniversal's Content Innovation group, including projects for Unilever, Syfy and Real Housewives.
+From October 2011 to January 2012 I wrote interactive branching teleplays for NBCUniversal's Content Innovation group, on projects for Unilever, Syfy and the Real Housewives franchise.
 
 More
 Narrative portfolio
+Novel · 2026
+The Divergent Path
+
+Published book cover
+More
+PaperbackSeries website and reader experience
 Engine · 2026
 A generative pixel-art engine for a real campus
 
@@ -815,7 +818,7 @@ Review copy
 Build · 2026
 Interactive visualization of privately owned AI
 
-An interactive 3D experience illustrating how a privately maintained AI system can accumulate knowledge over time.
+The AIpocalypse: an interactive 3D piece on why owning your AI matters. A system you own keeps learning your business and stays yours. A rented one can change its price, its rules, or disappear.
 
 Open it
 Game · 2024
@@ -990,6 +993,7 @@ Selected projects for AI teams
 Practice · 2023–now
 ICONIC, my private AI practice
 
+More
 iconic.onlServices
 Result · 2026
 23 agents, running every day
@@ -1000,13 +1004,14 @@ ICONIC proof
 MCP server · 2026
 ICONIC Intelligence Reserve (MCP server)
 
-An MCP server providing agent memory and verification tools, listed in the official MCP Registry. A separate reviewer is required to confirm reported results.
+Memory and verification for AI agents, as an MCP server listed in the official registry. An agent can try it free in a one-hour sandbox with made-up data, or buy a private 30-day Reserve for $19 with no account.
 
+More
 ReserveMCP Registry
 Build · 2026
 The machine on my desk
 
-One desktop with 40 GB of graphics memory runs a 27-billion-parameter model privately at roughly 50 words a second.
+My AI runs on a desktop in my office with 40 GB of graphics memory: a 27-billion-parameter model, private, at roughly 50 words a second. It kept running the night a cloud model I relied on was pulled.
 
 Local AI workstation · measured inference performance
 ICONIC proof
@@ -1015,6 +1020,7 @@ ICONIC Agent Marketplace (MCP server)
 
 Seven specialist services through one MCP server, listed in the official MCP Registry. An AI agent can find a service, get a quote, run a free test and place an order. Checkout needs both the seller and the buyer to approve.
 
+More
 MarketplaceMCP Registry
 Result · 2026
 Training model weights, and reporting what failed
@@ -1031,7 +1037,7 @@ The harness, written up
 MCP server · 2026
 ICONIC Agent Assurance (MCP server)
 
-An MCP server with seven tools that checks another company's MCP server for free and shows a sample reliability report before anyone pays for a full audit.
+Before you trust another company's MCP server, this one checks it: a free preflight and a sample reliability report first, with a human-reviewed audit as the paid step.
 
 Assurance
 Screenplay · 2006–now
@@ -1223,7 +1229,7 @@ Data reconciliation
 Paper · 2026
 Catching dealers who change prices in step
 
-A white paper on 46 days of public listings at six dealers (not named), with the formulas, the limits and a method anyone can repeat.
+A white paper from 46 days of daily public listings at six competing dealers, named only A to F: when dealers reprice in step, where each sits on price, and how fast trucks leave the lot. Every claim is labeled observed, inferred, modeled or synthetic, and anyone can repeat the method.
 
 Read the paper
 Screenplay · 2006–now
@@ -1635,7 +1641,7 @@ Read the paper
 Client work · 2026–now
 Recruiting intelligence and hiring signals
 
-For a recruiting firm, ICONIC analyzes building permits, federal contracts and company news to identify prospective employers and potential hiring needs.
+An early warning system for a recruiting firm: it finds businesses about to hire before they post a job, from building permits, federal contracts and company news.
 
 More
 Result · 2026
@@ -1668,6 +1674,7 @@ Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
+More
 Watch the documentaryPublished project profile
 Work with me
 Ways to work with ICONIC
@@ -1821,10 +1828,12 @@ At Aspirant I launched a sourcing service from scratch: how it was delivered, me
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
 
+More
 MarketplaceMCP Registry
 MCP server · 2026
 ICONIC Intelligence Reserve (MCP server)
 
+More
 ReserveMCP Registry
 Case study · 2026
 A dealership's real price gap: $4,472
@@ -1846,11 +1855,13 @@ ICONIC proof
 Practice · 2023–now
 ICONIC, my private AI practice
 
+More
 iconic.onlServices
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
+More
 Watch the documentaryPublished project profile
 Work with me
 Ways to work with ICONIC
@@ -2032,7 +2043,7 @@ I built and taught a sourcing course at Tillster. Hiring managers accepted 44% m
 Writing · 2014–2016
 The Sourcing Method (with Shally Steckerl)
 
-With Shally Steckerl I revised and restructured The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
+With Shally Steckerl, a pioneer of sourcing, I helped write and restructure The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
 
 Result · 2020
 Outreach rewritten, replies up 16%
@@ -2177,6 +2188,7 @@ Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
+More
 Watch the documentaryPublished project profile
 Writing
 An Introduction to Becoming Iconic
@@ -2205,6 +2217,7 @@ Screenwriting portfolio
 Practice · 2023–now
 ICONIC, my private AI practice
 
+More
 iconic.onlServices
 Engine · 2026
 A generative pixel-art engine for a real campus
