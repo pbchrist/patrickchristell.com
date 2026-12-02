@@ -214,7 +214,7 @@ Fifteen years as a screenwriter
 Fifteen years and sixteen screenplays, in every genre. I sold Pitbull to Lionsgate, co-adapted the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand), and did studio-level rewrites, heist scripts among them.
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
@@ -445,7 +445,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Novel · 2026
 The Divergent Path
 
@@ -615,7 +615,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Game · 2024
 The Ouroboros Express
 
@@ -633,13 +633,13 @@ Branching teleplays for NBCUniversal
 From October 2011 to January 2012 I wrote interactive branching teleplays for NBCUniversal's Content Innovation group, on projects for Unilever, Syfy and the Real Housewives franchise.
 
 More
-Narrative portfolio
-Novel · 2026
-The Divergent Path
+Club Clear: great hairClub Clear: not-so-great hair
+Interactive fiction · 2024
+Story editor, The Tun-Gast of Oakshaw
 
-Published book cover
+At Small Loan Studio I was story editor on The Tun-Gast of Oakshaw, an open-world RPG, editing a team of 15 writers across all four main quest lines and the side quests.
+
 More
-PaperbackSeries website and reader experience
 Engine · 2026
 A generative pixel-art engine for a real campus
 
@@ -815,6 +815,10 @@ Client work · 2026
 Website for an entertainment company
 
 Review copy
+Interactive fiction · 2024
+Story editor, The Tun-Gast of Oakshaw
+
+More
 Build · 2026
 Interactive visualization of privately owned AI
 
@@ -826,12 +830,6 @@ The Ouroboros Express
 
 More
 Steamitch.io
-Interactive fiction · 2026
-The Servant of Onietherion
-
-Interactive fiction first released on itch.io, subsequently expanded with branching choices and multiple endings.
-
-Play on itch.io
 Work with me
 Ways to work with ICONIC
 Learn AI
@@ -1044,7 +1042,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Work with me
 Ways to work with ICONIC
 Learn AI
@@ -1236,7 +1234,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Work with me
 Ways to work with ICONIC
 Learn AI
@@ -2054,7 +2052,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
@@ -2213,7 +2211,7 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Practice · 2023–now
 ICONIC, my private AI practice
 
@@ -2368,17 +2366,19 @@ Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
-Screenwriting portfolio
+Writing samplesScreenwriting portfolio
 Story world · 2024–now
 The Gate of Nyandor
 
 Faelspire · world map
 More
 thegateofnyandor.comTemplu Archives
-Writing
-An Introduction to Becoming Iconic
+Writing · 2023
+Sixteen scenes about status
 
-Read the original manifesto
+Status shapes how people talk, so dialogue has to account for it. Four tiny scenes (ordering coffee, asking for a date, talking out of a ticket, asking for a loan back), each written four times, with the hero at very low, low, high and very high status.
+
+Read the sample
 Case study · 2026
 A dealership's real price gap: $4,472
 
