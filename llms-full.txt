@@ -49,84 +49,101 @@ His work rests on decades of story craft: structure, every genre, branching narr
 # Patrick Christell: screenwriter, novelist and AI builder
 Source: https://patrickchristell.com/
 
-Patrick Christell · Narrative, strategy & AI
+Patrick Christell
+
 Different worlds. One throughline.
 
-I find the patterns others miss, turn complexity into compelling stories, and build intelligent systems around what matters.
+Follow the line
+Chapter I
+The Screenwriter
 
-Assistant to Wes AndersonScott Rudin ProductionsVanity Fair mastheadFocus Features acquisitionsNBCUniversal scriptwriterHire4ce partner
+Sixteen screenplays. Every genre.
 
-Book a free 30-minute callSee ICONICFollow the line
-Chapter IThe stakes rise · Lesotho, 2007
-Mountains of Hope
+I began my career as Wes Anderson's assistant before working for Scott Rudin. Over the next fifteen years, I wrote sixteen screenplays across genres, sold Pitbull to Lionsgate, and revised studio projects ranging from heist films to adaptations of novels by Elmore Leonard and John Irving. At NBCUniversal, I wrote interactive, branching teleplays for Syfy, Unilever, and Real Housewives.
 
-I applied that craft to public health, documenting Lesotho’s healthcare crisis.
+Chapter II
+The Documentary
 
-Mountains of Hope documented the combined challenges of HIV/AIDS, tuberculosis, inadequate healthcare infrastructure and the loss of medical professionals. The film highlighted the work of the Lesotho-Boston Health Alliance, Global Primary Care and their partners. I co-wrote grants that raised more than $30,000 to complete it. The documentary screened at festivals in the United States and Africa.
+A story that changed a nation.
 
-DespairHope
-Writer and director · award-winning documentaryOver $30,000 raised through co-written grantsScreened in the United States and Africa
-Watch the filmAbout the project
-Chapter IISetup · Hollywood
-The screenwriter
+Lesotho was losing its doctors as HIV/AIDS and tuberculosis devastated the country. I wrote and directed Mountains of Hope to tell that story. The film won awards, screened at festivals across the United States and Africa, and changed the course of a nation.
 
-I began my career in film development and screenwriting.
+In 2007, Lesotho was losing 13,000 people a year to AIDS. By 2023, it was 4,000.
 
-My film-industry experience includes working for Wes Anderson and Scott Rudin, editorial work at Vanity Fair, acquisitions at Focus Features and scriptwriting for NBCUniversal.
+Watch Mountains of Hope
 
-DraftRevised screenplay
-Fifteen years as a screenwriterSixteen screenplaysElmore Leonard and John Irving adaptations
-Chapter IIIThe turn · The Gate of Nyandor
-A world of my own
+Source: Lesotho 2024 National HIV Estimates, Table 3
 
-So I stopped fixing other people's stories and built a world of my own.
+Chapter III
+The Talent Strategist
 
-I wrote two epic fantasy novels that follow Sory’n of Tol through alternate outcomes of the same pivotal exam. The series extends into a branded author website, a world atlas, a canon archive and interactive reader experiences.
+Finding the people nobody else could.
 
-Excluded from the Magical GuildAdmitted to the Magical Guild
-Step through the Gate
-Chapter IVThe crisis · AI arrives
-The machine
+I partnered with sourcing pioneer Shally Steckerl and helped write the field's handbook, rising from sourcer to partner and board member at Hire4ce.
 
-Then I started building AI on my own computer.
+We found the Flight Director for MethaneSAT, the satellite designed to track methane emissions from orbit. At Cruise, I built the Simulation Group by bringing together talent from gaming, film, visual effects, and aerospace. At Grindr, I helped recruit the team behind encrypted communications for people in countries where being gay is a crime.
 
-So I built my own AI on my own computer, and gave every system a clear job and a test it has to pass. Twenty-three agents run on it every day.
+I also taught sourcing to graduates with disabilities and recently paroled individuals.
 
-Off-the-shelf AIWork that holds up
-ICONIC, my AI practiceRead the argument on LinkedIn
-Chapter VThe proof
-A dealership's real price gap
+Cruise Simulation Group: time-to-hire down 13%, time-to-fill down 20%
+Chapter IV
+The Worldbuilder
 
-For a car dealership, my AI agent found the competitor was $4,472 cheaper per truck, not the $800 the owner thought. His verdict: “Exceptional.”
+One choice. Two realities.
 
-My agent compared public inventory and pricing, vehicle by vehicle. The result gave the owner a specific competitive gap to investigate.
+I created The Gate of Nyandor, an epic fantasy series in which a single choice splits reality into two divergent histories. Its first two novels, The Furbidden Voyd and The Divergent Path, inhabit a shared mythology that extends beyond the printed page into an interconnected world of lore, hidden passages, and discoveries.
 
-Keep readingBook a free 30-minute call
-PrologueMountains of HopeThe screenwriterA world of my ownThe machineA dealership's real price gap
+Step Through the Gate
+Chapter V
+Intelligence Sovereignty
+
+Own your intelligence.
+
+Most companies rent their AI. Through ICONIC, I build AI people own: private models running on their own hardware, twenty-three specialized agents doing real work every day, MCP servers in the official registry, agents that transact with other agents, and fine-tuned models that ship only after passing rigorous evaluation.
+
+ICONIC · iconic.onl ↗
+Watch Cranbrook ’94, a pixel-art game built with AI
+Story Is the Throughline
+
+Screenplays. A film that changed a nation. People nobody else could find. A world split in two. Intelligence that answers to its owner.
+
+Different worlds, held together by the ability to see possibilities and bring them into existence.
+
+I write every word of my books, screenplays and films myself. I use AI to build, research and analyze.
+
+Made by hand. No AI.
+
+Screenplays · Mountains of Hope · The Gate of Nyandor · Characters and worlds
+
+Built with AI
+
+ICONIC · MCP servers · Evaluation · Research · Sourcing tools · Cranbrook ’94
+
+Book a free 30-minute callSee the work
+PrologueThe ScreenwriterThe DocumentaryThe Talent StrategistThe WorldbuilderIntelligence SovereigntyStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
 This view needs WebGL. The sliders and the ranking below still work.
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
-Fifteen years writing screenplays, then a documentary, novels and branching games. Each light on the spine is one of them. Select any to open it.
+Each light on the spine is creative work I made by hand, with no AI: screenplays, a documentary, novels and branching fiction. Select any light to open it.
 
 Six disciplines
 Everything else grows out of it.
 
-Research, sourcing, AI building, AI evaluation, creative direction and strategy each leave the spine and end in the work that proves them. The brighter the stream, the more it matters to what you are looking for.
+Research, sourcing, AI building, AI evaluation, creative direction and strategy branch off the spine. Each stream ends in the projects that prove it. This is where I use AI: to build, research and analyze.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
-With AI switched on, every stream moves several times faster, and not one path changes shape. The taste and judgment come from decades of story work. AI makes me faster at using them.
+Use the sliders. Raise a skill and the streams that use it grow longer and brighter on the spine, and the projects that prove it move to the top of the list.
 
 Your turn
 Weight it for your work.
 
-Move the sliders. The streams thicken or fade, and the work that fits rises to the top.
+Each slider sets how much one skill matters to you. Raise one and watch the spine: the streams that use that skill grow longer and brighter, and the projects that prove it move to the top of the list below.
 
 Adjust your focus
 Custom mix
@@ -156,7 +173,7 @@ AI Building
 70%
 Story
 70%
-Relevant projects
+Projects that fit your mix, best first
 Narrative SourcingA generative pixel-art engine for a real campusDemand Engine and Site FactoryRecruiting intelligence and hiring signalsThe Fourth BellLaunching a sourcing serviceInteractive visualization of privately owned AICranbrook '94, a mystery RPG
 Storytelling · the spine
 An Introduction to Becoming IconicFifteen years as a screenwriterPagan Babies (from Elmore Leonard)The Fourth Hand (from John Irving)Mountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Furbidden VoydThe Divergent PathThe Gate of NyandorThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressCranbrook '94, a mystery RPG
@@ -165,197 +182,118 @@ Browse all project entries
 Weights describe editorial emphasis, not measured competency scores.
 
 The full taxonomy: six specializations, five dimensions
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
+Proof
+Case studies
+All work →
 
-Watch the documentary and explore the published project profile, which describes the health-system challenges and the organizations featured in the film.
+For a car dealership, I built an AI agent that compared its prices with a competitor's, vehicle by vehicle. The owner thought the competitor was about $800 cheaper. On 20 of 22 trucks, it was cheaper by $4,472 on average.
 
-Published project profile
+thegateofnyandor.com
 
-Sources: Lesotho National HIV Estimates 2024, Table 3 · Partners In Health, Lesotho · Seung et al., PLOS ONE 2009
+Two published epic fantasy novels with an all-cat cast, built around a single divergent event.
 
-Watch the film
-Selected experience
+iconic.onl
 
-My screenwriting background informs how I structure complex information, whether I am developing fiction or designing a practical system.
+A commercial AI practice and website positioning locally controlled intelligence as a business asset.
 
-Related project: A dealership's real price gap: $4,472. Approach: finding the one fact that changes the decision.
+github.com/pbchrist/talent-market-map
+
+Public capability-mapping project, informed by experience identifying transferable skills across industries.
+
+github.com/pbchrist/narrative_heuristics
+
+Archived experimental application of Dramatica-inspired narrative rules to mock analytical data.
+
+A private experimentation lab on two local GPUs.
 
 The evidence
-Novel · 2026
-The Divergent Path
+Screenplay · 2006–now
+Fifteen years as a screenwriter
 
-In an alternate timeline, Sory’n passes the Guild’s exam. But memories of a life she never lived begin to surface as the Voyd fractures the world around her. Her success puts her on the other side of the same catastrophe.
+Sixteen screenplays, including Pitbull, sold to Lionsgate, adaptations of work by the world-famous novelists Elmore Leonard and John Irving, and fourteen projects in development. I also revised heist scripts and wrote branching teleplays for NBCUniversal.
 
-Published book cover
-Companion novel cover
-The two novels · series artwork
+More
+Screenwriting portfolio
+Film · 2007–2008
+Mountains of Hope, an award-winning documentary
+
+I wrote and directed an award-winning documentary on HIV/AIDS, tuberculosis and the shortage of doctors in Lesotho. I also co-wrote grants that raised more than $30,000 to complete the film; it screened in the United States and Africa.
+
+Mountains of Hope · film still
+Watch the documentaryPublished project profile
+Result · 2021–2022
+The team behind Cruise's self-driving simulation
+
+I led sourcing for Cruise's Simulation Group. The people it needed didn't have car-industry titles, so I found them in games, film, VFX, aerospace and robotics. Time-to-hire fell 13% and time-to-fill 20% year over year.
+
+More
+Talent sourcing portfolio
+Story world · 2024–now
+The Gate of Nyandor
+
+An adult epic fantasy series with an all-cat cast. In two novels, one choice splits reality in two. The series website, world map and story archive let readers explore the world between books.
+
 Faelspire · world map
 More
-PaperbackSeries website and reader experienceRead the other timelineTemplu Archives · worldbuilding
+thegateofnyandor.comTemplu Archives
 Novel · 2025
 The Furbidden Voyd
 
 Sory’n of Tol, the Archmage’s daughter, fails the exam that would admit her to the ruling Magical Guild. Exiled from elite society, she uncovers forbidden knowledge and a power capable of changing reality itself.
 
 Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
 More
-PaperbackKindleSeries website and reader experienceRead the other timelineTemplu Archives · worldbuilding
-Screenplay · 2006
-Fifteen years as a screenwriter
-
-Professional screenwriting across original features, literary adaptations and script revisions, with sixteen screenplays and fourteen projects in development.
-
-More
-Screenwriting portfolio
-Story world · 2024
-The Gate of Nyandor
-
-An independently published adult epic fantasy series with an all-cat cast. Two novels follow alternate outcomes of a pivotal choice; the website, visual identity, atlas, canon archive and interactive reader experience extend that narrative across media.
-
-The Gate of Nyandor · series branding
-The Furbidden Voyd
-The Divergent Path
-Faelspire · world map
-The two novels · series artwork
-More
-thegateofnyandor.comTemplu Archives
-Film · 2007
-Mountains of Hope, an award-winning documentary
-
-I wrote and directed an award-winning documentary on HIV/AIDS, tuberculosis and the shortage of doctors in Lesotho. I also co-wrote grants that raised more than $30,000 to complete the film; it screened in the United States and Africa.
-
-Mountains of Hope · film still
-Watch the documentaryPublished project profilePublic health context
-Case study · 2026
-A dealership's real price gap: $4,472
-
-For a car dealership, I built an AI agent that compared its prices with a competitor's, vehicle by vehicle. The owner thought the competitor was about $800 cheaper. On 20 of 22 trucks, it was cheaper by $4,472 on average.
-
-More
-Dealership pricing research and methodologyCase study
-Result · 2020
-Launching a sourcing service
-
-At Aspirant I launched a sourcing service from scratch: how it was delivered, measured and sold, the tools, and the hiring. I also filled a confidential global C-suite role.
-
-Writing · 2026
-Why I run my own model
-
-When a cloud AI model I relied on was pulled overnight, mine kept running. A post on owning your AI instead of renting it.
-
-Patrick on LinkedIn
-Why it all connects
-The throughline.
-
-Investigation is the input. Narrative judgment is the method. Actionable intelligence is the output. AI is leverage.
-
-Across screenwriting, documentary filmmaking, talent sourcing, worldbuilding and AI, the same process runs through my work: investigate the pieces, understand how they connect, and turn that understanding into something people can act on. AI extends that capability.
-
-Any communication that travels an evocative pathway through one emotional polarity to another, and lands in a satisfying conclusion.
-
-— My definition of a storyRead the essay: An Introduction to Becoming Iconic
-01Define the objective
-
-Identify what the audience, client or system needs to accomplish.
-
-02Structure the work
-
-Give each component a defined purpose and organize it around that objective.
-
-03Evaluate the result
-
-Review the work against explicit creative or operational criteria and revise where needed.
-
-Book One · 375 pages
-The Furbidden Voyd
 PaperbackKindle
-Book Two · 393 pages
+Novel · 2026
 The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
 
-An all-cat epic fantasy. In the royal city of Faelspire a Guild hoards magic and decides how history is told. Sory’n of Tol fails the Assessment that would let her in, and turns toward the Voyd, a power that rewrites the terms of existence. The two books are two windows onto that one moment: in one she fails, in the other she passes. Start with either.
+In an alternate timeline, Sory’n passes the Guild’s exam. But memories of a life she never lived begin to surface as the Voyd fractures the world around her. Her success puts her on the other side of the same catastrophe.
 
-This is not cute cat adventure time. This is legitimate epic fantasy a la Golden Compass.— J. Loewen, verified reader
+Published book cover
+More
+PaperbackSeries website and reader experience
+Practice · 2023–now
+ICONIC, my private AI practice
 
-Visit thegateofnyandor.com
-Templu Archives · the series wiki and canon, in progressOpen the archive
-Proof
-Case studies
-All work →
+ICONIC is my AI practice. I set up a private AI and agents on a computer in a client's own office, connected to their files, with no per-use fees. Its two MCP servers are listed in the official MCP Registry.
 
-The working brain for The Gate of Nyandor: approved canon, a reader-facing site, an in-book QR door that opens a hidden reader page, an alternate-reality-game playbook, and a sales and reviewer-outreach plan.
+iconic.onlServices
+Game · 2026–now
+Cranbrook '94, a mystery RPG
 
-thegateofnyandor.com
+A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. Every building, path and hill comes from OpenStreetMap and USGS elevation data, and only real places go on the map.
 
-Two published epic fantasy novels with an all-cat cast, built around a single divergent event.
+Watch development footage
+More
+Play Cranbrook ’94
+Work with me
+Ways to work with ICONIC
+Learn AI
+Workshops from $249
 
-pbchrist.github.io/templu-archives-preview
+Practical, specialized AI training for professionals and teams. Learn to use AI safely, productively, and profitably in your actual work.
 
-Static fictional archive preview extending the Nyandor world into a digital artifact.
+Explore AI training
+The free call
+30 minutes · Free
 
-patrickchristell.com/narrative-sourcing
+Bring one problem to a free 30-minute call. We work on it live, and you leave with something that works.
 
-A recruiting research tool built on one idea: a résumé is a plot with the connective tissue removed.
+Book the free call
+The Build
+From $10,000 · by invitation
 
-github.com/pbchrist/narrative_heuristics
+Your own private AI, built around your business and set up in your office. Every build begins with an Evaluation.
 
-Archived experimental application of Dramatica-inspired narrative rules to mock analytical data.
+How a build works
+Ongoing intelligence
+Priced to scope
 
-pbchrist.github.io/bse-preview-7e9d26
+After a build, ICONIC can keep the system monitored, maintained and improving.
 
-Narrative premise: live entertainment changes the experience of a room; service pathways distinguish live events, experiential, nonprofit and agency audiences.
-
-Intelligence sovereignty
-Private AI infrastructure
-
-I think people should own their AI, not rent it.
-
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
-
-I run my own AI this way every day, and it's how I set clients up: faster, cheaper and more private than renting.
-
-Read the full post on LinkedIn
-
-Own your intelligence.
-
-The AI work, mapped
-AI systems and deployment choices
-
-I run local models on my own hardware and use hosted models selectively for tasks that benefit from them. The map shows the tools and systems I use, grouped by function and deployment approach.
-
-MCP serversPrivate modelsAgents that workOwned memoryFrontier, on purposeStory systems
-Phone
-Computer
-Server
-Big paid models · used on purposeRuns on my own computer
-Local / hosted model boundary
-1The rig: a 27B model on one desktop2A local model lab that reports its failures3Reserve MCP: free quote and fit check4Live demo that learns as people use it5Reserve MCP: one-hour agent sandbox6Dealership pricing intelligence7Reserve MCP: Reserve Pass, $19 for 30 days8An MCP marketplace for AI agents, and a test of whether they pick you923 agents, running every day10Testing whether a model picks the right tool11Ask the agents from a phone12Acquisition Desk13The operating system behind a fantasy series14ICONIC15Reading a career as a story16Talent Market Map17Narrative Heuristics18AI search audit: how ChatGPT sees a market
-1The rig: a 27B model on one desktopServer · local
-2A local model lab that reports its failuresServer · local
-3Reserve MCP: free quote and fit checkServer · local
-4Live demo that learns as people use itServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-7Reserve MCP: Reserve Pass, $19 for 30 daysServer · local
-8An MCP marketplace for AI agents, and a test of whether they pick youServer · local
-923 agents, running every dayServer · local
-10Testing whether a model picks the right toolServer · frontier
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-13The operating system behind a fantasy seriesComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
-18AI search audit: how ChatGPT sees a marketComputer · frontier
+What it covers
+Book a free 30-minute callpatrick@iconic.onlSeattle, WA
+LinkedInPatrick ChristellThe Gate of NyandorThe booksTemplu ArchivesThe series wiki, in progressICONICAI practiceGitHubpbchristX@GateOfNyandorPatreonNyandor
 Selected work
 Sites, systems and research
 
@@ -378,54 +316,56 @@ Stories that change what people do.
 
 I develop narratives across film, publishing, interactive media and brand communication, informed by fifteen years of professional screenwriting.
 
+Assistant to Wes AndersonScott Rudin ProductionsVanity Fair mastheadFocus Features acquisitionsNBCUniversal scriptwriterHire4ce partner
+
 Email meFollow the line
-Chapter ICold open · Lesotho, 2007
-Mountains of Hope
+Chapter I
+The Documentary
 
-Mountains of Hope communicated the healthcare challenges facing Lesotho and the response of its medical partners.
+A story that changed a nation.
 
-DespairHope
-Watch the filmAbout the project
-Chapter IIFlashback · Hollywood
-The screenwriter
+Watch Mountains of Hope
 
-My screenwriting experience informs how I structure narratives for different audiences.
+Chapter II
+The Screenwriter
 
-DraftRevised screenplay
-Chapter IIIThe proof · World-building
-A world of my own
+Sixteen screenplays. Every genre.
 
-The Gate of Nyandor extends a shared fictional canon across novels and interactive media.
+Chapter III
+The Worldbuilder
 
-Step through the Gate
-Chapter IVThe turn · AI
-The machine
+One choice. Two realities.
 
-Now I build AI tools for writers, on my own computer.
+Step Through the Gate
+Chapter IV
+Intelligence Sovereignty
 
-I design AI workflows with defined tasks and acceptance tests. My local workstation runs a 27-billion-parameter model and supports private inference without per-token cloud charges.
+Own your intelligence.
 
-Rented intelligenceOwned intelligence
-Chapter VThe proof
-Mountains of Hope
+ICONIC · iconic.onl ↗
+Chapter V
+The Talent Strategist
 
-My award-winning documentary on AIDS and TB in Lesotho screened at festivals in the US and Africa. I co-wrote the grants that raised over $30,000 to finish it.
+Finding the people nobody else could.
 
-The documentary brought investigative storytelling into a public-health setting, alongside my work in fiction and interactive narrative.
+Story Is the Throughline
 
-Keep readingEmail me
-PrologueMountains of HopeThe screenwriterA world of my ownThe machineMountains of Hope
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueThe DocumentaryThe ScreenwriterThe WorldbuilderIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -457,60 +397,74 @@ Strategy
 45%
 AI Building
 26%
-Relevant projects
+Projects that fit your mix, best first
 The Fourth BellA generative pixel-art engine for a real campusCranbrook '94, a mystery RPGWebsite for an entertainment companyInteractive visualization of privately owned AIThe Ouroboros ExpressThe Gate of NyandorBranching teleplays for NBCUniversal
 Storytelling · the spine
 Browse all project entries
 
-Why it all connects
-The throughline.
+Ranked for brand and narrative teams
+Case studies
+All work →
 
-01Define the objective
+thegateofnyandor.com
+Fit 88%
 
-02Structure the work
+Fit 94%
 
-03Evaluate the result
+The working brain for The Gate of Nyandor: approved canon, a reader-facing site, an in-book QR door that opens a hidden reader page, an alternate-reality-game playbook, and a sales and reviewer-outreach plan.
+
+github.com/pbchrist/narrative_heuristics
+Fit 83%
+
+patrickchristell.com/narrative-sourcing
+Fit 80%
+
+A recruiting research tool built on one idea: a résumé is a plot with the connective tissue removed.
+
+iconic.onl
+Fit 56%
 
 Selected experience
 
-Selected projects for brand and narrative teams
-Screenplay · 2006
-Fifteen years as a screenwriter
+My screenwriting background informs how I structure complex information, whether I am developing fiction or designing a practical system.
 
-More
-Screenwriting portfolio
+Related project: A dealership's real price gap: $4,472. Approach: finding the one fact that changes the decision.
+
+Selected projects for brand and narrative teams
 Writing
 An Introduction to Becoming Iconic
 
 My manifesto on storytelling: how communication moves an audience along an emotional trajectory toward a satisfying conclusion. This is the conceptual foundation for my narrative, brand and strategy work.
 
 Read the original manifesto
+Screenplay · 2006–now
+Fifteen years as a screenwriter
+
+More
+Screenwriting portfolio
 Novel · 2026
 The Divergent Path
 
 Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
 More
+PaperbackSeries website and reader experience
 Novel · 2025
 The Furbidden Voyd
 
 Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
 More
-Film · 2007
+PaperbackKindle
+Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
+Watch the documentaryPublished project profile
 Engine · 2026
 A generative pixel-art engine for a real campus
 
 I designed and iterated the generative pixel-art production pipeline for Cranbrook ’94 from scratch. Real campus footprints, aerial imagery and reference photos guide the art; normalization, collision maps and automated walkability tests enforce consistency.
 
-▶ Watch development footage
+Watch development footage
 More
 Play Cranbrook ’94
 Client work · 2026
@@ -523,72 +477,10 @@ Case study · 2026
 A dealership's real price gap: $4,472
 
 More
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Ranked for brand and narrative teams
-Case studies
-All work →
-thegateofnyandor.com
-Fit 88%
-
-Fit 94%
-
-pbchrist.github.io/templu-archives-preview
-Fit 92%
-
-github.com/pbchrist/narrative_heuristics
-Fit 83%
-
-patrickchristell.com/narrative-sourcing
-Fit 80%
-
-pbchrist.github.io/bse-preview-7e9d26
-Fit 61%
-
-Intelligence sovereignty
-Private AI infrastructure
-
-I think people should own their AI, not rent it.
-
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
-
-Read the full post on LinkedIn
-
-Own your intelligence.
-
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+Dealership pricing research and methodologyCase study
+Find me
+Patrick Christell
+patrick@iconic.onlSeattle, WA
 Selected work
 Sites, systems and research
 
@@ -610,51 +502,53 @@ Sixteen screenplays. Film, fiction and interactive narrative.
 Original features, literary adaptations of Elmore Leonard and John Irving, script revisions and branching narratives for NBCUniversal and independent games.
 
 Email meFollow the line
-Chapter ICold open · Hollywood
-The screenwriter
+Chapter I
+The Screenwriter
 
-My work spans original features, adaptations and professional script revisions.
+Sixteen screenplays. Every genre.
 
-DraftRevised screenplay
-Chapter IIThe stakes · Lesotho, 2007
-Mountains of Hope
+Chapter II
+The Documentary
 
-I also wrote and directed a documentary about Lesotho’s healthcare crisis.
+A story that changed a nation.
 
-DespairHope
-Watch the filmAbout the project
-Chapter IIIThe turn · An IP of my own
-A world of my own
+Watch Mountains of Hope
 
-My original epic fantasy series follows parallel timelines from a pivotal choice.
+Chapter III
+The Worldbuilder
 
-Step through the Gate
-Chapter IVThe edge · AI
-The machine
+One choice. Two realities.
 
-I also build AI tools that speed up writing without making it sound generic.
+Step Through the Gate
+Chapter IV
+Intelligence Sovereignty
 
-Rented intelligenceOwned intelligence
-Chapter VThe proof
-Elmore Leonard and John Irving
+Own your intelligence.
 
-I adapted Elmore Leonard's Pagan Babies and John Irving's The Fourth Hand for the screen.
+ICONIC · iconic.onl ↗
+Chapter V
+The Talent Strategist
 
-I also developed branching teleplays for NBCUniversal and contributed branching narrative to The Ouroboros Express.
+Finding the people nobody else could.
 
-Keep readingEmail me
-PrologueThe screenwriterMountains of HopeA world of my ownThe machineElmore Leonard and John Irving
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueThe ScreenwriterThe DocumentaryThe WorldbuilderIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -686,24 +580,32 @@ Strategy
 45%
 AI Building
 26%
-Relevant projects
+Projects that fit your mix, best first
 Storytelling · the spine
 Browse all project entries
 
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
+Ranked for studios and producers
+Case studies
+All work →
 
-Visit thegateofnyandor.com
+thegateofnyandor.com
+Fit 88%
+
+Fit 94%
+
+github.com/pbchrist/narrative_heuristics
+Fit 83%
+
+patrickchristell.com/narrative-sourcing
+Fit 80%
+
+iconic.onl
+Fit 56%
+
 Selected experience
 
 Selected projects for studios and producers
-Screenplay · 2006
+Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
@@ -725,7 +627,7 @@ Writing
 An Introduction to Becoming Iconic
 
 Read the original manifesto
-Writing · 2011
+Writing · 2011–2012
 Branching teleplays for NBCUniversal
 
 Interactive branching teleplays for NBCUniversal's Content Innovation group, including projects for Unilever, Syfy and Real Housewives.
@@ -735,7 +637,7 @@ Narrative portfolio
 Engine · 2026
 A generative pixel-art engine for a real campus
 
-▶ Watch development footage
+Watch development footage
 More
 Play Cranbrook ’94
 Client work · 2026
@@ -746,71 +648,9 @@ Case study · 2026
 A dealership's real price gap: $4,472
 
 More
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-Ranked for studios and producers
-Case studies
-All work →
-thegateofnyandor.com
-Fit 88%
-
-Fit 94%
-
-pbchrist.github.io/templu-archives-preview
-Fit 92%
-
-github.com/pbchrist/narrative_heuristics
-Fit 83%
-
-patrickchristell.com/narrative-sourcing
-Fit 80%
-
-pbchrist.github.io/bse-preview-7e9d26
-Fit 61%
-
-Intelligence sovereignty
-Private AI infrastructure
-
-I think people should own their AI, not rent it.
-
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
-
-Read the full post on LinkedIn
-
-Own your intelligence.
-
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+Find me
+Patrick Christell
+patrick@iconic.onlSeattle, WA
 Selected work
 Sites, systems and research
 
@@ -832,55 +672,53 @@ Creative direction for AI-assisted production.
 I design and refine production pipelines for pixel-art games, branching fiction and brand experiences, with explicit creative standards, automated tests and editorial review.
 
 Book a free 30-minute callPlay Cranbrook ’94Follow the line
-Chapter ICold open · A world with rules
-A world of my own
+Chapter I
+The Worldbuilder
 
-I built a fantasy world, then built the system that keeps it straight.
+One choice. Two realities.
 
-The novels, author website and canon archive share a structured fictional world. I use editorial review and AI-assisted continuity checks to maintain consistency.
+Step Through the Gate
+Chapter II
+The Documentary
 
-Step through the Gate
-Chapter IIThe stakes · Lesotho, 2007
-Mountains of Hope
+A story that changed a nation.
 
-I directed an award-winning documentary on Lesotho’s healthcare crisis, in addition to my fiction and interactive work.
+Watch Mountains of Hope
 
-DespairHope
-Watch the filmAbout the project
-Chapter IIIFlashback · Hollywood
-The screenwriter
+Chapter III
+The Screenwriter
 
-My professional screenwriting background informs the creative standards I use in AI production.
+Sixteen screenplays. Every genre.
 
-DraftRevised screenplay
-Chapter IVThe method · Scored before it goes in
-The critic in the loop
+Chapter IV
+Intelligence Sovereignty
 
-I build creative production workflows with explicit quality criteria.
+Own your intelligence.
 
-In The Fourth Bell, separate AI critics score every scene against a 40-category rubric; weak scenes are revised and retested before acceptance. For Cranbrook, I designed a pixel-art pipeline that grounds generated environments in real maps and photographs, normalizes scale and color, and checks walkability.
+ICONIC · iconic.onl ↗
+Chapter V
+The Talent Strategist
 
-A hundred draftsThe one that ships
-Chapter VThe proof
-The Fourth Bell
+Finding the people nobody else could.
 
-I developed a 40-category rubric for evaluating branching fiction.
+Story Is the Throughline
 
-Independent critics identify weaknesses in scenes, and revisions are retested before acceptance.
+Made by hand. No AI.
 
-Keep readingBook a free 30-minute call
-PrologueA world of my ownMountains of HopeThe screenwriterThe critic in the loopThe Fourth Bell
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueThe WorldbuilderThe DocumentaryThe ScreenwriterIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -912,19 +750,29 @@ Research
 48%
 Strategy
 47%
-Relevant projects
+Projects that fit your mix, best first
 The Fourth BellA generative pixel-art engine for a real campusCranbrook '94, a mystery RPGInteractive visualization of privately owned AIWebsite for an entertainment companyThe Ouroboros ExpressThe Gate of NyandorBranching teleplays for NBCUniversal
 Storytelling · the spine
 Browse all project entries
 
-Why it all connects
-The throughline.
+Ranked for creative teams using ai
+Case studies
+All work →
 
-01Define the objective
+Fit 77%
 
-02Structure the work
+github.com/pbchrist/narrative_heuristics
+Fit 90%
 
-03Evaluate the result
+patrickchristell.com/narrative-sourcing
+Fit 88%
+
+thegateofnyandor.com
+Fit 74%
+
+Fit 59%
+
+An independent red-team harness for locally hosted models.
 
 Selected experience
 
@@ -938,117 +786,63 @@ I authored a branching narrative and developed a 40-category evaluation process:
 
 More
 The rubric, written up
-Story world · 2024
+Story world · 2024–now
 The Gate of Nyandor
 
-The Gate of Nyandor · series branding
-The Furbidden Voyd
-The Divergent Path
 Faelspire · world map
-The two novels · series artwork
 More
 thegateofnyandor.comTemplu Archives
-Client work · 2026
-Website for an entertainment company
-
-Review copy
-Game · 2026
+Game · 2026–now
 Cranbrook '94, a mystery RPG
 
-A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. Every building, path and hill comes from OpenStreetMap and USGS elevation data, and only real places go on the map.
-
-▶ Watch development footage
+Watch development footage
 More
 Play Cranbrook ’94
 Engine · 2026
 A generative pixel-art engine for a real campus
 
-▶ Watch development footage
+Watch development footage
 More
 Play Cranbrook ’94
+Client work · 2026
+Website for an entertainment company
+
+Review copy
 Build · 2026
 Interactive visualization of privately owned AI
 
 An interactive 3D experience illustrating how a privately maintained AI system can accumulate knowledge over time.
 
 Open it
+Game · 2024
+The Ouroboros Express
+
+More
+Steamitch.io
 Interactive fiction · 2026
 The Servant of Onietherion
 
 Interactive fiction first released on itch.io, subsequently expanded with branching choices and multiple endings.
 
 Play on itch.io
-Game · 2024
-The Ouroboros Express
+Work with me
+Ways to work with ICONIC
+Learn AI
+Workshops from $249
 
-More
-Steamitch.io
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
+Explore AI training
+The free call
+30 minutes · Free
 
-Visit thegateofnyandor.com
-Ranked for creative teams using ai
-Case studies
-All work →
-Fit 77%
+Book the free call
+The Build
+From $10,000 · by invitation
 
-pbchrist.github.io/bse-preview-7e9d26
-Fit 53%
+How a build works
+Ongoing intelligence
+Priced to scope
 
-github.com/pbchrist/narrative_heuristics
-Fit 90%
-
-patrickchristell.com/narrative-sourcing
-Fit 88%
-
-pbchrist.github.io/templu-archives-preview
-Fit 84%
-
-thegateofnyandor.com
-Fit 74%
-
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-Intelligence sovereignty
-Private AI infrastructure
-
-I think people should own their AI, not rent it.
-
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
-
-Read the full post on LinkedIn
-
-Own your intelligence.
-
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+What it covers
 Selected work
 Sites, systems and research
 
@@ -1069,47 +863,54 @@ I build AI that holds up.
 
 Through ICONIC, I implement private AI systems, build scheduled agents and develop tools that connect models to business data. I test the systems on hardware I control.
 
-Chapter ICold open · Now
-The machine on my desk
+Book a free 30-minute callSee ICONICFollow the line
+Chapter I
+The Talent Strategist
 
-My workstation supports private model inference and scheduled agent workflows.
+Finding the people nobody else could.
 
-A 27-billion-parameter model runs on my own desktop. I also develop and test MCP tools that allow agents to work with external services.
+Chapter II
+Intelligence Sovereignty
 
-Off-the-shelf AISystems that hold up
-Chapter IIThe proof · Sourcing
-Finding the people nobody else could
+Own your intelligence.
 
-I sourced the team that built Cruise's self-driving simulation. I know what top AI and simulation talent looks like.
+ICONIC · iconic.onl ↗
+Chapter III
+The Screenwriter
 
-I led sourcing for Cruise's Simulation Group, which trains and tests autonomous-vehicle behavior in a full-scale game-engine world. The people it needed didn't have car-industry titles, so I found them at Rockstar, Riot, Pixar, Nvidia, SpaceX and Waymo, and placed a Technical Art Director, a Senior Manager of Procedural Generation and a Staff NPC AI Developer. Time-to-hire fell 13% and time-to-fill 20%. Then I placed the Flight Director for MethaneSAT, a satellite built to find methane leaks.
+Sixteen screenplays. Every genre.
 
-Nobody has the titleThe right person, found
-Cruise Simulation Group: time-to-hire −13%, time-to-fill −20%MethaneSAT: Mission Operations Senior Manager / Flight DirectorLed 10-person sourcing teamsCo-revised The Sourcing Method
-Chapter IIIFlashback · Hollywood
-The screenwriter
+Chapter IV
+The Documentary
 
-Screenwriting taught me to define the purpose of each element in a larger system.
+A story that changed a nation.
 
-DraftRevised screenplay
-Chapter IVThe proof
-A dealership's real price gap
+Watch Mountains of Hope
 
-The agent tracked public vehicle listings and compared matched inventory across dealerships.
+Chapter V
+The Worldbuilder
 
-Keep readingBook a free 30-minute call
-PrologueThe machine on my deskFinding the people nobody else couldThe screenwriterA dealership's real price gap
+One choice. Two realities.
+
+Step Through the Gate
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueThe Talent StrategistIntelligence SovereigntyThe ScreenwriterThe DocumentaryThe WorldbuilderStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -1141,28 +942,39 @@ Research
 44%
 Story
 27%
-Relevant projects
+Projects that fit your mix, best first
 ICONIC Intelligence Reserve (MCP server)ICONIC, my private AI practiceICONIC Agent Marketplace (MCP server)Setting people up with their own AI23 agents, running every dayThe machine on my deskPrivate AI with source-linked answersDemand Engine and Site Factory
 Storytelling · the spine
 Browse all project entries
 
-The AI work, mapped
-AI systems and deployment choices
+How the AI work fits together
+AI services and systems
+All work →
+The practice
+iconic.onl
 
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+ICONIC is how clients get all of this: private AI that runs on their own computer and belongs to them.
+
+Visit iconic.onl
+MCP servers other agents can hire
+
+A private intelligence reserve for businesses that run AI agents.
+
+An agent-to-agent marketplace: seven specialist offers, including reliability audits, code risk review, dataset reconciliation, competitive briefs and talent maps, behind one remote MCP server with 17 tools, listed in the official MCP Registry.
+
+The lab: models that report their own failures
+
+A private experimentation lab on two local GPUs.
+
+Agents and intelligence
+iconic.onl/research/dealership-pricing-intelligence
+
+Public anonymized case study.
+
+github.com/pbchrist/talent-market-map
+
+patrickchristell.com/narrative-sourcing
+
 Relevant experience
 
 My approach combines explicit acceptance criteria, local inference and selective use of hosted models.
@@ -1170,10 +982,8 @@ My approach combines explicit acceptance criteria, local inference and selective
 Related experience: Fifteen years as a screenwriter. Approach: giving every scene a job and making it pay off later.
 
 Selected projects for AI teams
-Practice · 2023
+Practice · 2023–now
 ICONIC, my private AI practice
-
-ICONIC is my AI practice. I set up a private AI and agents on a computer in a client's own office, connected to their files, with no per-use fees. Its two MCP servers are listed in the official MCP Registry.
 
 iconic.onlServices
 Result · 2026
@@ -1201,101 +1011,47 @@ ICONIC Agent Marketplace (MCP server)
 Seven specialist services through one MCP server, listed in the official MCP Registry. An AI agent can find a service, get a quote, run a free test and place an order. Checkout needs both the seller and the buyer to approve.
 
 MarketplaceMCP Registry
-Tool · 2026
-Private AI with source-linked answers
-
-A local AI demonstration answers questions using documents from two sample businesses, a law firm and a supply company, with references to its source material.
-
-Try it
-Product · 2026
-Data Discrepancy Report
-
-For $29, it compares two copies of the same data and lists every record that's missing, changed or duplicated. The same input always gives the same answer. Sold through the marketplace.
-
-Data reconciliation
 Result · 2026
-Specialist fine-tuning: generalization test
+Training model weights, and reporting what failed
 
-A specialist model improved from 4/48 to 39/48 on in-family tasks but reached only 4/12 on independently written cases and regressed on a previously correct case. It was not deployed.
+I fine-tune small open models on my own graphics cards. One went from 1 in 64 to 37 in 64 on cases it had never seen, but simple hand-written rules scored 64 of 64, so the model wasn't used. The first test was thrown out after an audit found 15 test cases that were also in the training data.
 
-Model evaluation research and methodology
-Screenplay · 2006
+The lab, written up
+Result · 2026
+Does my model pick the right tool?
+
+A test rig that shows my local 27B model the real tool lists of live services, lets it pick and run one read-only tool, and checks the result automatically. New models also have to pass 22 hard cases: math, other languages, citing sources, false premises, keeping clients' data apart, and hidden instructions planted in data.
+
+The harness, written up
+MCP server · 2026
+ICONIC Agent Assurance (MCP server)
+
+An MCP server with seven tools that checks another company's MCP server for free and shows a sample reliability report before anyone pays for a full audit.
+
+Assurance
+Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
 Screenwriting portfolio
-Intelligence sovereignty
-Private AI infrastructure
+Work with me
+Ways to work with ICONIC
+Learn AI
+Workshops from $249
 
-I think people should own their AI, not rent it.
+Explore AI training
+The free call
+30 minutes · Free
 
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
+Book the free call
+The Build
+From $10,000 · by invitation
 
-Read the full post on LinkedIn
+How a build works
+Ongoing intelligence
+Priced to scope
 
-Own your intelligence.
-
-How the AI work fits together
-AI services and systems
-All work →
-The practice
-iconic.onl
-
-A commercial AI practice and website positioning locally controlled intelligence as a business asset.
-
-ICONIC is how clients get all of this: private AI that runs on their own computer and belongs to them.
-
-Visit iconic.onl
-MCP servers other agents can hire
-
-A private intelligence reserve for businesses that run AI agents.
-
-An agent-to-agent marketplace: seven specialist offers, including reliability audits, code risk review, dataset reconciliation, competitive briefs and talent maps, behind one remote MCP server with 17 tools, listed in the official MCP Registry.
-
-The lab: models that report their own failures
-
-A private experimentation lab on two local GPUs.
-
-An independent red-team harness for locally hosted models.
-
-Agents and intelligence
-iconic.onl/research/dealership-pricing-intelligence
-
-Public anonymized case study.
-
-github.com/pbchrist/talent-market-map
-
-Public capability-mapping project, informed by experience identifying transferable skills across industries.
-
-patrickchristell.com/narrative-sourcing
-
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
+What it covers
 Selected work
 Sites, systems and research
 
@@ -1316,7 +1072,7 @@ I build the tests that decide whether an AI ships.
 
 Tool-choice benchmarks, controlled fine-tuning experiments, adversarial tests and a 40-category rubric for interactive fiction. I publish the methodology, results and reasons for rejecting candidates.
 
-750tool-choice trials in one benchmark run
+300tool-choice trials in one benchmark run
 300automated tests passing (219 Python, 81 Node)
 250deliberately corrupted records caught
 64unseen cases in a four-way model test
@@ -1332,7 +1088,7 @@ Real public MCP servers, connected live. Tool lists only: no competitor tool is 
 Three model families side by side: GPT-4.1 Mini, Claude Haiku 4.5 and Gemini 2.5 Flash.
 Full run: 20 tasks × 5 repeats × 3 models. A baseline, a second independent baseline to check stability, rewritten descriptions, then a retest on held-out tasks the rewrite never saw.
 What it found
-750-trial benchmark (Nov 23)
+300-trial benchmark (Nov 23)
 Across 300 baseline trials the target server was picked 0% of the time (1% on Google's model). The rewrite moved it up 0.7 points, too small to tell from chance. Verdict: inconclusive, and reported that way.
 Quality audit of that run
 One 'rival' turned out not to offer an equivalent URL-reading tool. The whole run was relabeled engineering-only and not used as a customer result.
@@ -1349,7 +1105,7 @@ Closed a security hole (DNS rebinding) and made the client handle broken or cut-
 An unstable or invalid result can't be delivered. It goes to human review instead.
 The product ↗How I test
 
-Source: private repository agent-commerce-lab (selection_test/, docs/selection-test-acceptance-2026-11-23, docs/selection-test-adversarial-2026-11-23).
+Source: my private evaluation records. Details on request.
 
 Case 02 · Fine-tuning vs. baselines
 The local model lab
@@ -1382,8 +1138,6 @@ No fine-tune has been promoted. On this task, plain rules win, and the record sa
 Promotion now needs gains on independent cases, zero new critical failures and a separate human decision. A training run finishing is never a pass.
 How I test
 
-Source: private repository beastmaster-training (experiments/ registry and results, Nov 5–23).
-
 Case 03 · Red team
 The adversarial harness
 
@@ -1405,8 +1159,6 @@ Any case that regresses blocks a candidate model, even if its average goes up.
 Scores and error codes go back to training. Raw model output and private records never do.
 How I test
 
-Source: private repository beastmaster-adversarial-harness (MCP_TOOL_SELECTION_EVALUATION.md, RESERVE_SYNTHETIC_EVALUATION.md).
-
 Case 04 · Judging creative work
 The Fourth Bell story rubric
 
@@ -1424,8 +1176,6 @@ Blocked. The independent reviewer roles couldn't run, so the system stopped inst
 What changed because of it
 The weakest part of each scene is diagnosed, rewritten and replayed before it's accepted. The writer is never its own judge.
 The rubric, summarized
-
-Source: private repository voyd-terminal (story_room/STORYTELLING_JUDGMENT_RUBRIC.md, docs/STATE.md, story_room/reports).
 
 Method
 How I test
@@ -1456,7 +1206,7 @@ When 15 test cases turned out to overlap the training data, the whole evaluation
 Read all eleven rules and the story rubric
 Every evaluation
 All evaluations
-MCP Selection Test, 750-trial benchmark
+MCP Selection Test, 300-trial benchmark
 MCP Selection Test, adversarial acceptance (300 tests, 250 corrupted records)
 MCP Selection Test, smoke tests on ICONIC's own servers
 Four-way model comparison, 64 unseen cases
@@ -1567,45 +1317,53 @@ Research that informs decisions.
 
 Eight years as a partner at Hire4ce, researching unfamiliar industries and specialist talent. Today I develop competitive intelligence and research agents for businesses.
 
-Chapter ICold open · Sourcing
-Finding the people nobody else could
+Chapter I
+The Talent Strategist
 
-I find what's hard to find. For Cruise, that was the people who could build a self-driving simulation.
+Finding the people nobody else could.
 
-Nobody has the titleThe right person, found
-Chapter IICold open · Now
-The $4,472 gap
+Chapter II
+Intelligence Sovereignty
 
-The same investigative approach informs my talent-market research, from aerospace mission operations to autonomous-vehicle simulation.
+Own your intelligence.
 
-A pile of factsThe one that matters
-Chapter IIIThe stakes · Lesotho, 2007
-Mountains of Hope
+ICONIC · iconic.onl ↗
+Chapter III
+The Documentary
 
-For Mountains of Hope, I investigated a healthcare crisis and the institutions responding to it.
+A story that changed a nation.
 
-DespairHope
-Watch the filmAbout the project
-Chapter IVThe proof
-Hiring, seen before it's posted
+Watch Mountains of Hope
 
-For a recruiting firm, ICONIC uses building permits, federal contracts and company news to identify prospective employers and potential hiring needs.
+Chapter IV
+The Screenwriter
 
-The system turns public evidence into ranked prospects for a recruiting team to review.
+Sixteen screenplays. Every genre.
 
-Keep readingBook a free 30-minute call
-PrologueFinding the people nobody else couldThe $4,472 gapMountains of HopeHiring, seen before it's posted
+Chapter V
+The Worldbuilder
+
+One choice. Two realities.
+
+Step Through the Gate
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueThe Talent StrategistIntelligence SovereigntyThe DocumentaryThe ScreenwriterThe WorldbuilderStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -1637,7 +1395,7 @@ AI Building
 45%
 AI Evaluation
 35%
-Relevant projects
+Projects that fit your mix, best first
 Narrative SourcingRecruiting intelligence and hiring signalsThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorA dealership's real price gap: $4,472Catching dealers who change prices in stepA ten-person sourcing team at AvanadeHiring the teams behind private, encrypted chat at Grindr
 Storytelling · the spine
 Browse all project entries
@@ -1645,12 +1403,9 @@ Browse all project entries
 Ranked for research and intelligence teams
 Case studies
 All work →
+
 github.com/pbchrist/talent-market-map
 Fit 92%
-
-Fit 16%
-
-A private experimentation lab on two local GPUs.
 
 patrickchristell.com/narrative-sourcing
 Fit 81%
@@ -1658,12 +1413,11 @@ Fit 81%
 github.com/pbchrist/narrative_heuristics
 Fit 48%
 
-Fit 31%
-
-Public anonymized case study.
-
 thegateofnyandor.com
 Fit 28%
+
+iconic.onl
+Fit 26%
 
 Relevant experience
 
@@ -1682,28 +1436,24 @@ Catching dealers who change prices in step
 A white paper on 46 days of public listings at six dealers (not named), with the formulas, the limits and a method anyone can repeat.
 
 Read the paper
-Client work · 2026
+Client work · 2026–now
 Recruiting intelligence and hiring signals
 
 For a recruiting firm, ICONIC analyzes building permits, federal contracts and company news to identify prospective employers and potential hiring needs.
 
 More
 Result · 2026
-Hand-set weights versus trained ones
+Training model weights, and reporting what failed
 
-In a controlled test, a small network with hand-set weights got 384 of 384 cases right. The same network trained the usual way got 351 and wrongly claimed nine sales had happened. Plain Python rules also got 384, and were fastest.
-
-Model evaluation research and methodology
+The lab, written up
 Tool · 2026
 Acquisition Desk
 
 A daily tool for a dealership's buyer: it reads supplier lists and inventory files, finds matching vehicles and ranks what to buy, all inside the browser. Files never leave the computer and nothing is bought automatically.
 
 Acquisition Desk
-Result · 2021
+Result · 2021–2022
 The team behind Cruise's self-driving simulation
-
-I led sourcing for Cruise's Simulation Group. The people it needed didn't have car-industry titles, so I found them in games, film, VFX, aerospace and robotics. Time-to-hire fell 13% and time-to-fill 20% year over year.
 
 More
 Talent sourcing portfolio
@@ -1713,69 +1463,34 @@ MethaneSAT's Flight Director
 I placed the Mission Operations Senior Manager and Flight Director for MethaneSAT, a satellite built to find methane leaks, plus a Flight Dynamics Officer, a GNC Engineer and a Payload Operations Specialist.
 
 Talent sourcing portfolio
-Practice · 2023
-ICONIC, my private AI practice
+System · 2026
+Demand Engine and Site Factory
 
-iconic.onlServices
-Film · 2007
+A pipeline that picks a market, researches local businesses from public information, builds each one a sample website and drafts the outreach. My own AI does the bulk work, a separate AI checks it, and nothing is sent unless I switch sending on. It built 1,583 sample sites and won paid work.
+
+Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
-Intelligence sovereignty
-Private AI infrastructure
+Watch the documentaryPublished project profile
+Work with me
+Ways to work with ICONIC
+Learn AI
+Workshops from $249
 
-I think people should own their AI, not rent it.
+Explore AI training
+The free call
+30 minutes · Free
 
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
+Book the free call
+The Build
+From $10,000 · by invitation
 
-Read the full post on LinkedIn
+How a build works
+Ongoing intelligence
+Priced to scope
 
-Own your intelligence.
-
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+What it covers
 Selected work
 Sites, systems and research
 
@@ -1796,47 +1511,53 @@ Business strategy put into practice.
 
 I have launched a service line, led delivery teams, defined performance measures and developed AI workflows for business operations.
 
-Chapter IThe build · Delivery
-An operation that runs
+Chapter I
+Intelligence Sovereignty
 
-I launched a sourcing-as-a-service line from scratch: the delivery model, the KPIs, the packaging and the training.
+Own your intelligence.
 
-I led a ten-person team producing 1,445 sourced leads a week, and rose to partner and board member. Today ICONIC is my own practice: private AI, recurring research and reporting, built so the client owns it.
+ICONIC · iconic.onl ↗
+Chapter II
+The Talent Strategist
 
-A messy goalA machine that runs
-Chapter IIThe build · Sourcing
-Finding the people nobody else could
+Finding the people nobody else could.
 
-I launched a sourcing service, led ten-person teams and sourced Cruise's Simulation Group.
+Chapter III
+The Documentary
 
-Nobody has the titleThe right person, found
-Chapter IIIThe stakes · Lesotho, 2007
-Mountains of Hope
+A story that changed a nation.
 
-I co-wrote grants that raised more than $30,000 to complete Mountains of Hope.
+Watch Mountains of Hope
 
-DespairHope
-Watch the filmAbout the project
-Chapter IVThe proof
-1,445 leads a week
+Chapter IV
+The Screenwriter
 
-The ten-person team I led at Avanade sent 1,445 sourced leads and 15 qualified candidates to Microsoft hiring managers every week.
+Sixteen screenplays. Every genre.
 
-At Aspirant I designed the delivery model, tools, packaging and performance measures for a new sourcing service.
+Chapter V
+The Worldbuilder
 
-Keep readingBook a free 30-minute call
-PrologueAn operation that runsFinding the people nobody else couldMountains of Hope1,445 leads a week
+One choice. Two realities.
+
+Step Through the Gate
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
+PrologueIntelligence SovereigntyThe Talent StrategistThe DocumentaryThe ScreenwriterThe WorldbuilderStory Is the Throughline
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -1868,31 +1589,37 @@ AI Building
 43%
 AI Evaluation
 34%
-Relevant projects
+Projects that fit your mix, best first
 Launching a sourcing serviceWhy I run my own modelDemand Engine and Site FactoryTraining that raised candidate acceptance 44%Recruiting intelligence and hiring signalsICONIC Agent Marketplace (MCP server)A dealership's real price gap: $4,472A ten-person sourcing team at Avanade
 Storytelling · the spine
 Browse all project entries
 
-Intelligence sovereignty
-Private AI infrastructure
+Ranked for operators and strategy leads
+Case studies
+All work →
 
-I think people should own their AI, not rent it.
+Fit 86%
 
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
+Fit 18%
 
-Read the full post on LinkedIn
+iconic.onl
+Fit 89%
 
-Own your intelligence.
+thegateofnyandor.com
+Fit 65%
+
+patrickchristell.com/narrative-sourcing
+Fit 49%
 
 Relevant experience
 
 I define the service, the delivery process and the measures used to evaluate performance.
 
 Selected projects for operators and strategy leads
-Result · 2020
+Result · 2020–2021
 Launching a sourcing service
+
+At Aspirant I launched a sourcing service from scratch: how it was delivered, measured and sold, the tools, and the hiring. I also filled a confidential global C-suite role.
 
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
@@ -1902,94 +1629,50 @@ MCP server · 2026
 ICONIC Intelligence Reserve (MCP server)
 
 ReserveMCP Registry
-Writing · 2026
-Why I run my own model
-
-Patrick on LinkedIn
 Case study · 2026
 A dealership's real price gap: $4,472
 
 More
+System · 2026
+Demand Engine and Site Factory
+
+Writing · 2026
+Why I run my own model
+
+When a cloud AI model I relied on was pulled overnight, mine kept running. A post on owning your AI instead of renting it.
+
+Patrick on LinkedIn
 Result · 2026
 23 agents, running every day
 
 ICONIC proof
-Result · 2018
-Training that raised candidate acceptance 44%
+Practice · 2023–now
+ICONIC, my private AI practice
 
-I built and taught a sourcing course at Tillster. Hiring managers accepted 44% more of the candidates we sent, and a new referral program raised referrals 15%.
-
-System · 2026
-Demand Engine and Site Factory
-
-A pipeline that picks a market, researches local businesses from public information, builds each one a sample website and drafts the outreach. My own AI does the bulk work, a separate AI checks it, and nothing is sent unless I switch sending on. It built 1,583 sample sites and won paid work.
-
-Film · 2007
+iconic.onlServices
+Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
-Ranked for operators and strategy leads
-Case studies
-All work →
-Fit 86%
+Watch the documentaryPublished project profile
+Work with me
+Ways to work with ICONIC
+Learn AI
+Workshops from $249
 
-Fit 18%
+Explore AI training
+The free call
+30 minutes · Free
 
-iconic.onl
-Fit 89%
+Book the free call
+The Build
+From $10,000 · by invitation
 
-pbchrist.github.io/bse-preview-7e9d26
-Fit 88%
+How a build works
+Ongoing intelligence
+Priced to scope
 
-Fit 80%
-
-Public anonymized case study.
-
-thegateofnyandor.com
-Fit 65%
-
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+What it covers
 Selected work
 Sites, systems and research
 
@@ -2011,44 +1694,52 @@ I find the people a title search misses.
 Ten years of technical sourcing for hard-to-fill roles: Cruise's Simulation Group, MethaneSAT's mission control, AI/ML and engineering leadership. Now I build the AI agents that help me search.
 
 Email meSee ICONICFollow the line
-Chapter ICold open · Cruise
-Finding the people nobody else could
+Chapter I
+The Talent Strategist
 
-I sourced the team that built Cruise's self-driving simulation.
+Finding the people nobody else could.
 
-Nobody has the titleThe right person, found
-Chapter IIThe tools · Now
-Agents that search with me
+Chapter II
+Intelligence Sovereignty
 
-I run my own AI on my own hardware and use it for talent mapping, research and outreach drafts. A person still makes every call.
+Own your intelligence.
 
-Keyword matchesThe right person
-Chapter IIIFlashback · Hollywood
-The screenwriter
+ICONIC · iconic.onl ↗
+Chapter III
+The Screenwriter
 
-I read career histories for transferable skills and the evidence behind them.
+Sixteen screenplays. Every genre.
 
-DraftRevised screenplay
-Chapter IVThe proof
-Cruise's simulation team
+Chapter IV
+The Documentary
 
-I found the people Cruise needed in games, film, VFX, aerospace and robotics. Time-to-fill fell 20% year over year.
+A story that changed a nation.
 
-I used adjacent industries to identify specialists whose experience matched the simulation team’s requirements.
+Watch Mountains of Hope
 
-Keep readingEmail me
-PrologueFinding the people nobody else couldAgents that search with meThe screenwriterCruise's simulation team
+Chapter V
+The Worldbuilder
+
+One choice. Two realities.
+
+Step Through the Gate
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -2080,7 +1771,7 @@ Story
 46%
 AI Evaluation
 44%
-Relevant projects
+Projects that fit your mix, best first
 Narrative SourcingRecruiting intelligence and hiring signalsThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorA dealership's real price gap: $4,472A ten-person sourcing team at AvanadeHiring the teams behind private, encrypted chat at GrindrTraining that raised candidate acceptance 44%
 Storytelling · the spine
 Browse all project entries
@@ -2088,6 +1779,7 @@ Browse all project entries
 Ranked for talent and hiring leaders
 Case studies
 All work →
+
 patrickchristell.com/narrative-sourcing
 Fit 82%
 
@@ -2097,15 +1789,10 @@ Fit 92%
 github.com/pbchrist/narrative_heuristics
 Fit 49%
 
-Fit 45%
-
-Public anonymized case study.
-
-pbchrist.github.io/bse-preview-7e9d26
-Fit 32%
-
 iconic.onl
 Fit 32%
+
+Fit 29%
 
 Relevant experience
 
@@ -2116,102 +1803,52 @@ Result · 2022
 MethaneSAT's Flight Director
 
 Talent sourcing portfolio
-Result · 2021
+Result · 2021–2022
 The team behind Cruise's self-driving simulation
 
 More
 Talent sourcing portfolio
-Result · 2016
+Result · 2016–2017
 Hiring the teams behind private, encrypted chat at Grindr
 
 At Grindr I helped build the teams behind private, encrypted messaging for gay people in countries where being gay was a crime.
 
 More
-Result · 2017
+Result · 2017–2018
 A ten-person sourcing team at Avanade
 
 I led a ten-person team finding consultants for Microsoft projects: 1,445 sourced leads and 15 qualified candidates sent to hiring managers every week. A video-outreach pilot tripled replies.
 
-Result · 2018
-Training that raised candidate acceptance 44%
-
-Writing · 2014
-The Sourcing Method (ghostwriter)
-
-With Shally Steckerl I revised and restructured The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
-
-Tool · 2026
+Tool · 2026–now
 Narrative Sourcing
 
 A research tool that reconstructs career trajectories, evaluates role fit and attaches source quotations to claims.
 
 More
 Research, methodology and results
+Result · 2018–2020
+Training that raised candidate acceptance 44%
+
+I built and taught a sourcing course at Tillster. Hiring managers accepted 44% more of the candidates we sent, and a new referral program raised referrals 15%.
+
+Writing · 2014–2016
+The Sourcing Method (with Shally Steckerl)
+
+With Shally Steckerl I revised and restructured The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
+
 Result · 2020
 Outreach rewritten, replies up 16%
 
 I redesigned outreach content and sequencing at LTK and candidate response rates rose 16%.
 
-Screenplay · 2006
+Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
 Screenwriting portfolio
-Intelligence sovereignty
-Private AI infrastructure
-
-I think people should own their AI, not rent it.
-
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
-
-Read the full post on LinkedIn
-
-Own your intelligence.
-
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-The AI work, mapped
-AI systems and deployment choices
-
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+Find me
+Patrick Christell
+patrick@iconic.onlSeattle, WA
 Selected work
 Sites, systems and research
 
@@ -2233,51 +1870,52 @@ Storytelling in service of public health.
 I wrote and directed Mountains of Hope, a documentary about Lesotho’s fight against HIV/AIDS and tuberculosis. My subsequent work includes recruiting technical teams for mission-driven organizations and developing private AI systems.
 
 Email meFollow the line
-Chapter ICold open · Lesotho, 2007
-Mountains of Hope
+Chapter I
+The Documentary
 
-The film documented a national healthcare crisis and the people working to rebuild the country’s medical capacity.
+A story that changed a nation.
 
-DespairHope
-Watch the filmAbout the project
-Chapter IIFlashback · Hollywood
-The screenwriter
+Watch Mountains of Hope
 
-I learned the craft in fifteen years as a screenwriter.
+Chapter II
+The Screenwriter
 
-DraftRevised screenplay
-Chapter IIIThe proof · World-building
-A world of my own
+Sixteen screenplays. Every genre.
 
-Two novels. Two timelines. One choice that splits them.
+Chapter III
+The Worldbuilder
 
-Step through the Gate
-Chapter IVThe turn · Private AI
-The machine
+One choice. Two realities.
 
-Now I build AI that keeps sensitive work in your own hands.
+Step Through the Gate
+Chapter IV
+Intelligence Sovereignty
 
-Rented intelligenceOwned intelligence
-Chapter VThe proof
-Mission-driven work beyond film
+Own your intelligence.
 
-I also recruited the Flight Director and other mission specialists for MethaneSAT.
+ICONIC · iconic.onl ↗
+Chapter V
+The Talent Strategist
 
-My work spans public-health communication, technical talent sourcing and AI systems designed around sensitive information.
+Finding the people nobody else could.
 
-Keep readingEmail me
-PrologueMountains of HopeThe screenwriterA world of my ownThe machineMission-driven work beyond film
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -2309,96 +1947,18 @@ Strategy
 47%
 AI Building
 29%
-Relevant projects
+Projects that fit your mix, best first
 Storytelling · the spine
 Browse all project entries
 
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-Selected experience
-
-Related project: Hiring the teams behind private, encrypted chat at Grindr. Approach: seeing who a product is really for, and hiring people who care about them.
-
-Selected projects for mission-driven organizations
-Film · 2007
-Mountains of Hope, an award-winning documentary
-
-Mountains of Hope · film still
-Writing
-An Introduction to Becoming Iconic
-
-Read the original manifesto
-Result · 2016
-
-More
-Novel · 2026
-The Divergent Path
-
-Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
-More
-Novel · 2025
-The Furbidden Voyd
-
-Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
-More
-Screenplay · 2006
-Fifteen years as a screenwriter
-
-More
-Screenwriting portfolio
-Practice · 2023
-ICONIC, my private AI practice
-
-iconic.onlServices
-Engine · 2026
-A generative pixel-art engine for a real campus
-
-▶ Watch development footage
-More
-Play Cranbrook ’94
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
 Ranked for mission-driven organizations
 Case studies
 All work →
-Fit 54%
-
-Public anonymized case study.
 
 thegateofnyandor.com
 Fit 87%
 
 Fit 92%
-
-pbchrist.github.io/templu-archives-preview
-Fit 91%
 
 github.com/pbchrist/narrative_heuristics
 Fit 84%
@@ -2406,36 +1966,56 @@ Fit 84%
 patrickchristell.com/narrative-sourcing
 Fit 83%
 
-Intelligence sovereignty
-Private AI infrastructure
+iconic.onl
+Fit 57%
 
-I think people should own their AI, not rent it.
+Selected experience
 
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
+Related project: Hiring the teams behind private, encrypted chat at Grindr. Approach: seeing who a product is really for, and hiring people who care about them.
 
-Read the full post on LinkedIn
+Selected projects for mission-driven organizations
+Film · 2007–2008
+Mountains of Hope, an award-winning documentary
 
-Own your intelligence.
+Mountains of Hope · film still
+Watch the documentaryPublished project profile
+Writing
+An Introduction to Becoming Iconic
 
-The AI work, mapped
-AI systems and deployment choices
+Read the original manifesto
+Result · 2016–2017
 
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+More
+Novel · 2026
+The Divergent Path
+
+Published book cover
+More
+PaperbackSeries website and reader experience
+Novel · 2025
+The Furbidden Voyd
+
+Published book cover
+More
+PaperbackKindle
+Screenplay · 2006–now
+Fifteen years as a screenwriter
+
+More
+Screenwriting portfolio
+Practice · 2023–now
+ICONIC, my private AI practice
+
+iconic.onlServices
+Engine · 2026
+A generative pixel-art engine for a real campus
+
+Watch development footage
+More
+Play Cranbrook ’94
+Find me
+Patrick Christell
+patrick@iconic.onlSeattle, WA
 Selected work
 Sites, systems and research
 
@@ -2457,51 +2037,52 @@ Curiosity didn't kill the cat. It rewrote the Mewniverse.
 Two books, two timelines, one Voyd. Start with The Furbidden Voyd, or don't: The Divergent Path reads on its own.
 
 Email meFollow the line
-Chapter ICold open · Faelspire
-A world of my own
+Chapter I
+The Worldbuilder
 
-Sory’n of Tol faces the same pivotal exam in two alternate timelines, with radically different consequences.
+One choice. Two realities.
 
-Step through the Gate
-Chapter IIThe stakes · Lesotho, 2007
-Mountains of Hope
+Step Through the Gate
+Chapter II
+The Documentary
 
-I wrote and directed a documentary about Lesotho’s healthcare crisis and the organizations working to address it.
+A story that changed a nation.
 
-DespairHope
-Watch the filmAbout the project
-Chapter IIIBefore the books · Hollywood
-The screenwriter
+Watch Mountains of Hope
 
-Before the books, I spent fifteen years as a screenwriter.
+Chapter III
+The Screenwriter
 
-DraftRevised screenplay
-Chapter IVThe machine
-The machine
+Sixteen screenplays. Every genre.
 
-I build private AI systems and run them on hardware I control.
+Chapter IV
+Intelligence Sovereignty
 
-Rented intelligenceOwned intelligence
-Chapter VThe proof
-Two books, one choice
+Own your intelligence.
 
-The Furbidden Voyd and The Divergent Path: 375 and 393 pages, two realities split by a single choice.
+ICONIC · iconic.onl ↗
+Chapter V
+The Talent Strategist
 
-The novels share a fictional world, but can be read independently.
+Finding the people nobody else could.
 
-Keep readingEmail me
-PrologueA world of my ownMountains of HopeThe screenwriterThe machineTwo books, one choice
+Story Is the Throughline
+
+Made by hand. No AI.
+
+Built with AI
+
+Book a free 30-minute callSee the work
 Scroll to follow the line
-Speed×1.0Paths changedNoneAI on
 
-Capabilities
-Story is the spine.
+Capability
+Storytelling at the center.
 
 Six disciplines
 Everything else grows out of it.
 
-Where AI fits
-AI adds speed. The craft sets the path.
+Your turn
+Set the weights.
 
 Your turn
 Weight it for your work.
@@ -2533,97 +2114,18 @@ Strategy
 43%
 AI Building
 25%
-Relevant projects
+Projects that fit your mix, best first
 Storytelling · the spine
 Browse all project entries
-
-Book One · 375 pages
-The Furbidden Voyd
-PaperbackKindle
-Book Two · 393 pages
-The Divergent Path
-Paperback
-The Gate of Nyandor
-Two novels, two timelines
-
-Visit thegateofnyandor.com
-Selected experience
-
-Selected projects for readers
-Novel · 2026
-The Divergent Path
-
-Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
-More
-Novel · 2025
-The Furbidden Voyd
-
-Published book cover
-Companion novel cover
-The two novels · series artwork
-Faelspire · world map
-More
-Screenplay · 2006
-Fifteen years as a screenwriter
-
-More
-Screenwriting portfolio
-Screenplay · 2006
-Pagan Babies (from Elmore Leonard)
-
-A feature screenplay adapted from Elmore Leonard’s crime comedy: a Detroit smuggler posing as a priest and an ex-con singer run a con on the mob.
-
-Screenwriting slate
-Screenplay · 2006
-The Fourth Hand (from John Irving)
-
-A feature screenplay adapted from John Irving’s romantic tragicomedy: a television reporter receives a hand transplant and confronts an unexpected second chance with the donor’s widow.
-
-Screenwriting slate
-Case study · 2026
-A dealership's real price gap: $4,472
-
-More
-MCP server · 2026
-MCP Selection Test
-
-Does an AI agent pick your tools or a rival's? 750 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
-
-Selection TestHow I tested it
-Result · 2026
-Training model weights, and reporting what failed
-
-I fine-tune small open models on my own graphics cards. One went from 1 in 64 to 37 in 64 on cases it had never seen, but simple hand-written rules scored 64 of 64, so the model wasn't used. The first test was thrown out after an audit found 15 test cases that were also in the training data.
-
-The lab, written up
-Mountains of Hope · Lesotho
-Mountains of Hope: the film
-
-Published project profile
-
-Watch the film
-Why it all connects
-The throughline.
-
-01Define the objective
-
-02Structure the work
-
-03Evaluate the result
 
 Ranked for readers
 Case studies
 All work →
-thegateofnyandor.com
-Fit 87%
 
 Fit 94%
 
-pbchrist.github.io/templu-archives-preview
-Fit 92%
+thegateofnyandor.com
+Fit 87%
 
 github.com/pbchrist/narrative_heuristics
 Fit 83%
@@ -2631,39 +2133,56 @@ Fit 83%
 patrickchristell.com/narrative-sourcing
 Fit 80%
 
-pbchrist.github.io/bse-preview-7e9d26
-Fit 60%
+iconic.onl
+Fit 55%
 
-Intelligence sovereignty
-Private AI infrastructure
+Selected experience
 
-I think people should own their AI, not rent it.
+Selected projects for readers
+Novel · 2026
+The Divergent Path
 
-Open models you can inspect and change.
-AI that runs on a computer you control.
-Memory that stays yours.
+Published book cover
+More
+PaperbackSeries website and reader experience
+Novel · 2025
+The Furbidden Voyd
 
-Read the full post on LinkedIn
+Published book cover
+More
+PaperbackKindle
+Screenplay · 2006–now
+Fifteen years as a screenwriter
 
-Own your intelligence.
+More
+Screenwriting portfolio
+Story world · 2024–now
+The Gate of Nyandor
 
-The AI work, mapped
-AI systems and deployment choices
+Faelspire · world map
+More
+thegateofnyandor.comTemplu Archives
+Writing
+An Introduction to Becoming Iconic
 
-Phone
-Computer
-Server
-Local / hosted model boundary
-1The rig: a 27B model on one desktopServer · local
-5Reserve MCP: one-hour agent sandboxServer · local
-6Dealership pricing intelligenceServer · local
-923 agents, running every dayServer · local
-11Ask the agents from a phonePhone · local
-12Acquisition DeskComputer · local
-14ICONICComputer · local
-15Reading a career as a storyComputer · local
-16Talent Market MapComputer · frontier
-17Narrative HeuristicsComputer · frontier
+Read the original manifesto
+Case study · 2026
+A dealership's real price gap: $4,472
+
+More
+MCP server · 2026
+MCP Selection Test
+
+Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
+
+Selection TestHow I tested it
+Result · 2026
+Training model weights, and reporting what failed
+
+The lab, written up
+Find me
+Patrick Christell
+patrick@iconic.onlSeattle, WA
 Selected work
 Sites, systems and research
 
