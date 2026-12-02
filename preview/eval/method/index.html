@@ -87,8 +87,8 @@ body>.ctl.lfix{position:fixed;left:0;top:var(--tltop,60px);width:100%;height:cal
 .lveil{position:fixed;left:0;right:0;top:var(--tltop,60px);height:calc(100svh - var(--tltop,60px));z-index:0;pointer-events:none;transition:opacity .4s;background:linear-gradient(90deg,color-mix(in srgb,var(--void) 96%,transparent) 0,color-mix(in srgb,var(--void) 85%,transparent) 40%,transparent 72%),linear-gradient(0deg,color-mix(in srgb,var(--void) 70%,transparent),transparent 30%)}
 .tl.nogl .tl-stick{background:radial-gradient(ellipse at 70% 50%,color-mix(in srgb,var(--intelligence) 16%,transparent),transparent 55%),var(--void)}
 .caps{position:absolute;inset:0;z-index:3;pointer-events:none}
-.scap{position:absolute;left:var(--gutter-l);right:var(--gutter-r);top:50%;transform:translateY(-50%);max-width:min(600px,100%);margin-left:max(0px,calc((100vw - 1320px)/2));opacity:0;visibility:hidden;transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1),visibility .45s}
-.scap.on{opacity:1;visibility:visible;pointer-events:auto}
+.scap{position:absolute;left:var(--gutter-l);right:var(--gutter-r);top:50%;transform:translateY(-50%);max-width:min(600px,100%);margin-left:max(0px,calc((100vw - 1320px)/2));opacity:0;visibility:hidden;transition:opacity .16s ease,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s linear .16s}
+.scap.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .4s ease .18s,transform .6s cubic-bezier(.2,.8,.2,1),visibility 0s}  /* no overlap: the old caption is gone before the new one fades in */
 .scap.pre{transform:translateY(calc(-50% + 26px))}
 .scap.post{transform:translateY(calc(-50% - 26px))}
 .scap .kick{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
@@ -106,6 +106,7 @@ body>.ctl.lfix{position:fixed;left:0;top:var(--tltop,60px);width:100%;height:cal
 .hero-cap h1{font-size:clamp(3.2rem,6.5vw,6rem);line-height:.9;letter-spacing:-.03em;margin-top:18px}
 .hero-cap.full h1{font-size:clamp(4.4rem,9.6vw,9rem);line-height:.88;letter-spacing:-.035em;margin-top:0}
 .hero-cap.full .line{font-size:clamp(1.2rem,1.9vw,1.6rem);margin-top:20px}
+.spec .kw{margin-left:-.07em}  /* the italic W swash leaves a gap before the next letter */
 .hero-cap h1 em,.spec{font-style:italic;background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
 .hero-cap .sub{font-size:clamp(1rem,1.35vw,1.15rem);color:var(--fg-2);max-width:52ch;margin-top:22px;line-height:1.6}
 .hero-cap .sub a.hlink{color:var(--fg);text-decoration:underline;text-underline-offset:3px}.hero-cap .sub a.hlink svg{width:.8em;height:.8em;margin-left:2px}
@@ -640,6 +641,7 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:
 .spine-hud #hudSpeed{background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent}
 .spine-steps{position:relative;z-index:1;pointer-events:none}
 .sstep{min-height:115svh;display:flex;align-items:center;padding:0 clamp(24px,6vw,104px)}
+.spine-steps .sstep:first-child{min-height:72svh;align-items:flex-start;padding-top:16svh}
 .scard{max-width:470px;pointer-events:auto;opacity:.12;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
 .sstep.on .scard{opacity:1;transform:none}
 .scard h2{font-family:var(--display);font-weight:400;font-size:clamp(2.3rem,4.6vw,4.1rem);line-height:1.02;margin:.32em 0 .42em;text-wrap:balance;text-shadow:0 0 30px #050507}
