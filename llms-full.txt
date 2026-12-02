@@ -324,34 +324,38 @@ Assistant to Wes AndersonScott Rudin ProductionsVanity Fair mastheadFocus Featur
 
 Email meFollow the line
 Chapter I
+The Screenwriter
+
+Sixteen screenplays. Every genre.
+
+Chapter II
 The Documentary
 
 A story that changed a nation.
 
 Watch Mountains of Hope
 
-Chapter II
-The Screenwriter
-
-Sixteen screenplays. Every genre.
-
 Chapter III
+Interactive Narrative
+
+Storytelling across nonlinear experiences.
+
+At NBCUniversal, I wrote interactive branching teleplays for projects involving Syfy, Unilever, and Real Housewives, including Club Clear. I served as story editor on The Tun-Gast of Oakshaw, overseeing 15 writers and four quest lines, and contributed to The Ouroboros Express, a branching visual novel released on Steam. I also authored The Servant of Onietherion, an independently developed interactive narrative.
+
+Chapter IV
 The Worldbuilder
 
 One choice. Two realities.
 
 Step Through the Gate
-Chapter IV
-Intelligence Sovereignty
-
-Own your intelligence.
-
-ICONIC · iconic.onl ↗
 Chapter V
-The Talent Strategist
+Cranbrook ’94
 
-Finding the people nobody else could.
+Where narrative design meets technical innovation.
 
+I conceived and wrote a mystery RPG set on the real Cranbrook campus in 1994, centered on the theft of the bronze Archer's arrow. I designed and iteratively developed its generative pixel-art production pipeline from scratch, incorporating geographic data, architectural references, satellite imagery, elevation models, collision mapping, and automated walkability testing.
+
+Play the game prototype
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -359,7 +363,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueThe DocumentaryThe ScreenwriterThe WorldbuilderIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
+PrologueThe ScreenwriterThe DocumentaryInteractive NarrativeThe WorldbuilderCranbrook ’94Story Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -514,29 +518,29 @@ The Screenwriter
 Sixteen screenplays. Every genre.
 
 Chapter II
+Interactive Narrative
+
+Storytelling across nonlinear experiences.
+
+Chapter III
 The Documentary
 
 A story that changed a nation.
 
 Watch Mountains of Hope
 
-Chapter III
+Chapter IV
 The Worldbuilder
 
 One choice. Two realities.
 
 Step Through the Gate
-Chapter IV
-Intelligence Sovereignty
-
-Own your intelligence.
-
-ICONIC · iconic.onl ↗
 Chapter V
-The Talent Strategist
+Cranbrook ’94
 
-Finding the people nobody else could.
+Where narrative design meets technical innovation.
 
+Play the game prototype
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -544,7 +548,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueThe ScreenwriterThe DocumentaryThe WorldbuilderIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
+PrologueThe ScreenwriterInteractive NarrativeThe DocumentaryThe WorldbuilderCranbrook ’94Story Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -680,33 +684,33 @@ I design and refine production pipelines for pixel-art games, branching fiction 
 
 Book a free 30-minute callPlay Cranbrook ’94Follow the line
 Chapter I
+Cranbrook ’94
+
+Where narrative design meets technical innovation.
+
+Play the game prototype
+Chapter II
+Interactive Narrative
+
+Storytelling across nonlinear experiences.
+
+Chapter III
 The Worldbuilder
 
 One choice. Two realities.
 
 Step Through the Gate
-Chapter II
+Chapter IV
 The Documentary
 
 A story that changed a nation.
 
 Watch Mountains of Hope
 
-Chapter III
+Chapter V
 The Screenwriter
 
 Sixteen screenplays. Every genre.
-
-Chapter IV
-Intelligence Sovereignty
-
-Own your intelligence.
-
-ICONIC · iconic.onl ↗
-Chapter V
-The Talent Strategist
-
-Finding the people nobody else could.
 
 Story Is the Throughline
 
@@ -715,7 +719,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueThe WorldbuilderThe DocumentaryThe ScreenwriterIntelligence SovereigntyThe Talent StrategistStory Is the Throughline
+PrologueCranbrook ’94Interactive NarrativeThe WorldbuilderThe DocumentaryThe ScreenwriterStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -863,42 +867,46 @@ Education and development
 # AI building: private AI, agents and MCP servers | Patrick Christell
 Source: https://patrickchristell.com/ai/
 
-Patrick Christell · Applied AI
 Patrick Christell
-I build AI that holds up.
 
-Through ICONIC, I implement private AI systems, build scheduled agents and develop tools that connect models to business data. I test the systems on hardware I control.
+Agents. Infrastructure. Evaluation.
 
-Book a free 30-minute callSee ICONICFollow the line
+Follow the line
 Chapter I
-The Talent Strategist
+ICONIC
 
-Finding the people nobody else could.
+Applied AI for businesses.
+
+Through ICONIC, I help businesses identify where AI can create measurable value and build the systems to realize it. My work spans industry-specific training, custom agent development, automation, and private AI infrastructure. For organizations that require control over their data, I deploy models and agents on hardware they own.
 
 Chapter II
-Intelligence Sovereignty
+The Agent Economy
 
-Own your intelligence.
+Building services for a new kind of customer.
 
-ICONIC · iconic.onl ↗
+I develop MCP servers designed for an emerging economy in which autonomous agents discover, evaluate, and procure services. The Intelligence Reserve provides persistent memory and independent verification. The Agent Marketplace enables service discovery, testing, quotation, and ordering. Agent Assurance evaluates the reliability of external MCP servers. These servers are listed in the official MCP Registry.
+
 Chapter III
-The Screenwriter
+Agent Architecture
 
-Sixteen screenplays. Every genre.
+An infrastructure of 23 specialized agents.
+
+I built my own AI infrastructure from the ground up, integrating local language models, persistent memory, specialized agents, scheduled workflows, and model routing. Its orchestration layer, Iconic OS, converts recurring tasks into documented procedures and evaluates their outputs against explicit acceptance criteria. Deterministic checks provide an additional layer of accountability beyond the models' own judgment.
 
 Chapter IV
-The Documentary
+AI Evaluation
 
-A story that changed a nation.
+Knowing what works, and proving it.
 
-Watch Mountains of Hope
+I design controlled experiments to evaluate model performance, specialization, tool selection, and agent reliability. My research spans QLoRA fine-tuning, Bonsai model compression, weight optimization, adversarial testing, and comparative benchmarking. I evaluate specialized models against conventional computational methods to determine which approach delivers the greatest accuracy, reliability, and computational efficiency. My work includes a 300-trial MCP tool-selection benchmark across OpenAI, Anthropic, and Google models.
 
 Chapter V
-The Worldbuilder
+Competitive Intelligence
 
-One choice. Two realities.
+Turning market data into actionable intelligence.
 
-Step Through the Gate
+I developed an autonomous competitive intelligence system for an auto dealership that monitors competing inventories, tracks pricing changes, and identifies competitive opportunities at the individual vehicle level. An initial analysis revealed an average pricing disadvantage of $4,472 across 20 of 22 comparable vehicles. Subsequent research examined synchronized pricing movements, inventory duration, and pricing anomalies.
+
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -906,7 +914,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueThe Talent StrategistIntelligence SovereigntyThe ScreenwriterThe DocumentaryThe WorldbuilderStory Is the Throughline
+PrologueICONICThe Agent EconomyAgent ArchitectureAI EvaluationCompetitive IntelligenceStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -932,7 +940,7 @@ AI building
 AI evaluation
 11%
 Strategy
-11%
+10%
 Best-fit specializations
 AI Building
 100%
@@ -942,14 +950,14 @@ Sourcing
 56%
 AI Evaluation
 48%
-Strategy
-44%
 Research
+44%
+Strategy
 44%
 Story
 27%
 Projects that fit your mix, best first
-ICONIC Intelligence Reserve (MCP server)ICONIC, my private AI practiceICONIC Agent Marketplace (MCP server)Setting people up with their own AI23 agents, running every dayThe machine on my deskPrivate AI with source-linked answersDemand Engine and Site Factory
+ICONIC Intelligence Reserve (MCP server)ICONIC, my private AI practiceICONIC Agent Marketplace (MCP server)Setting people up with their own AI23 agents, running every dayPrivate AI with source-linked answersThe machine on my deskDemand Engine and Site Factory
 Storytelling · the spine
 Browse all project entries
 
@@ -1006,13 +1014,12 @@ Memory and verification for AI agents, as an MCP server listed in the official r
 
 More
 ReserveMCP Registry
-Build · 2026
-The machine on my desk
+Result · 2026
+Training model weights, and reporting what failed
 
-My AI runs on a desktop in my office with 40 GB of graphics memory: a 27-billion-parameter model, private, at roughly 50 words a second. It kept running the night a cloud model I relied on was pulled.
+I fine-tune small open models on my own graphics cards. One went from 1 in 64 to 37 in 64 on cases it had never seen, but simple hand-written rules scored 64 of 64, so the model wasn't used. The first test was thrown out after an audit found 15 test cases that were also in the training data.
 
-Local AI workstation · measured inference performance
-ICONIC proof
+The lab, written up
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
 
@@ -1021,23 +1028,24 @@ Seven specialist services through one MCP server, listed in the official MCP Reg
 More
 MarketplaceMCP Registry
 Result · 2026
-Training model weights, and reporting what failed
-
-I fine-tune small open models on my own graphics cards. One went from 1 in 64 to 37 in 64 on cases it had never seen, but simple hand-written rules scored 64 of 64, so the model wasn't used. The first test was thrown out after an audit found 15 test cases that were also in the training data.
-
-The lab, written up
-Result · 2026
 Does my model pick the right tool?
 
 A test rig that shows my local 27B model the real tool lists of live services, lets it pick and run one read-only tool, and checks the result automatically. New models also have to pass 22 hard cases: math, other languages, citing sources, false premises, keeping clients' data apart, and hidden instructions planted in data.
 
 The harness, written up
+Build · 2026
+The machine on my desk
+
+My AI runs on a desktop in my office with 40 GB of graphics memory: a 27-billion-parameter model, private, at roughly 50 words a second. It kept running the night a cloud model I relied on was pulled.
+
+Local AI workstation · measured inference performance
+ICONIC proof
 MCP server · 2026
-ICONIC Agent Assurance (MCP server)
+MCP Selection Test
 
-Before you trust another company's MCP server, this one checks it: a free preflight and a sample reliability report first, with a human-reviewed audit as the paid step.
+Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
 
-Assurance
+Selection TestHow I tested it
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
@@ -1084,34 +1092,32 @@ I design rubrics, adversarial tests and quality gates for models, tools and AI-m
 
 Book a free 30-minute callThe evaluation recordFollow the line
 Chapter I
-The Talent Strategist
+AI Evaluation
 
-Finding the people nobody else could.
+Knowing what works, and proving it.
 
 Chapter II
-Intelligence Sovereignty
+The Agent Economy
 
-Own your intelligence.
+Building services for a new kind of customer.
 
-ICONIC · iconic.onl ↗
 Chapter III
-The Screenwriter
+Agent Architecture
 
-Sixteen screenplays. Every genre.
+An infrastructure of 23 specialized agents.
 
 Chapter IV
-The Documentary
+Technical Talent Strategy
 
-A story that changed a nation.
+Finding expertise beyond industry boundaries.
 
-Watch Mountains of Hope
+I led sourcing for Cruise's autonomous vehicle Simulation Group, identifying specialists across game development, visual effects, animation, and artificial intelligence. Rather than confining the search to automotive companies, I mapped talent across studios including Rockstar, Sony, Disney, Pixar, Bethesda, Square Enix, and Ubisoft. The initiative contributed to a 13% reduction in time-to-hire and a 20% reduction in time-to-fill.
 
 Chapter V
-The Worldbuilder
+Competitive Intelligence
 
-One choice. Two realities.
+Turning market data into actionable intelligence.
 
-Step Through the Gate
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -1119,6 +1125,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
+PrologueAI EvaluationThe Agent EconomyAgent ArchitectureTechnical Talent StrategyCompetitive IntelligenceStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -1195,8 +1202,6 @@ The lab, written up
 MCP server · 2026
 MCP Selection Test
 
-Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
-
 Selection TestHow I tested it
 Result · 2026
 Does my model pick the right tool?
@@ -1209,6 +1214,8 @@ Patrick OS turns repeat AI jobs into written procedures, sends each job to the r
 
 MCP server · 2026
 ICONIC Agent Assurance (MCP server)
+
+Before you trust another company's MCP server, this one checks it: a free preflight and a sample reliability report first, with a human-reviewed audit as the paid step.
 
 Assurance
 Tool · 2026–now
@@ -1519,35 +1526,32 @@ Research that informs decisions.
 
 Eight years as a partner at Hire4ce, researching unfamiliar industries and specialist talent. Today I develop competitive intelligence and research agents for businesses.
 
+Book a free 30-minute callSee ICONICFollow the line
 Chapter I
+Competitive Intelligence
+
+Turning market data into actionable intelligence.
+
+Chapter II
+ICONIC
+
+Applied AI for businesses.
+
+Chapter III
 The Talent Strategist
 
 Finding the people nobody else could.
 
-Chapter II
-Intelligence Sovereignty
-
-Own your intelligence.
-
-ICONIC · iconic.onl ↗
-Chapter III
-The Documentary
-
-A story that changed a nation.
-
-Watch Mountains of Hope
-
 Chapter IV
-The Screenwriter
+AI Evaluation
 
-Sixteen screenplays. Every genre.
+Knowing what works, and proving it.
 
 Chapter V
-The Worldbuilder
+Technical Talent Strategy
 
-One choice. Two realities.
+Finding expertise beyond industry boundaries.
 
-Step Through the Gate
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -1555,7 +1559,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueThe Talent StrategistIntelligence SovereigntyThe DocumentaryThe ScreenwriterThe WorldbuilderStory Is the Throughline
+PrologueCompetitive IntelligenceICONICThe Talent StrategistAI EvaluationTechnical Talent StrategyStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -1714,34 +1718,31 @@ Business strategy put into practice.
 I have launched a service line, led delivery teams, defined performance measures and developed AI workflows for business operations.
 
 Chapter I
+ICONIC
+
+Applied AI for businesses.
+
+Chapter II
+The Agent Economy
+
+Building services for a new kind of customer.
+
+Chapter III
+Agent Architecture
+
+An infrastructure of 23 specialized agents.
+
+Chapter IV
 Intelligence Sovereignty
 
 Own your intelligence.
 
 ICONIC · iconic.onl ↗
-Chapter II
-The Talent Strategist
-
-Finding the people nobody else could.
-
-Chapter III
-The Documentary
-
-A story that changed a nation.
-
-Watch Mountains of Hope
-
-Chapter IV
-The Screenwriter
-
-Sixteen screenplays. Every genre.
-
 Chapter V
-The Worldbuilder
+Competitive Intelligence
 
-One choice. Two realities.
+Turning market data into actionable intelligence.
 
-Step Through the Gate
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -1749,7 +1750,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueIntelligence SovereigntyThe Talent StrategistThe DocumentaryThe ScreenwriterThe WorldbuilderStory Is the Throughline
+PrologueICONICThe Agent EconomyAgent ArchitectureIntelligence SovereigntyCompetitive IntelligenceStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -1771,7 +1772,7 @@ Story
 Research
 20%
 AI building
-10%
+11%
 AI evaluation
 6%
 Strategy
@@ -1784,15 +1785,15 @@ Sourcing
 Research
 58%
 AI Creative Direction
-49%
+50%
 Story
 46%
 AI Building
-43%
+44%
 AI Evaluation
-34%
+35%
 Projects that fit your mix, best first
-Launching a sourcing serviceWhy I run my own modelDemand Engine and Site FactoryTraining that raised candidate acceptance 44%Recruiting intelligence and hiring signalsICONIC Agent Marketplace (MCP server)A dealership's real price gap: $4,472A ten-person sourcing team at Avanade
+Launching a sourcing serviceDemand Engine and Site FactoryWhy I run my own modelTraining that raised candidate acceptance 44%Recruiting intelligence and hiring signalsICONIC Agent Marketplace (MCP server)A dealership's real price gap: $4,472A ten-person sourcing team at Avanade
 Storytelling · the spine
 Browse all project entries
 
@@ -1802,7 +1803,7 @@ All work →
 
 Fit 86%
 
-Fit 18%
+Fit 20%
 
 iconic.onl
 Fit 89%
@@ -1840,16 +1841,16 @@ More
 System · 2026
 Demand Engine and Site Factory
 
+Result · 2026
+23 agents, running every day
+
+ICONIC proof
 Writing · 2026
 Why I run my own model
 
 When a cloud AI model I relied on was pulled overnight, mine kept running. A post on owning your AI instead of renting it.
 
 Patrick on LinkedIn
-Result · 2026
-23 agents, running every day
-
-ICONIC proof
 Practice · 2023–now
 ICONIC, my private AI practice
 
@@ -1909,29 +1910,25 @@ The Talent Strategist
 Finding the people nobody else could.
 
 Chapter II
-Intelligence Sovereignty
+ICONIC
 
-Own your intelligence.
+Applied AI for businesses.
 
-ICONIC · iconic.onl ↗
 Chapter III
-The Screenwriter
+Agent Architecture
 
-Sixteen screenplays. Every genre.
+An infrastructure of 23 specialized agents.
 
 Chapter IV
-The Documentary
+AI Evaluation
 
-A story that changed a nation.
-
-Watch Mountains of Hope
+Knowing what works, and proving it.
 
 Chapter V
-The Worldbuilder
+Technical Talent Strategy
 
-One choice. Two realities.
+Finding expertise beyond industry boundaries.
 
-Step Through the Gate
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -1939,6 +1936,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
+PrologueThe Talent StrategistICONICAgent ArchitectureAI EvaluationTechnical Talent StrategyStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -2097,15 +2095,14 @@ One choice. Two realities.
 
 Step Through the Gate
 Chapter IV
-Intelligence Sovereignty
+Interactive Narrative
 
-Own your intelligence.
+Storytelling across nonlinear experiences.
 
-ICONIC · iconic.onl ↗
 Chapter V
-The Talent Strategist
+ICONIC
 
-Finding the people nobody else could.
+Applied AI for businesses.
 
 Story Is the Throughline
 
@@ -2114,6 +2111,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
+PrologueThe DocumentaryThe ScreenwriterThe WorldbuilderInteractive NarrativeICONICStory Is the Throughline
 Scroll to follow the line
 
 Capability
@@ -2255,28 +2253,28 @@ One choice. Two realities.
 
 Step Through the Gate
 Chapter II
+The Screenwriter
+
+Sixteen screenplays. Every genre.
+
+Chapter III
 The Documentary
 
 A story that changed a nation.
 
 Watch Mountains of Hope
 
-Chapter III
-The Screenwriter
-
-Sixteen screenplays. Every genre.
-
 Chapter IV
-Intelligence Sovereignty
+Interactive Narrative
 
-Own your intelligence.
+Storytelling across nonlinear experiences.
 
-ICONIC · iconic.onl ↗
 Chapter V
-The Talent Strategist
+Cranbrook ’94
 
-Finding the people nobody else could.
+Where narrative design meets technical innovation.
 
+Play the game prototype
 Story Is the Throughline
 
 Made by hand. No AI.
@@ -2284,6 +2282,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
+PrologueThe WorldbuilderThe ScreenwriterThe DocumentaryInteractive NarrativeCranbrook ’94Story Is the Throughline
 Scroll to follow the line
 
 Capability
