@@ -122,7 +122,7 @@ ICONIC · MCP servers · Evaluation · Research · Sourcing tools · Cranbrook �
 
 Book a free 30-minute callSee the work
 PrologueThe ScreenwriterThe DocumentaryThe Talent StrategistThe WorldbuilderIntelligence SovereigntyStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 This view needs WebGL. The sliders and the ranking below still work.
 
@@ -364,7 +364,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueThe ScreenwriterThe DocumentaryInteractive NarrativeThe WorldbuilderCranbrook ’94Story Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -549,7 +549,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueThe ScreenwriterInteractive NarrativeThe DocumentaryThe WorldbuilderCranbrook ’94Story Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -720,7 +720,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueCranbrook ’94Interactive NarrativeThe WorldbuilderThe DocumentaryThe ScreenwriterStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -915,7 +915,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueICONICThe Agent EconomyAgent ArchitectureAI EvaluationCompetitive IntelligenceStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -1126,7 +1126,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueAI EvaluationThe Agent EconomyAgent ArchitectureTechnical Talent StrategyCompetitive IntelligenceStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -1560,7 +1560,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueCompetitive IntelligenceICONICThe Talent StrategistAI EvaluationTechnical Talent StrategyStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -1751,7 +1751,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueICONICThe Agent EconomyAgent ArchitectureIntelligence SovereigntyCompetitive IntelligenceStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -1937,7 +1937,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueThe Talent StrategistICONICAgent ArchitectureAI EvaluationTechnical Talent StrategyStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -2112,7 +2112,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueThe DocumentaryThe ScreenwriterThe WorldbuilderInteractive NarrativeICONICStory Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
@@ -2283,7 +2283,7 @@ Built with AI
 
 Book a free 30-minute callSee the work
 PrologueThe WorldbuilderThe ScreenwriterThe DocumentaryInteractive NarrativeCranbrook ’94Story Is the Throughline
-Scroll to follow the line
+Scroll down
 
 Capability
 Storytelling at the center.
