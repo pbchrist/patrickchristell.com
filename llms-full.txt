@@ -177,7 +177,7 @@ Story
 Projects that fit your mix, best first
 Narrative Sourcing: reading a career like a storyDemand Engine: 1,583 sample websites, and paid workSpotting companies about to hire before they postThe Fourth BellWatching six rival dealers every dayGrindr Labs and the employer brand that won over engineersA sales path that adapts to each readerLaunching a sourcing service at Aspirant
 Storytelling · the spine
-An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Gate of Nyandor, my fantasy seriesThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressStory editor on The Tun-Gast of OakshawA VR mission, written ready for Unreal EngineSixteen scenes about statusCranbrook '94: a mystery game on a real campus
+An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Gate of Nyandor, my fantasy seriesThe Servant of OnietherionThe Ouroboros ExpressStory editor on The Tun-Gast of OakshawA VR mission, written ready for Unreal EngineSixteen scenes about statusGood Beats: my story craft, written as code
 Browse all project entries
 
 Weights describe editorial emphasis, not measured competency scores.
