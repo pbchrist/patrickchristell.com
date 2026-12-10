@@ -175,9 +175,9 @@ AI Building
 Story
 70%
 Projects that fit your mix, best first
-Narrative SourcingA generative pixel-art engine for a real campusDemand Engine and Site FactoryRecruiting intelligence and hiring signalsThe Fourth BellLaunching a sourcing serviceInteractive visualization of privately owned AICranbrook '94, a mystery RPG
+Narrative Sourcing: reading a career like a storyDemand Engine: 1,583 sample websites, and paid workSpotting companies about to hire before they postThe Fourth BellWatching six rival dealers every dayGrindr Labs and the employer brand that won over engineersA sales path that adapts to each readerLaunching a sourcing service at Aspirant
 Storytelling · the spine
-An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Furbidden VoydThe Divergent PathThe Gate of NyandorThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressCranbrook '94, a mystery RPG
+An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Gate of Nyandor, my fantasy seriesThe Fourth BellThe Servant of OnietherionThe Ouroboros ExpressStory editor on The Tun-Gast of OakshawA VR mission, written ready for Unreal EngineSixteen scenes about statusCranbrook '94: a mystery game on a real campus
 Browse all project entries
 
 Weights describe editorial emphasis, not measured competency scores.
@@ -187,7 +187,7 @@ Proof
 Case studies
 All work →
 
-For a car dealership, I built an AI agent that compared its prices with a competitor's, vehicle by vehicle. The owner thought the competitor was about $800 cheaper. On 20 of 22 trucks, it was cheaper by $4,472 on average.
+For a truck dealership, I built an AI agent that reads six competing dealers’ public listings every morning, vehicle by vehicle. In its first 46 days it caught dealers changing prices on the same day, showed one trim explained a rival’s whole sales lead, and found a wrong price on the dealer’s own website. The owner called it “Exceptional.”
 
 thegateofnyandor.com
 
@@ -231,40 +231,24 @@ I led sourcing for Cruise's Simulation Group. The people it needed didn't have c
 More
 Talent sourcing portfolio
 Story world · 2024–now
-The Gate of Nyandor
+The Gate of Nyandor, my fantasy series
 
-My adult epic fantasy series, with a cast made entirely of cats. Book One, The Furbidden Voyd, and Book Two, The Divergent Path, follow the same heroine down two timelines: in one she fails the exam that decides her life, in the other she passes.
+My adult epic fantasy series, with a cast made entirely of cats. Two novels split from one moment: in The Furbidden Voyd, Sory’n of Tol fails the exam that decides her life; in The Divergent Path, she passes. Neither is the sequel. Each changes how you read the other.
 
 Faelspire · world map
 More
-thegateofnyandor.comTemplu Archives
-Novel · 2025
-The Furbidden Voyd
-
-Sory’n of Tol, the Archmage’s daughter, fails the exam that would admit her to the ruling Magical Guild. Exiled from elite society, she uncovers forbidden knowledge and a power capable of changing reality itself.
-
-Published book cover
-More
-PaperbackKindle
-Novel · 2026
-The Divergent Path
-
-In an alternate timeline, Sory’n passes the Guild’s exam. But memories of a life she never lived begin to surface as the Voyd fractures the world around her. Her success puts her on the other side of the same catastrophe.
-
-Published book cover
-More
-PaperbackSeries website and reader experience
+The Furbidden Voyd (paperback)The Furbidden Voyd (Kindle)
 Practice · 2023–now
-ICONIC, my private AI practice
+ICONIC, my AI practice
 
 ICONIC is my AI practice. It starts with a free 30-minute call where we fix one problem live. From there I teach AI to owners and teams, and build private AI and agents that run on a computer the client owns, with the files and the keys staying in their office.
 
 More
-iconic.onlServices
+iconic.onlServices and prices
 Game · 2026–now
-Cranbrook '94, a mystery RPG
+Cranbrook '94: a mystery game on a real campus
 
-A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. Every building, path and hill comes from OpenStreetMap and USGS elevation data, and only real places go on the map.
+A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. I wrote the mystery and the characters, and I direct the art: a production pipeline I designed paints every place from real footprints, aerial imagery and photos, and automated tests walk every path before I see it.
 
 Watch development footage
 More
@@ -406,7 +390,7 @@ Strategy
 AI Building
 26%
 Projects that fit your mix, best first
-The Fourth BellA generative pixel-art engine for a real campusCranbrook '94, a mystery RPGWebsite for an entertainment companyInteractive visualization of privately owned AIThe Ouroboros ExpressThe Gate of NyandorBranching teleplays for NBCUniversal
+The Fourth BellCranbrook '94: a mystery game on a real campusBooking outreach and a new website for Big Shack EntertainmentThe AIpocalypse: why owning your AI mattersThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
 Storytelling · the spine
 Browse all project entries
 
@@ -414,12 +398,12 @@ Ranked for brand and narrative teams
 Case studies
 All work →
 
-thegateofnyandor.com
-Fit 88%
-
 Fit 94%
 
 The working brain for The Gate of Nyandor: approved canon, a reader-facing site, an in-book QR door that opens a hidden reader page, an alternate-reality-game playbook, and a sales and reviewer-outreach plan.
+
+thegateofnyandor.com
+Fit 88%
 
 github.com/pbchrist/narrative_heuristics
 Fit 83%
@@ -436,7 +420,7 @@ Selected experience
 
 My screenwriting background informs how I structure complex information, whether I am developing fiction or designing a practical system.
 
-Related project: A dealership's real price gap: $4,472. Approach: finding the one fact that changes the decision.
+Related project: Watching six rival dealers every day. Approach: finding the one fact that changes the decision.
 
 Selected projects for brand and narrative teams
 Writing
@@ -450,43 +434,42 @@ Fifteen years as a screenwriter
 
 More
 Writing samplesScreenwriting portfolio
-Novel · 2026
-The Divergent Path
-
-Published book cover
-More
-PaperbackSeries website and reader experience
-Novel · 2025
-The Furbidden Voyd
-
-Published book cover
-More
-PaperbackKindle
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
 Mountains of Hope · film still
 More
 Watch the documentaryPublished project profile
-Engine · 2026
-A generative pixel-art engine for a real campus
+Writing · 2011–2012
+Branching teleplays for NBCUniversal
 
-I designed and iterated the generative pixel-art production pipeline for Cranbrook ’94 from scratch. Real campus footprints, aerial imagery and reference photos guide the art; normalization, collision maps and automated walkability tests enforce consistency.
+From October 2011 to January 2012 I wrote interactive branching teleplays for NBCUniversal's Content Innovation group, on projects for Unilever, Syfy and the Real Housewives franchise.
 
-Watch development footage
 More
-Play Cranbrook ’94
-Client work · 2026
-Website for an entertainment company
+Club Clear: great hairClub Clear: not-so-great hair
+Story world · 2024–now
+The Gate of Nyandor, my fantasy series
 
-For Big Shack Entertainment, outreach that finds the bookers, writes a personal first note to each, handles follow-ups and adjusts to who responds. I also built the company a phone-first website with a 3D opening scene.
+Faelspire · world map
+More
+Result · 2016–2017
+Grindr Labs and the employer brand that won over engineers
+
+Engineers had written Grindr off. I helped present the plan to co-create Grindr Labs, and wrote the employer brand and candidate messaging that gave software developers a reason to look again. I also designed Grindr’s first diversity hiring plan (diverse hires up 40%) and hired the teams behind private, encrypted chat for people in countries where being gay was a crime.
+
+More
+Strategy work
+Client work · 2026
+Booking outreach and a new website for Big Shack Entertainment
+
+Big Shack Entertainment books acts. I built it outreach that finds each venue’s booker, writes a personal first note from what that venue actually does, handles follow-ups and adjusts to who answers, plus a phone-first website with a 3D opening scene for every note to land on.
 
 Review copy
 Case study · 2026
-A dealership's real price gap: $4,472
+Watching six rival dealers every day
 
 More
-Dealership pricing research and methodologyCase study
+Read the white paperAcquisition Desk
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
@@ -634,30 +617,25 @@ Read the original manifesto
 Writing · 2011–2012
 Branching teleplays for NBCUniversal
 
-From October 2011 to January 2012 I wrote interactive branching teleplays for NBCUniversal's Content Innovation group, on projects for Unilever, Syfy and the Real Housewives franchise.
-
 More
-Club Clear: great hairClub Clear: not-so-great hair
 Interactive fiction · 2024
-Story editor, The Tun-Gast of Oakshaw
+Story editor on The Tun-Gast of Oakshaw
 
 At Small Loan Studio I was story editor on The Tun-Gast of Oakshaw, an open-world RPG, editing a team of 15 writers across all four main quest lines and the side quests.
 
 More
-Engine · 2026
-A generative pixel-art engine for a real campus
+Result · 2016–2017
 
-Watch development footage
 More
-Play Cranbrook ’94
+Strategy work
 Client work · 2026
-Website for an entertainment company
 
 Review copy
 Case study · 2026
-A dealership's real price gap: $4,472
+Watching six rival dealers every day
 
 More
+Read the white paperAcquisition Desk
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
@@ -762,7 +740,7 @@ Research
 Strategy
 47%
 Projects that fit your mix, best first
-The Fourth BellA generative pixel-art engine for a real campusCranbrook '94, a mystery RPGInteractive visualization of privately owned AIWebsite for an entertainment companyThe Ouroboros ExpressThe Gate of NyandorBranching teleplays for NBCUniversal
+The Fourth BellCranbrook '94: a mystery game on a real campusThe AIpocalypse: why owning your AI mattersBooking outreach and a new website for Big Shack EntertainmentThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
 Storytelling · the spine
 Browse all project entries
 
@@ -787,7 +765,7 @@ An independent red-team harness for locally hosted models.
 
 Selected experience
 
-Related project: Interactive visualization of privately owned AI.
+Related project: The AIpocalypse: why owning your AI matters.
 
 Selected projects for creative teams using AI
 Interactive fiction · 2026
@@ -798,33 +776,25 @@ I authored a branching narrative and developed a 40-category evaluation process:
 More
 The rubric, written up
 Story world · 2024–now
-The Gate of Nyandor
+The Gate of Nyandor, my fantasy series
 
 Faelspire · world map
 More
-thegateofnyandor.comTemplu Archives
 Game · 2026–now
-Cranbrook '94, a mystery RPG
-
-Watch development footage
-More
-Play Cranbrook ’94
-Engine · 2026
-A generative pixel-art engine for a real campus
+Cranbrook '94: a mystery game on a real campus
 
 Watch development footage
 More
 Play Cranbrook ’94
 Client work · 2026
-Website for an entertainment company
 
 Review copy
 Interactive fiction · 2024
-Story editor, The Tun-Gast of Oakshaw
+Story editor on The Tun-Gast of Oakshaw
 
 More
 Build · 2026
-Interactive visualization of privately owned AI
+The AIpocalypse: why owning your AI matters
 
 The AIpocalypse: an interactive 3D piece on why owning your AI matters. A system you own keeps learning your business and stays yours. A rented one can change its price, its rules, or disappear.
 
@@ -834,6 +804,12 @@ The Ouroboros Express
 
 More
 Steamitch.io
+Client work · 2026
+A sales path that adapts to each reader
+
+For a relationship coach, a sales path that adapts to each reader and tests every version automatically.
+
+ICONIC proof
 Work with me
 Ways to work with ICONIC
 Learn AI
@@ -957,7 +933,7 @@ Strategy
 Story
 27%
 Projects that fit your mix, best first
-ICONIC Intelligence Reserve (MCP server)ICONIC, my private AI practiceICONIC Agent Marketplace (MCP server)Setting people up with their own AI23 agents, running every dayPrivate AI with source-linked answersThe machine on my deskDemand Engine and Site Factory
+ICONIC Intelligence Reserve (MCP server)ICONIC Agent Marketplace (MCP server)How AI agents pay each otherMy private operating brainA private AI that shows its sourcesMy own AI: 23 agents on one desktopDemand Engine: 1,583 sample websites, and paid workNarrative Sourcing: reading a career like a story
 Storytelling · the spine
 Browse all project entries
 
@@ -997,16 +973,10 @@ Related experience: Fifteen years as a screenwriter. Approach: giving every scen
 
 Selected projects for AI teams
 Practice · 2023–now
-ICONIC, my private AI practice
+ICONIC, my AI practice
 
 More
-iconic.onlServices
-Result · 2026
-23 agents, running every day
-
-Twenty-three agents run daily on my own hardware across my business and client work: research, monitoring, writing, code, and phone and chat access.
-
-ICONIC proof
+iconic.onlServices and prices
 MCP server · 2026
 ICONIC Intelligence Reserve (MCP server)
 
@@ -1014,19 +984,18 @@ Memory and verification for AI agents, as an MCP server listed in the official r
 
 More
 ReserveMCP Registry
-Result · 2026
-Training model weights, and reporting what failed
+System · 2026
+My private operating brain
 
-I fine-tune small open models on my own graphics cards. One went from 1 in 64 to 37 in 64 on cases it had never seen, but simple hand-written rules scored 64 of 64, so the model wasn't used. The first test was thrown out after an audit found 15 test cases that were also in the training data.
+One local front door to my knowledge, email, calendar, documents and Mac actions, with private model routing and credentials kept in the system keychain, never in code.
 
-The lab, written up
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
 
 Seven specialist services through one MCP server, listed in the official MCP Registry. An AI agent can find a service, get a quote, run a free test and place an order. Checkout needs both the seller and the buyer to approve.
 
 More
-MarketplaceMCP Registry
+MarketplaceData Discrepancy Report
 Result · 2026
 Does my model pick the right tool?
 
@@ -1034,9 +1003,9 @@ A test rig that shows my local 27B model the real tool lists of live services, l
 
 The harness, written up
 Build · 2026
-The machine on my desk
+My own AI: 23 agents on one desktop
 
-My AI runs on a desktop in my office with 40 GB of graphics memory: a 27-billion-parameter model, private, at roughly 50 words a second. It kept running the night a cloud model I relied on was pulled.
+My AI runs on a desktop in my office: a 27-billion-parameter model, private, about 50 words a second, with 23 agents doing research, monitoring, writing, code, and phone and chat every day. The night a cloud model I relied on was pulled, mine kept running.
 
 Local AI workstation · measured inference performance
 ICONIC proof
@@ -1046,6 +1015,12 @@ MCP Selection Test
 Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
 
 Selection TestHow I tested it
+System · 2026
+A system that remembers what AI got wrong
+
+Patrick OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
+
+How I test AI
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
@@ -1107,16 +1082,16 @@ Agent Architecture
 An infrastructure of 23 specialized agents.
 
 Chapter IV
+Competitive Intelligence
+
+Turning market data into actionable intelligence.
+
+Chapter V
 Technical Talent Strategy
 
 Finding expertise beyond industry boundaries.
 
 I led sourcing for Cruise's autonomous vehicle Simulation Group, identifying specialists across game development, visual effects, animation, and artificial intelligence. Rather than confining the search to automotive companies, I mapped talent across studios including Rockstar, Sony, Disney, Pixar, Bethesda, Square Enix, and Ubisoft. The initiative contributed to a 13% reduction in time-to-hire and a 20% reduction in time-to-fill.
-
-Chapter V
-Competitive Intelligence
-
-Turning market data into actionable intelligence.
 
 Story Is the Throughline
 
@@ -1125,7 +1100,7 @@ Made by hand. No AI.
 Built with AI
 
 Book a free 30-minute callSee the work
-PrologueAI EvaluationThe Agent EconomyAgent ArchitectureTechnical Talent StrategyCompetitive IntelligenceStory Is the Throughline
+PrologueAI EvaluationThe Agent EconomyAgent ArchitectureCompetitive IntelligenceTechnical Talent StrategyStory Is the Throughline
 Scroll down
 
 Capability
@@ -1168,7 +1143,7 @@ Research
 Strategy
 35%
 Projects that fit your mix, best first
-The Fourth BellTraining model weights, and reporting what failedHand-set weights versus trained onesSpecialist fine-tuning: generalization testDoes my model pick the right tool?MCP Selection TestNarrative SourcingA system that remembers what AI got wrong
+The Fourth BellTraining small models, and reporting what failedDoes my model pick the right tool?MCP Selection TestNarrative Sourcing: reading a career like a storyA system that remembers what AI got wrongICONIC Agent Assurance (MCP server)AI agents read 140 times more than they write
 Storytelling · the spine
 Browse all project entries
 
@@ -1195,10 +1170,6 @@ Relevant experience
 I compare alternatives against explicit criteria and report failures as well as successful results.
 
 Selected projects for AI evaluation teams
-Result · 2026
-Training model weights, and reporting what failed
-
-The lab, written up
 MCP server · 2026
 MCP Selection Test
 
@@ -1207,11 +1178,16 @@ Result · 2026
 Does my model pick the right tool?
 
 The harness, written up
+Result · 2026
+Training small models, and reporting what failed
+
+I fine-tune small open models on my own graphics cards and test them against plain alternatives. One jumped from 4 to 39 of 48 on familiar tasks but got 4 of 12 on new ones, so it wasn’t used. A hand-set network beat a trained one 384 to 351. No fine-tune has been promoted, and every failure is written up.
+
+The full experimentThe lab, written up
 System · 2026
 A system that remembers what AI got wrong
 
-Patrick OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
-
+How I test AI
 MCP server · 2026
 ICONIC Agent Assurance (MCP server)
 
@@ -1219,22 +1195,21 @@ Before you trust another company's MCP server, this one checks it: a free prefli
 
 Assurance
 Tool · 2026–now
-Narrative Sourcing
+Narrative Sourcing: reading a career like a story
 
 A research tool that reconstructs career trajectories, evaluates role fit and attaches source quotations to claims.
 
 More
 Research, methodology and results
-Product · 2026
-Data Discrepancy Report
+Case study · 2026
+Watching six rival dealers every day
 
-For $29, it compares two copies of the same data and lists every record that's missing, changed or duplicated. The same input always gives the same answer. Sold through the marketplace.
-
-Data reconciliation
+More
+Read the white paperAcquisition Desk
 Paper · 2026
-Catching dealers who change prices in step
+AI agents read 140 times more than they write
 
-A white paper from 46 days of daily public listings at six competing dealers, named only A to F: when dealers reprice in step, where each sits on price, and how fast trucks leave the lot. Every claim is labeled observed, inferred, modeled or synthetic, and anyone can repeat the method.
+Six months of production logs from three working AI agents: 1,703 jobs and 1.36 billion tokens. The answers are under 1% of what they process; 90.7% of the reading is context they’ve already seen, and doubling a job’s steps triples its reading.
 
 Read the paper
 Screenplay · 2006–now
@@ -1602,7 +1577,7 @@ AI Building
 AI Evaluation
 35%
 Projects that fit your mix, best first
-Narrative SourcingRecruiting intelligence and hiring signalsThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorA dealership's real price gap: $4,472Catching dealers who change prices in stepA ten-person sourcing team at AvanadeHiring the teams behind private, encrypted chat at Grindr
+Narrative Sourcing: reading a career like a storySpotting companies about to hire before they postTalent Market Map: the pools a title search missesThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorRoblox, Groupon and Rival: engineers and research teamsWatching six rival dealers every dayWhat businesses inherit when they rent AI
 Storytelling · the spine
 Browse all project entries
 
@@ -1633,29 +1608,39 @@ Related experience: Mountains of Hope, an award-winning documentary. Approach: t
 
 Selected projects for research and intelligence teams
 Case study · 2026
-A dealership's real price gap: $4,472
+Watching six rival dealers every day
 
 More
+Read the white paperAcquisition Desk
 Paper · 2026
-Catching dealers who change prices in step
+AI agents read 140 times more than they write
 
 Read the paper
+Research · 2026
+What businesses inherit when they rent AI
+
+A sourced research archive on what businesses inherit when they rent AI: subsidized pricing that changes, outages, withdrawn models and policy shifts.
+
+Where it’s used: The AIpocalypse
 Client work · 2026–now
-Recruiting intelligence and hiring signals
+Spotting companies about to hire before they post
 
 An early warning system for a recruiting firm: it finds businesses about to hire before they post a job, from building permits, federal contracts and company news.
 
 More
-Result · 2026
-Training model weights, and reporting what failed
+ICONIC research
+Research · 2025
+Narrative Heuristics: story theory as an analysis method
 
-The lab, written up
+An experiment: AI analysts built from an abstract personality model, drawn from story theory, each inventing its own rules for reading data and then running them. A prototype on mock data.
+
+On GitHub
 Tool · 2026
-Acquisition Desk
+Talent Market Map: the pools a title search misses
 
-A daily tool for a dealership's buyer: it reads supplier lists and inventory files, finds matching vehicles and ranks what to buy, all inside the browser. Files never leave the computer and nothing is bought automatically.
+A browser app that starts from what a role actually needs and shows which other industries have people with those skills, with a search strategy for each. No database, no scraping, no candidate data.
 
-Acquisition Desk
+On GitHub
 Result · 2021–2022
 The team behind Cruise's self-driving simulation
 
@@ -1667,11 +1652,6 @@ MethaneSAT's Flight Director
 I placed the Mission Operations Senior Manager and Flight Director for MethaneSAT, a satellite built to find methane leaks, plus a Flight Dynamics Officer, a GNC Engineer and a Payload Operations Specialist.
 
 Talent sourcing portfolio
-System · 2026
-Demand Engine and Site Factory
-
-A pipeline that picks a market, researches local businesses from public information, builds each one a sample website and drafts the outreach. My own AI does the bulk work, a separate AI checks it, and nothing is sent unless I switch sending on. It built 1,583 sample sites and won paid work.
-
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
@@ -1793,7 +1773,7 @@ AI Building
 AI Evaluation
 35%
 Projects that fit your mix, best first
-Launching a sourcing serviceDemand Engine and Site FactoryWhy I run my own modelTraining that raised candidate acceptance 44%Recruiting intelligence and hiring signalsICONIC Agent Marketplace (MCP server)A dealership's real price gap: $4,472A ten-person sourcing team at Avanade
+Grindr Labs and the employer brand that won over engineersDemand Engine: 1,583 sample websites, and paid workA pilot on AI in hiringICONIC, my AI practiceA sales path that adapts to each readerLaunching a sourcing service at AspirantTillster: training that raised acceptance 44%Spotting companies about to hire before they post
 Storytelling · the spine
 Browse all project entries
 
@@ -1802,8 +1782,6 @@ Case studies
 All work →
 
 Fit 86%
-
-Fit 20%
 
 iconic.onl
 Fit 89%
@@ -1814,48 +1792,54 @@ Fit 65%
 patrickchristell.com/narrative-sourcing
 Fit 49%
 
+github.com/pbchrist/talent-market-map
+Fit 40%
+
 Relevant experience
 
 I define the service, the delivery process and the measures used to evaluate performance.
 
 Selected projects for operators and strategy leads
-Result · 2020–2021
-Launching a sourcing service
+pilot · 2026
+A pilot on AI in hiring
 
-At Aspirant I launched a sourcing service from scratch: how it was delivered, measured and sold, the tools, and the hiring. I also filled a confidential global C-suite role.
+Two in-browser tools: an employee request-letter drafter and a 10-question AI-hiring readiness screen for employers. Nothing is sent to a server.
+
+Practice · 2023–now
+ICONIC, my AI practice
+
+More
+iconic.onlServices and prices
+System · 2026
+Demand Engine: 1,583 sample websites, and paid work
+
+A pipeline that picks a market, researches local businesses from public information, builds each one a sample website and drafts the outreach. My own AI does the bulk work, a separate AI checks it, and nothing is sent unless I switch sending on. It built 1,583 sample sites and won paid work.
 
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
 
 More
-MarketplaceMCP Registry
+MarketplaceData Discrepancy Report
+Result · 2020–2021
+Launching a sourcing service at Aspirant
+
+At Aspirant I launched a sourcing service from scratch: how it was delivered, measured and sold, the tools, and the hiring. I also filled a confidential global C-suite role.
+
+Sourcing work
+Client work · 2026
+A sales path that adapts to each reader
+
+ICONIC proof
 MCP server · 2026
 ICONIC Intelligence Reserve (MCP server)
 
 More
 ReserveMCP Registry
 Case study · 2026
-A dealership's real price gap: $4,472
+Watching six rival dealers every day
 
 More
-System · 2026
-Demand Engine and Site Factory
-
-Result · 2026
-23 agents, running every day
-
-ICONIC proof
-Writing · 2026
-Why I run my own model
-
-When a cloud AI model I relied on was pulled overnight, mine kept running. A post on owning your AI instead of renting it.
-
-Patrick on LinkedIn
-Practice · 2023–now
-ICONIC, my private AI practice
-
-More
-iconic.onlServices
+Read the white paperAcquisition Desk
 Film · 2007–2008
 Mountains of Hope, an award-winning documentary
 
@@ -1979,7 +1963,7 @@ Story
 AI Evaluation
 44%
 Projects that fit your mix, best first
-Narrative SourcingRecruiting intelligence and hiring signalsThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorA dealership's real price gap: $4,472A ten-person sourcing team at AvanadeHiring the teams behind private, encrypted chat at GrindrTraining that raised candidate acceptance 44%
+Narrative Sourcing: reading a career like a storySpotting companies about to hire before they postTalent Market Map: the pools a title search missesThe team behind Cruise's self-driving simulationMethaneSAT's Flight DirectorRoblox, Groupon and Rival: engineers and research teamsLaunching a sourcing service at AspirantWatching six rival dealers every day
 Storytelling · the spine
 Browse all project entries
 
@@ -1987,11 +1971,11 @@ Ranked for talent and hiring leaders
 Case studies
 All work →
 
-patrickchristell.com/narrative-sourcing
-Fit 82%
-
 github.com/pbchrist/talent-market-map
 Fit 92%
+
+patrickchristell.com/narrative-sourcing
+Fit 82%
 
 github.com/pbchrist/narrative_heuristics
 Fit 49%
@@ -2015,37 +1999,39 @@ The team behind Cruise's self-driving simulation
 
 More
 Talent sourcing portfolio
-Result · 2016–2017
-Hiring the teams behind private, encrypted chat at Grindr
+Result · 2015–2018
+Roblox, Groupon and Rival: engineers and research teams
 
-At Grindr I helped build the teams behind private, encrypted messaging for gay people in countries where being gay was a crime.
+At Roblox and Groupon I managed offshore research teams, ten people at Roblox, finding engineers for fast-growing products. At Rival I researched software, AI and computer-vision talent, and 70% of the people I screened went on to the hiring manager.
 
-More
+Sourcing work
+Tool · 2026
+Talent Market Map: the pools a title search misses
+
+On GitHub
 Result · 2017–2018
-A ten-person sourcing team at Avanade
+Avanade: a ten-person team for Microsoft projects
 
 I led a ten-person team finding consultants for Microsoft projects: 1,445 sourced leads and 15 qualified candidates sent to hiring managers every week. A video-outreach pilot tripled replies.
 
+Sourcing work
 Tool · 2026–now
-Narrative Sourcing
+Narrative Sourcing: reading a career like a story
 
 More
 Research, methodology and results
 Result · 2018–2020
-Training that raised candidate acceptance 44%
+Tillster: training that raised acceptance 44%
 
 I built and taught a sourcing course at Tillster. Hiring managers accepted 44% more of the candidates we sent, and a new referral program raised referrals 15%.
 
+Sourcing work
 Writing · 2014–2016
 The Sourcing Method (with Shally Steckerl)
 
 With Shally Steckerl, a pioneer of sourcing, I helped write and restructure The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
 
-Result · 2020
-Outreach rewritten, replies up 16%
-
-I redesigned outreach content and sequencing at LTK and candidate response rates rose 16%.
-
+Sourcing work
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
@@ -2161,10 +2147,10 @@ Ranked for mission-driven organizations
 Case studies
 All work →
 
+Fit 92%
+
 thegateofnyandor.com
 Fit 87%
-
-Fit 92%
 
 github.com/pbchrist/narrative_heuristics
 Fit 84%
@@ -2177,7 +2163,7 @@ Fit 57%
 
 Selected experience
 
-Related project: Hiring the teams behind private, encrypted chat at Grindr. Approach: seeing who a product is really for, and hiring people who care about them.
+Related project: ICONIC, my AI practice.
 
 Selected projects for mission-driven organizations
 Film · 2007–2008
@@ -2190,37 +2176,34 @@ Writing
 An Introduction to Becoming Iconic
 
 Read the original manifesto
-Result · 2016–2017
-
-More
-Novel · 2026
-The Divergent Path
-
-Published book cover
-More
-PaperbackSeries website and reader experience
-Novel · 2025
-The Furbidden Voyd
-
-Published book cover
-More
-PaperbackKindle
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
 Writing samplesScreenwriting portfolio
+Story world · 2024–now
+The Gate of Nyandor, my fantasy series
+
+Faelspire · world map
+More
+Writing · 2023
+Sixteen scenes about status
+
+Status shapes how people talk, so dialogue has to account for it. Four tiny scenes (ordering coffee, asking for a date, talking out of a ticket, asking for a loan back), each written four times, with the hero at very low, low, high and very high status.
+
+Read the sample
 Practice · 2023–now
-ICONIC, my private AI practice
+ICONIC, my AI practice
 
 More
-iconic.onlServices
-Engine · 2026
-A generative pixel-art engine for a real campus
+iconic.onlServices and prices
+Result · 2016–2017
 
-Watch development footage
 More
-Play Cranbrook ’94
+Strategy work
+Client work · 2026
+
+Review copy
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
@@ -2349,47 +2332,41 @@ Fit 55%
 Selected experience
 
 Selected projects for readers
-Novel · 2026
-The Divergent Path
-
-Published book cover
-More
-PaperbackSeries website and reader experience
-Novel · 2025
-The Furbidden Voyd
-
-Published book cover
-More
-PaperbackKindle
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
 More
 Writing samplesScreenwriting portfolio
 Story world · 2024–now
-The Gate of Nyandor
+The Gate of Nyandor, my fantasy series
 
 Faelspire · world map
 More
-thegateofnyandor.comTemplu Archives
 Writing · 2023
 Sixteen scenes about status
 
-Status shapes how people talk, so dialogue has to account for it. Four tiny scenes (ordering coffee, asking for a date, talking out of a ticket, asking for a loan back), each written four times, with the hero at very low, low, high and very high status.
-
 Read the sample
-Case study · 2026
-A dealership's real price gap: $4,472
+Interactive fiction · 2024
+Story editor on The Tun-Gast of Oakshaw
 
 More
+Writing
+An Introduction to Becoming Iconic
+
+Read the original manifesto
+Result · 2016–2017
+
+More
+Strategy work
+Case study · 2026
+Watching six rival dealers every day
+
+More
+Read the white paperAcquisition Desk
 MCP server · 2026
 MCP Selection Test
 
 Selection TestHow I tested it
-Result · 2026
-Training model weights, and reporting what failed
-
-The lab, written up
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
