@@ -72,6 +72,9 @@ nav.views a[aria-current="page"]{color:var(--fg);background:var(--panel-2)}
 nav.views .sep{width:1px;background:var(--line-2);margin:8px 6px;flex:none}
 .modechip{font-family:var(--mono);font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border:1px solid var(--line-2);border-radius:999px;color:var(--fg-2);white-space:nowrap}
 .modechip.private{border-color:color-mix(in srgb,var(--narrative) 60%,transparent);color:var(--narrative)}
+.top-cta{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--panel-2);color:var(--fg);text-decoration:none;white-space:nowrap;transition:border-color .2s,background .2s}
+.top-cta:hover{border-color:var(--fg-2);background:var(--line)}
+@media(max-width:640px){.top-cta{padding:6px 10px;font-size:.62rem}}
 
 /* Views */
 main > section{display:none}
