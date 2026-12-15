@@ -146,6 +146,22 @@ footer label.keep input{width:auto;margin-right:7px;vertical-align:-1px}
     .fitblock{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--ink3);
       padding:16px 18px;border-radius:3px;margin:22px 0 18px}
     .fitblock .lbl{color:var(--ink3)}
+    .playbook{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--teal);
+      padding:20px 22px;border-radius:3px;margin:24px 0 18px}
+    .playbook h3{margin:4px 0 6px;font-size:18px;letter-spacing:-.01em}
+    .playbook .pnote{margin:0 0 16px;font-size:13.5px;color:var(--ink3)}
+    .pgrid{display:grid;gap:14px}
+    @media(min-width:760px){.pgrid{grid-template-columns:1fr 1fr}}
+    .pcard{background:var(--bg2);border:1px solid var(--rule);border-radius:3px;padding:13px 15px}
+    .pcard.full{grid-column:1 / -1}
+    .pcard.warn{border-left:2px solid var(--red)}
+    .pcard.angle{border-left:2px solid var(--teal)}
+    .pcard.tension{border-left:2px solid var(--acc)}
+    .pcard p{margin:6px 0 0;font-size:14.5px;line-height:1.5}
+    .pcard ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)}
+    .pcard li{margin-bottom:6px}
+    .pcard q{display:block;margin-top:8px;color:var(--teal);font-style:normal;
+      font:11.5px/1.55 "IBM Plex Mono",monospace;border-left:2px solid var(--rule);padding-left:10px}
     .ftag{font:11px/1.5 "IBM Plex Mono",monospace;background:var(--bg2);border:1px solid var(--rule);
       padding:2px 6px;border-radius:2px;color:var(--teal);display:inline-block;margin:2px 2px 0}
     .copyrow{margin:18px 0 4px}
@@ -174,7 +190,8 @@ It is raw material for a recruiter. The message stays human.</p>
 
 <p class="sub">You are never writing from something the model made up.
 <b>Every claim quotes their own words</b>: anything it cannot quote is deleted before
-you see it, not flagged. This public demo replays a saved synthetic example locally. For new profiles, explicitly configure your own model endpoint; no hosted inference is provided.
+you see it, not flagged. Nothing goes to OpenAI or anywhere like it &mdash; it runs
+against a model on my own hardware, and you can point it at your own endpoint instead.
 <b>Start with <a href="#" id="jump">the worked example</a></b>, which needs nothing,
 then <a href="./evidence.html">see whether the rule actually does anything</a> &mdash;
 I measured it and published the result, including the part where the numbers came out
@@ -218,24 +235,25 @@ weaker than I expected.</p>
 
 <footer>
   Your key and endpoint stay in your browser and are sent only to the endpoint you chose.
-  No default model server is provided. New analyses send data to the endpoint you explicitly configure.
+  Nothing is scraped, and nothing reaches a server of ours &mdash; there isn't one.
   <b>Prior searches are kept in this browser</b>, so on a shared machine the last few
   profiles you read can be reopened by whoever sits down next. Clear them with
   <b>Clear</b> beside the chips, or switch saving off here.
   <label class="keep"><input type="checkbox" id="nohist"> Don&rsquo;t keep prior searches on this
     browser (clears what is already there)</label>
-  <a href="https://patrickchristell.com/">Source</a> ·
+  <a href="https://github.com/pbchrist/narrative-sourcing">Source</a> ·
   built by <a href="https://www.linkedin.com/in/becomeiconic">Patrick Christell</a>
 </footer>
 </div>
 
 <dialog id="settings">
   <h2>Point it at a model</h2>
-  <p class="note">The public demonstration has no default inference endpoint. To analyze new profiles, choose your own model: any
+  <p class="note">By default this runs against Qwen&nbsp;3.8&nbsp;27B on my own local GPU &mdash;
+    not a cloud API. Point it at your own endpoint instead if you prefer: any
     OpenAI-compatible URL works, including a local llama.cpp or Ollama server.
     Your key stays in this browser and is sent only to the endpoint you enter here.</p>
   <div class="presets">
-    
+    <button class="btn" data-preset="hosted" type="button">Hosted (default)</button>
     <button class="btn" data-preset="openai" type="button">OpenAI</button>
     <button class="btn" data-preset="anthropic" type="button">Anthropic</button>
     <button class="btn" data-preset="local" type="button">Local (llama.cpp)</button>

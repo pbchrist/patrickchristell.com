@@ -95,8 +95,8 @@ check the product ships. No model judges this, including me.</p>
 
 <p>I was originally going to publish a much larger number, carried over from an
 earlier run. It did not reproduce when I measured it again. That is why
-<a href="https://patrickchristell.com/narrative-sourcing/evidence.html">the raw
-model output for all 24 runs</a> is committed in the private research repository — so the numbers can
+<a href="https://github.com/pbchrist/narrative-sourcing/tree/main/ablation">the raw
+model output for all 24 runs</a> is committed next to the code — so the numbers can
 be checked rather than believed.</p>
 
 <div class="card warn">
@@ -114,7 +114,7 @@ be checked rather than believed.</p>
 
 <h2>The interesting part is not the rate</h2>
 
-<p>The earlier three failures were the same move, and it is not invention. The model
+<p>All three failures are the same move, and it is not invention. The model
 <b>splices non-contiguous fragments into something that reads as one continuous
 quotation</b>:</p>
 
@@ -141,14 +141,14 @@ adjacent — and a reader checking one fragment will find it and stop checking.<
 <div class="card good">
 <ul style="margin:0">
 <li>The prompt wording is <b>not</b> the load-bearing part. I assumed it was.</li>
-<li>The <b>verifier</b> is. It caught all three earlier failures regardless of the prompt, because it
+<li>The <b>verifier</b> is. It caught all three regardless of the prompt, because it
 compares characters rather than trusting instructions.</li>
 <li>The failure to design against is <b>quote-splicing</b>, not fabrication — which is
 why the check requires one contiguous span and rejects a stitched one.</li>
 </ul>
 </div>
 
-<p>The earlier 7.5% splice rate on a small sample is not a headline. But three invented
+<p>A 7.5% splice rate on a small sample is not a headline. But three invented
 quotations attributed to real people, in 40 claims, is the exact thing a recruiter
 would paste into an email and never think about again.</p>
 
@@ -156,7 +156,7 @@ would paste into an email and never think about again.</p>
 Run against a local Qwen 3.8 (27B, Q4_K_M) at temperature 0.2. Profiles are synthetic,
 written for this test, and included in the repository. ·
 <a href="./">back to the tool</a> ·
-<a href="https://patrickchristell.com/">source</a>
+<a href="https://github.com/pbchrist/narrative-sourcing">source</a>
 </footer>
 
 </div>
