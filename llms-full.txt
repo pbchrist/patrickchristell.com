@@ -58,9 +58,9 @@ Follow the line
 Chapter I
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
-I began my career as Wes Anderson's assistant before working for Scott Rudin. Over the next fifteen years, I wrote sixteen screenplays across genres, sold Pitbull to Lionsgate, and revised studio projects ranging from heist films to adaptations of novels by Elmore Leonard and John Irving. At NBCUniversal, I wrote interactive, branching teleplays for Syfy, Unilever, and Real Housewives.
+I began my career as Wes Anderson's assistant before working for Scott Rudin. Over the next fifteen years, I wrote screenplays in every genre, sold Pitbull to Lionsgate, and revised studio projects ranging from heist films to adaptations of novels by Elmore Leonard and John Irving. At NBCUniversal, I wrote interactive, branching teleplays for Syfy, Unilever, and Real Housewives.
 
 Chapter II
 The Documentary
@@ -103,7 +103,6 @@ Own your intelligence.
 Most companies rent their AI. Through ICONIC, I build AI people own: private models running on their own hardware, twenty-three specialized agents doing real work every day, MCP servers in the official registry, agents that transact with other agents, and fine-tuned models that ship only after passing rigorous evaluation.
 
 ICONIC · iconic.onl ↗
-Watch Cranbrook ’94, a pixel-art game built with AI
 Story Is the Throughline
 
 Screenplays. A film that changed a nation. People nobody else could find. A world split in two. Intelligence that answers to its owner.
@@ -118,7 +117,7 @@ Screenplays · Mountains of Hope · The Gate of Nyandor · Characters and worlds
 
 Built with AI
 
-ICONIC · MCP servers · Evaluation · Research · Sourcing tools · Cranbrook ’94
+ICONIC · MCP servers · Evaluation · Research · Sourcing tools
 
 Book a free 30-minute callSee the work
 PrologueThe ScreenwriterThe DocumentaryThe Talent StrategistThe WorldbuilderIntelligence SovereigntyStory Is the Throughline
@@ -175,7 +174,7 @@ AI Building
 Story
 70%
 Projects that fit your mix, best first
-Narrative Sourcing: reading a career like a storyDemand Engine: 1,583 sample websites, and paid workSpotting companies about to hire before they postThe Fourth BellWatching six rival dealers every dayGrindr Labs and the employer brand that won over engineersA sales path that adapts to each readerLaunching a sourcing service at Aspirant
+Narrative Sourcing: reading a career like a storyDemand Engine: 1,583 sample websites, and paid workSpotting companies about to hire before they postThe Fourth BellWatching six rival dealers every dayGrindr Labs and the employer brand that won over engineersAdaptive conversion path — Private Advisory PracticeLaunching a sourcing service at Aspirant
 Storytelling · the spine
 An Introduction to Becoming IconicFifteen years as a screenwriterMountains of Hope, an award-winning documentaryBranching teleplays for NBCUniversalThe Gate of Nyandor, my fantasy seriesThe Servant of OnietherionThe Ouroboros ExpressStory editor on The Tun-Gast of OakshawA VR mission, written ready for Unreal EngineSixteen scenes about statusGood Beats: my story craft, written as code
 Browse all project entries
@@ -211,7 +210,7 @@ The evidence
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
-Fifteen years and sixteen screenplays, in every genre. I sold Pitbull to Lionsgate, co-adapted the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand), and did studio-level rewrites, heist scripts among them.
+Fifteen years writing screenplays in every genre.
 
 More
 Writing samplesScreenwriting portfolio
@@ -310,7 +309,7 @@ Email meFollow the line
 Chapter I
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
 Chapter II
 The Documentary
@@ -390,7 +389,7 @@ Strategy
 AI Building
 26%
 Projects that fit your mix, best first
-The Fourth BellCranbrook '94: a mystery game on a real campusBooking outreach and a new website for Big Shack EntertainmentThe AIpocalypse: why owning your AI mattersThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
+The Fourth BellCranbrook '94: a mystery game on a real campusAutonomous commercial outreach — Entertainment & EventsThe AIpocalypse: why owning your AI mattersThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
 Storytelling · the spine
 Browse all project entries
 
@@ -432,6 +431,8 @@ Read the original manifesto
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
+Fifteen years writing screenplays in every genre.
+
 More
 Writing samplesScreenwriting portfolio
 Film · 2007–2008
@@ -460,9 +461,9 @@ Engineers had written Grindr off. I helped present the plan to co-create Grindr 
 More
 Strategy work
 Client work · 2026
-Booking outreach and a new website for Big Shack Entertainment
+Autonomous commercial outreach — Entertainment & Events
 
-Big Shack Entertainment books acts. I built it outreach that finds each venue’s booker, writes a personal first note from what that venue actually does, handles follow-ups and adjusts to who answers, plus a phone-first website with a 3D opening scene for every note to land on.
+Built an end-to-end commercial outreach system for an entertainment and events booking company: identifies venue buyers, surfaces timely hooks, writes tailored first notes, manages follow-ups, and sharpens targeting based on reply behavior.
 
 Review copy
 Case study · 2026
@@ -490,7 +491,7 @@ Source: https://patrickchristell.com/studio/
 
 Patrick Christell · Screenwriter
 Patrick Christell
-Sixteen screenplays. Film, fiction and interactive narrative.
+Screenplays in every genre. Film, fiction and interactive narrative.
 
 Original features, literary adaptations of Elmore Leonard and John Irving, script revisions and branching narratives for NBCUniversal and independent games.
 
@@ -498,7 +499,7 @@ Email meFollow the line
 Chapter I
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
 Chapter II
 Interactive Narrative
@@ -601,6 +602,8 @@ Selected projects for studios and producers
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
+Fifteen years writing screenplays in every genre.
+
 More
 Writing samplesScreenwriting portfolio
 Game · 2024
@@ -688,7 +691,7 @@ Watch Mountains of Hope
 Chapter V
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
 Story Is the Throughline
 
@@ -740,7 +743,7 @@ Research
 Strategy
 47%
 Projects that fit your mix, best first
-The Fourth BellCranbrook '94: a mystery game on a real campusThe AIpocalypse: why owning your AI mattersBooking outreach and a new website for Big Shack EntertainmentThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
+The Fourth BellCranbrook '94: a mystery game on a real campusThe AIpocalypse: why owning your AI mattersAutonomous commercial outreach — Entertainment & EventsThe Ouroboros ExpressThe Gate of Nyandor, my fantasy seriesBranching teleplays for NBCUniversalThe Servant of Onietherion
 Storytelling · the spine
 Browse all project entries
 
@@ -805,9 +808,9 @@ The Ouroboros Express
 More
 Steamitch.io
 Client work · 2026
-A sales path that adapts to each reader
+Adaptive conversion path — Private Advisory Practice
 
-For a relationship coach, a sales path that adapts to each reader and tests every version automatically.
+Engineered a full conversion journey for a private advisory practice that adapts to real prospect behavior and tests variations automatically before changes go live.
 
 ICONIC proof
 Work with me
@@ -865,9 +868,9 @@ I develop MCP servers designed for an emerging economy in which autonomous agent
 Chapter III
 Agent Architecture
 
-An infrastructure of 23 specialized agents.
+Private, auditable AI systems built from the ground up.
 
-I built my own AI infrastructure from the ground up, integrating local language models, persistent memory, specialized agents, scheduled workflows, and model routing. Its orchestration layer, Iconic OS, converts recurring tasks into documented procedures and evaluates their outputs against explicit acceptance criteria. Deterministic checks provide an additional layer of accountability beyond the models' own judgment.
+I built my own AI infrastructure from the ground up, integrating local language models, persistent memory, specialized agents, scheduled workflows, and model routing. Its client delivery runtime, ICONIC Workforce, runs in zero-dependency Python with loopback-only execution, bounded tools, and auditable tool traces. Its orchestration layer, Iconic OS, converts recurring tasks into documented procedures and evaluates outputs against explicit deterministic checks.
 
 Chapter IV
 AI Evaluation
@@ -933,7 +936,7 @@ Strategy
 Story
 27%
 Projects that fit your mix, best first
-ICONIC Intelligence Reserve (MCP server)ICONIC Agent Marketplace (MCP server)How AI agents pay each otherMy private operating brainA private AI that shows its sourcesMy own AI: 23 agents on one desktopDemand Engine: 1,583 sample websites, and paid workNarrative Sourcing: reading a career like a story
+ICONIC Workforce — private local-first agent runtimeICONIC Intelligence Reserve (MCP server)ICONIC Agent Marketplace (MCP server)How AI agents pay each otherMy private operating brainA private AI that shows its sourcesMy own AI: 23 agents on one desktopDemand Engine: 1,583 sample websites, and paid work
 Storytelling · the spine
 Browse all project entries
 
@@ -989,6 +992,13 @@ My private operating brain
 
 One local front door to my knowledge, email, calendar, documents and Mac actions, with private model routing and credentials kept in the system keychain, never in code.
 
+System · 2026–now
+ICONIC Workforce — private local-first agent runtime
+
+A zero-dependency Python local-first agent runtime with bounded tool sandboxing (document search, calculator, artifact storage; no shell or filesystem escape), auditable tool traces, zero cloud fallback, and an isolated SQLite demo environment.
+
+More
+Private AI architectureLive demo
 MCP server · 2026
 ICONIC Agent Marketplace (MCP server)
 
@@ -1015,14 +1025,10 @@ MCP Selection Test
 Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
 
 Selection TestHow I tested it
-System · 2026
-A system that remembers what AI got wrong
-
-Patrick OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
-
-How I test AI
 Screenplay · 2006–now
 Fifteen years as a screenwriter
+
+Fifteen years writing screenplays in every genre.
 
 More
 Writing samplesScreenwriting portfolio
@@ -1078,8 +1084,6 @@ Building services for a new kind of customer.
 
 Chapter III
 Agent Architecture
-
-An infrastructure of 23 specialized agents.
 
 Chapter IV
 Competitive Intelligence
@@ -1143,7 +1147,7 @@ Research
 Strategy
 35%
 Projects that fit your mix, best first
-The Fourth BellTraining small models, and reporting what failedDoes my model pick the right tool?MCP Selection TestNarrative Sourcing: reading a career like a storyA system that remembers what AI got wrongICONIC Agent Assurance (MCP server)AI agents read 140 times more than they write
+The Fourth BellTraining small models, and reporting what failedDoes my model pick the right tool?MCP Selection TestNarrative Sourcing: reading a career like a storyA system that remembers what AI got wrongICONIC Agent Assurance (MCP server)ICONIC Workforce — private local-first agent runtime
 Storytelling · the spine
 Browse all project entries
 
@@ -1187,6 +1191,8 @@ The full experimentThe lab, written up
 System · 2026
 A system that remembers what AI got wrong
 
+Patrick OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
+
 How I test AI
 MCP server · 2026
 ICONIC Agent Assurance (MCP server)
@@ -1194,6 +1200,10 @@ ICONIC Agent Assurance (MCP server)
 Before you trust another company's MCP server, this one checks it: a free preflight and a sample reliability report first, with a human-reviewed audit as the paid step.
 
 Assurance
+System · 2026–now
+
+More
+Private AI architectureLive demo
 Tool · 2026–now
 Narrative Sourcing: reading a career like a story
 
@@ -1206,14 +1216,10 @@ Watching six rival dealers every day
 
 More
 Read the white paperAcquisition Desk
-Paper · 2026
-AI agents read 140 times more than they write
-
-Six months of production logs from three working AI agents: 1,703 jobs and 1.36 billion tokens. The answers are under 1% of what they process; 90.7% of the reading is context they’ve already seen, and doubling a job’s steps triples its reading.
-
-Read the paper
 Screenplay · 2006–now
 Fifteen years as a screenwriter
+
+Fifteen years writing screenplays in every genre.
 
 More
 Writing samplesScreenwriting portfolio
@@ -1615,6 +1621,8 @@ Read the white paperAcquisition Desk
 Paper · 2026
 AI agents read 140 times more than they write
 
+Six months of production logs from three working AI agents: 1,703 jobs and 1.36 billion tokens. The answers are under 1% of what they process; 90.7% of the reading is context they’ve already seen, and doubling a job’s steps triples its reading.
+
 Read the paper
 Research · 2026
 What businesses inherit when they rent AI
@@ -1710,8 +1718,6 @@ Building services for a new kind of customer.
 Chapter III
 Agent Architecture
 
-An infrastructure of 23 specialized agents.
-
 Chapter IV
 Intelligence Sovereignty
 
@@ -1773,7 +1779,7 @@ AI Building
 AI Evaluation
 35%
 Projects that fit your mix, best first
-Grindr Labs and the employer brand that won over engineersDemand Engine: 1,583 sample websites, and paid workA pilot on AI in hiringICONIC, my AI practiceA sales path that adapts to each readerLaunching a sourcing service at AspirantTillster: training that raised acceptance 44%Spotting companies about to hire before they post
+Grindr Labs and the employer brand that won over engineersDemand Engine: 1,583 sample websites, and paid workA pilot on AI in hiringICONIC, my AI practiceAdaptive conversion path — Private Advisory PracticeLaunching a sourcing service at AspirantTillster: training that raised acceptance 44%Spotting companies about to hire before they post
 Storytelling · the spine
 Browse all project entries
 
@@ -1827,7 +1833,6 @@ At Aspirant I launched a sourcing service from scratch: how it was delivered, me
 
 Sourcing work
 Client work · 2026
-A sales path that adapts to each reader
 
 ICONIC proof
 MCP server · 2026
@@ -1900,8 +1905,6 @@ Applied AI for businesses.
 
 Chapter III
 Agent Architecture
-
-An infrastructure of 23 specialized agents.
 
 Chapter IV
 AI Evaluation
@@ -2035,6 +2038,8 @@ Sourcing work
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
+Fifteen years writing screenplays in every genre.
+
 More
 Writing samplesScreenwriting portfolio
 Find me
@@ -2072,7 +2077,7 @@ Watch Mountains of Hope
 Chapter II
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
 Chapter III
 The Worldbuilder
@@ -2179,6 +2184,8 @@ Read the original manifesto
 Screenplay · 2006–now
 Fifteen years as a screenwriter
 
+Fifteen years writing screenplays in every genre.
+
 More
 Writing samplesScreenwriting portfolio
 Story world · 2024–now
@@ -2201,9 +2208,10 @@ Result · 2016–2017
 
 More
 Strategy work
-Client work · 2026
+System · 2026–now
 
-Review copy
+More
+Private AI architectureLive demo
 Find me
 Patrick Christell
 patrick@iconic.onlSeattle, WA
@@ -2238,7 +2246,7 @@ Step Through the Gate
 Chapter II
 The Screenwriter
 
-Sixteen screenplays. Every genre.
+Screenplays in every genre.
 
 Chapter III
 The Documentary
@@ -2334,6 +2342,8 @@ Selected experience
 Selected projects for readers
 Screenplay · 2006–now
 Fifteen years as a screenwriter
+
+Fifteen years writing screenplays in every genre.
 
 More
 Writing samplesScreenwriting portfolio
