@@ -2,7 +2,7 @@
 
 > Screenwriter, novelist and AI builder. Seattle, WA. Contact: patrick@iconic.onl
 
-Patrick Christell is a Seattle screenwriter, novelist and AI builder. In fifteen years as a screenwriter he sold the screenplay Pitbull to Lionsgate and worked on adaptations of the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand). He wrote The Gate of Nyandor fantasy novels and wrote and directed Mountains of Hope, a documentary about Lesotho's fight against HIV/AIDS and tuberculosis. Through his consulting practice, ICONIC, he builds, tests and directs private AI systems: local models, agents and MCP servers. He also spent ten years in technical sourcing, finding hard-to-find engineers for teams such as Cruise's Simulation Group.
+Patrick Christell is a Seattle screenwriter, novelist and AI builder. In fifteen years as a screenwriter he sold the pitch for Pitbull to Lionsgate and wrote it on assignment. He collaborated with Tod Williams on adaptations of the world-famous novelists John Irving (The Fourth Hand) and Elmore Leonard (Pagan Babies). He wrote The Gate of Nyandor fantasy novels and wrote and directed Mountains of Hope, a documentary about Lesotho's fight against HIV/AIDS and tuberculosis. Through his consulting practice, ICONIC, he builds, tests and directs private AI systems: local models, agents and MCP servers. He also spent ten years in technical sourcing, finding hard-to-find engineers for teams such as Cruise's Simulation Group.
 
 His work rests on decades of story craft: structure, every genre, branching narrative. That craft is where his taste and judgment come from. AI makes him faster; it does not supply the judgment.
 

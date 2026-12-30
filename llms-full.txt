@@ -2,7 +2,7 @@
 
 > Screenwriter, novelist and AI builder. Seattle, WA. Contact: patrick@iconic.onl
 
-Patrick Christell is a Seattle screenwriter, novelist and AI builder. In fifteen years as a screenwriter he sold the screenplay Pitbull to Lionsgate and worked on adaptations of the world-famous novelists Elmore Leonard (Pagan Babies) and John Irving (The Fourth Hand). He wrote The Gate of Nyandor fantasy novels and wrote and directed Mountains of Hope, a documentary about Lesotho's fight against HIV/AIDS and tuberculosis. Through his consulting practice, ICONIC, he builds, tests and directs private AI systems: local models, agents and MCP servers. He also spent ten years in technical sourcing, finding hard-to-find engineers for teams such as Cruise's Simulation Group.
+Patrick Christell is a Seattle screenwriter, novelist and AI builder. In fifteen years as a screenwriter he sold the pitch for Pitbull to Lionsgate and wrote it on assignment. He collaborated with Tod Williams on adaptations of the world-famous novelists John Irving (The Fourth Hand) and Elmore Leonard (Pagan Babies). He wrote The Gate of Nyandor fantasy novels and wrote and directed Mountains of Hope, a documentary about Lesotho's fight against HIV/AIDS and tuberculosis. Through his consulting practice, ICONIC, he builds, tests and directs private AI systems: local models, agents and MCP servers. He also spent ten years in technical sourcing, finding hard-to-find engineers for teams such as Cruise's Simulation Group.
 
 His work rests on decades of story craft: structure, every genre, branching narrative. That craft is where his taste and judgment come from. AI makes him faster; it does not supply the judgment.
 
@@ -60,7 +60,7 @@ The Screenwriter
 
 Screenplays in every genre.
 
-I began my career as Wes Anderson's assistant before working for Scott Rudin. Over the next fifteen years, I wrote screenplays in every genre, sold Pitbull to Lionsgate, and revised studio projects ranging from heist films to adaptations of novels by Elmore Leonard and John Irving. At NBCUniversal, I wrote interactive, branching teleplays for Syfy, Unilever, and Real Housewives.
+I assisted Wes Anderson and worked for Scott Rudin before writing screenplays in every genre. I sold the pitch for Pitbull to Lionsgate and wrote it on assignment, and performed studio-level rewrites and polishes, including heist scripts. I later collaborated with Tod Williams on adaptations of John Irving’s The Fourth Hand and Elmore Leonard’s Pagan Babies. At NBCUniversal, I wrote interactive, branching teleplays for Syfy, Unilever, and Real Housewives.
 
 Chapter II
 The Documentary
@@ -1009,13 +1009,13 @@ MarketplaceData Discrepancy Report
 Result · 2026
 Does my model pick the right tool?
 
-A test rig that shows my local 27B model the real tool lists of live services, lets it pick and run one read-only tool, and checks the result automatically. New models also have to pass 22 hard cases: math, other languages, citing sources, false premises, keeping clients' data apart, and hidden instructions planted in data.
+A test rig that shows local models the real tool lists of live services, lets them pick and run one read-only tool, and checks the result automatically. The original evaluation used a 27B model. New models also have to pass 22 hard cases: math, other languages, citing sources, false premises, keeping clients' data apart, and hidden instructions planted in data.
 
 The harness, written up
 Build · 2026
 My own AI: 23 agents on one desktop
 
-My AI runs on a desktop in my office: a 27-billion-parameter model, private, about 50 words a second, with 23 agents doing research, monitoring, writing, code, and phone and chat every day. The night a cloud model I relied on was pulled, mine kept running.
+My AI runs on a desktop in my office: Qwen4 35B MoE, privately hosted, with 23 agents doing research, monitoring, writing, code, and phone and chat every day. The night a cloud model I relied on was pulled, mine kept running.
 
 Local AI workstation · measured inference performance
 ICONIC proof
