@@ -90,9 +90,9 @@ Cruise Simulation Group: time-to-hire down 13%, time-to-fill down 20%
 Chapter IV
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
-I created The Gate of Nyandor, an epic fantasy series in which a single choice splits reality into two divergent histories. Its first two novels, The Furbidden Voyd and The Divergent Path, inhabit a shared mythology that extends beyond the printed page into an interconnected world of lore, hidden passages, and discoveries.
+I created The Gate of Nyandor, an epic fantasy series in which a single moment splits reality into two divergent histories. Its first two novels, The Furbidden Voyd and The Divergent Path, inhabit a shared mythology that extends beyond the printed page into an interconnected world of lore, hidden passages, and discoveries.
 
 Step Through the Gate
 Chapter V
@@ -100,7 +100,7 @@ Intelligence Sovereignty
 
 Own your intelligence.
 
-Most companies rent their AI. Through ICONIC, I build AI people own: private models running on their own hardware, twenty-three specialized agents doing real work every day, MCP servers in the official registry, agents that transact with other agents, and fine-tuned models that ship only after passing rigorous evaluation.
+Most companies rent their AI. Through ICONIC, I build AI people own: private models running on their own hardware, twenty-three specialized agents doing real work every day, MCP servers in the official registry, agents that transact with other agents, and fine-tuned models that ship only if they pass rigorous evaluation.
 
 ICONIC · iconic.onl ↗
 Story Is the Throughline
@@ -109,7 +109,7 @@ Screenplays. A film that changed a nation. People nobody else could find. A worl
 
 Different worlds, held together by the ability to see possibilities and bring them into existence.
 
-I write every word of my books, screenplays and films myself. I use AI to build, research and analyze.
+I write every word of my books, screenplays and films myself. I use AI to build, research and analyze. My games and experiments are AI-assisted, and labeled.
 
 Made by hand. No AI.
 
@@ -202,12 +202,12 @@ Public capability-mapping project, informed by experience identifying transferab
 
 github.com/pbchrist/narrative_heuristics
 
-Archived experimental application of Dramatica-inspired narrative rules to mock analytical data.
+An experiment that turns narrative theory into analysis: rules drawn from story structure, run against sample data.
 
 A private experimentation lab on two local GPUs.
 
 The evidence
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -232,7 +232,7 @@ Talent sourcing portfolio
 Story world · 2024–now
 The Gate of Nyandor, my fantasy series
 
-My adult epic fantasy series, with a cast made entirely of cats. Two novels split from one moment: in The Furbidden Voyd, Sory’n of Tol fails the exam that decides her life; in The Divergent Path, she passes. Neither is the sequel. Each changes how you read the other.
+My adult epic fantasy series, with a cast made entirely of cats. Two novels split from one moment: in The Furbidden Voyd, Sory’n of Tol fails the exam that decides her life; in The Divergent Path, she lives the timeline where she passed. Neither is the sequel. Each changes how you read the other.
 
 Faelspire · world map
 More
@@ -247,7 +247,7 @@ iconic.onlServices and prices
 Game · 2026–now
 Cranbrook '94: a mystery game on a real campus
 
-A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. I wrote the mystery and the characters, and I direct the art: a production pipeline I designed paints every place from real footprints, aerial imagery and photos, and automated tests walk every path before I see it.
+A top-down mystery game set on the real Cranbrook campus in 1994: someone has stolen the bronze Archer's arrow. I wrote the mystery and the characters, and I direct the AI-generated art: a production pipeline I designed paints every place from real footprints, aerial imagery and photos, and automated tests walk every path before I see it.
 
 Watch development footage
 More
@@ -267,15 +267,15 @@ Bring one problem to a free 30-minute call. We work on it live, and you leave wi
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
-Your own private AI, built around your business and set up in your office. Every build begins with an Evaluation.
+Your own private AI, built around your business and set up in your office. Every build starts with the free call.
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
-After a build, ICONIC can keep the system monitored, maintained and improving.
+After a build, ICONIC keeps the system monitored, maintained and improving. Your price is scoped to what you need.
 
 What it covers
 Book a free 30-minute callpatrick@iconic.onlSeattle, WA
@@ -328,7 +328,7 @@ At NBCUniversal, I wrote interactive branching teleplays for projects involving 
 Chapter IV
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
 Step Through the Gate
 Chapter V
@@ -428,7 +428,7 @@ An Introduction to Becoming Iconic
 My manifesto on storytelling. Its argument: every good story, pitch or brand moves an audience along an emotional path toward an ending that satisfies. My narrative, brand and strategy work is built on it.
 
 Read the original manifesto
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -516,7 +516,7 @@ Watch Mountains of Hope
 Chapter IV
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
 Step Through the Gate
 Chapter V
@@ -582,10 +582,10 @@ Ranked for studios and producers
 Case studies
 All work →
 
+Fit 94%
+
 thegateofnyandor.com
 Fit 88%
-
-Fit 94%
 
 github.com/pbchrist/narrative_heuristics
 Fit 83%
@@ -599,7 +599,7 @@ Fit 56%
 Selected experience
 
 Selected projects for studios and producers
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -661,7 +661,7 @@ Patrick Christell · AI creative direction
 Patrick Christell
 Creative direction for AI-assisted production.
 
-I design and refine production pipelines for pixel-art games, branching fiction and brand experiences, with explicit creative standards, automated tests and editorial review.
+I design and refine production pipelines for pixel-art games, AI-written interactive fiction and brand experiences, with explicit creative standards, automated tests and editorial review.
 
 Book a free 30-minute callPlay Cranbrook ’94Follow the line
 Chapter I
@@ -678,7 +678,7 @@ Storytelling across nonlinear experiences.
 Chapter III
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
 Step Through the Gate
 Chapter IV
@@ -747,17 +747,17 @@ The Fourth BellCranbrook '94: a mystery game on a real campusThe AIpocalypse: wh
 Storytelling · the spine
 Browse all project entries
 
-Ranked for creative teams using ai
+Ranked for creative teams using AI
 Case studies
 All work →
-
-Fit 77%
 
 github.com/pbchrist/narrative_heuristics
 Fit 90%
 
 patrickchristell.com/narrative-sourcing
 Fit 88%
+
+Fit 77%
 
 thegateofnyandor.com
 Fit 74%
@@ -774,7 +774,7 @@ Selected projects for creative teams using AI
 Interactive fiction · 2026
 The Fourth Bell
 
-I authored a branching narrative and developed a 40-category evaluation process: independent AI critics score each new scene, identify weaknesses, and retest revised material before acceptance.
+An interactive story with AI-generated prose, held to a 40-category standard I wrote: independent AI critics score each new scene, identify weaknesses, and retest revised material before acceptance.
 
 More
 The rubric, written up
@@ -782,19 +782,6 @@ Story world · 2024–now
 The Gate of Nyandor, my fantasy series
 
 Faelspire · world map
-More
-Game · 2026–now
-Cranbrook '94: a mystery game on a real campus
-
-Watch development footage
-More
-Play Cranbrook ’94
-Client work · 2026
-
-Review copy
-Interactive fiction · 2024
-Story editor on The Tun-Gast of Oakshaw
-
 More
 Build · 2026
 The AIpocalypse: why owning your AI matters
@@ -807,6 +794,22 @@ The Ouroboros Express
 
 More
 Steamitch.io
+Game · 2026–now
+Cranbrook '94: a mystery game on a real campus
+
+Watch development footage
+More
+Play Cranbrook ’94
+Client work · 2026
+
+Review copy
+Interactive fiction · 2026
+The Servant of Onietherion
+
+A story maze I wrote in Twine. After a battle, your commander orders you to escort a high-value prisoner to the nearest town, alone, for interrogation and ransom. The prisoner wants their freedom back, one way or another, and what happens on the road depends on what you choose.
+
+More
+Play it on itch.io
 Client work · 2026
 Adaptive conversion path — Private Advisory Practice
 
@@ -824,11 +827,11 @@ The free call
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
 What it covers
 Selected work
@@ -962,7 +965,7 @@ A private experimentation lab on two local GPUs.
 Agents and intelligence
 iconic.onl/research/dealership-pricing-intelligence
 
-Public anonymized case study.
+A published case study with the dealer's name withheld.
 
 github.com/pbchrist/talent-market-map
 
@@ -1025,7 +1028,7 @@ MCP Selection Test
 Does an AI agent pick your tools or a rival's? 300 tool-choice trials across OpenAI, Anthropic and Google models, rewritten tool descriptions, a held-out retest, 300 automated tests passing and 250 corrupted records caught. When a rewrite did worse, the report said so.
 
 Selection TestHow I tested it
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -1043,11 +1046,11 @@ The free call
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
 What it covers
 Selected work
@@ -1151,23 +1154,24 @@ The Fourth BellTraining small models, and reporting what failedDoes my model pic
 Storytelling · the spine
 Browse all project entries
 
-Ranked for ai evaluation teams
+Ranked for AI evaluation teams
 Case studies
 All work →
-
-Fit 10%
-
-Fit 91%
 
 Fit 93%
 
 A private experimentation lab on two local GPUs.
+
+Fit 91%
 
 github.com/pbchrist/narrative_heuristics
 Fit 87%
 
 patrickchristell.com/narrative-sourcing
 Fit 75%
+
+thegateofnyandor.com
+Fit 29%
 
 Relevant experience
 
@@ -1191,7 +1195,7 @@ The full experimentThe lab, written up
 System · 2026
 A system that remembers what AI got wrong
 
-Patrick OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
+Iconic OS turns repeat AI jobs into written procedures, sends each job to the right model and checks the work with rules that don't rely on the AI. Its key test is a real email my system sent that an AI grader scored 90 out of 100, even though the email offered to make up evidence.
 
 How I test AI
 MCP server · 2026
@@ -1216,7 +1220,7 @@ Watching six rival dealers every day
 
 More
 Read the white paperAcquisition Desk
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -1234,11 +1238,11 @@ The free call
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
 What it covers
 Selected work
@@ -1294,7 +1298,7 @@ Closed a security hole (DNS rebinding) and made the client handle broken or cut-
 An unstable or invalid result can't be delivered. It goes to human review instead.
 The product ↗How I test
 
-Source: my private evaluation records. Details on request.
+Source: my evaluation records. Details on request.
 
 Case 02 · Fine-tuning vs. baselines
 The local model lab
@@ -1327,6 +1331,8 @@ No fine-tune has been promoted. On this task, plain rules win, and the record sa
 Promotion now needs gains on independent cases, zero new critical failures and a separate human decision. A training run finishing is never a pass.
 How I test
 
+Source: my evaluation records. Details on request.
+
 Case 03 · Red team
 The adversarial harness
 
@@ -1348,13 +1354,15 @@ Any case that regresses blocks a candidate model, even if its average goes up.
 Scores and error codes go back to training. Raw model output and private records never do.
 How I test
 
+Source: my evaluation records. Details on request.
+
 Case 04 · Judging creative work
 The Fourth Bell story rubric
 
 Can AI-written fiction be judged the way a good editor judges a script, consistently and without the writer grading itself?
 
 What was tested
-A branching fantasy story where every scene is read cold by independent AI critics before it becomes canon.
+An AI-written branching fantasy story where every scene is read cold by independent AI critics before it becomes canon.
 A 40-category rubric in seven parts: story architecture, character, scene execution, reader experience, meaning, interactivity, and prose.
 Each category is scored 0 to 5, and there's deliberately no total. A complete failure in a category the story depends on sinks the scene, whatever its average.
 What it found
@@ -1366,6 +1374,8 @@ What changed because of it
 The weakest part of each scene is diagnosed, rewritten and replayed before it's accepted. The writer is never its own judge.
 The rubric, summarized
 
+Source: my evaluation records. Details on request.
+
 Method
 How I test
 Decide what “good” means before looking at answers
@@ -1374,7 +1384,7 @@ Each run asks one question, with the metric, the controls and the pass/fail line
 
 Keep four kinds of test data apart
 
-Training data, validation for development, a frozen held-out set, and independently written cases with changed wording or adversarial twists. Scores are reported per set and never pooled.
+Training data, validation for development, a frozen held-out set, and independently written cases with changed wording or adversarial twists. Every set gets its own score, next to the total.
 
 Compare with simpler baselines
 
@@ -1505,7 +1515,7 @@ Patrick Christell · Strategic intelligence
 Patrick Christell
 Research that informs decisions.
 
-Eight years as a partner at Hire4ce, researching unfamiliar industries and specialist talent. Today I develop competitive intelligence and research agents for businesses.
+Eight years at Hire4ce, rising from sourcer to partner and board member, researching unfamiliar industries and specialist talent. Today I develop competitive intelligence and research agents for businesses.
 
 Book a free 30-minute callSee ICONICFollow the line
 Chapter I
@@ -1677,11 +1687,11 @@ The free call
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
 What it covers
 Selected work
@@ -1787,10 +1797,10 @@ Ranked for operators and strategy leads
 Case studies
 All work →
 
-Fit 86%
-
 iconic.onl
 Fit 89%
+
+Fit 86%
 
 thegateofnyandor.com
 Fit 65%
@@ -1862,11 +1872,11 @@ The free call
 
 Book the free call
 The Build
-From $10,000 · by invitation
+From $10,000 · scoped in writing
 
 How a build works
 Ongoing intelligence
-Priced to scope
+$1,500 to $5,000 a month
 
 What it covers
 Selected work
@@ -2035,7 +2045,7 @@ The Sourcing Method (with Shally Steckerl)
 With Shally Steckerl, a pioneer of sourcing, I helped write and restructure The Talent Sourcing and Recruiting Handbook, later retitled The Sourcing Method.
 
 Sourcing work
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -2082,7 +2092,7 @@ Screenplays in every genre.
 Chapter III
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
 Step Through the Gate
 Chapter IV
@@ -2181,7 +2191,7 @@ Writing
 An Introduction to Becoming Iconic
 
 Read the original manifesto
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
@@ -2240,7 +2250,7 @@ Email meFollow the line
 Chapter I
 The Worldbuilder
 
-One choice. Two realities.
+One moment. Two realities.
 
 Step Through the Gate
 Chapter II
@@ -2340,7 +2350,7 @@ Fit 55%
 Selected experience
 
 Selected projects for readers
-Screenplay · 2006–now
+Screenplay
 Fifteen years as a screenwriter
 
 Fifteen years writing screenplays in every genre.
